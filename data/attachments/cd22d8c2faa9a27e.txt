@@ -1,0 +1,133 @@
+Status: 200  (833 ms)
+
+date: Thu, 03 Dec 2026 14:00:07 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1013&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1796306466
+x-request-id: 72b822eb-aedc-434f-8501-d9bd90ccf1fb
+x-response-time-ms: 755
+x-total-count: 5064
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yuSI%2FCm1nS7lzqQt%2BxFRLLz5TP8FYkLCi657NE%2BPf1%2FBzqkLlWfFQjTgEKhx8vAW3TMM4ObkgYOrts6zwb61OOgLX0TkGiMoLrkPvmyY5WyhAC5yspnt4YjvdmeUAd4108gBhdQ0xShhjQWwHJQOBKjSVa11mecDVCdEgVNcWg4A7ehqvQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a643187edab55535-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-af3d203d",
+      "email": "keya.de.u-rbqu@example.com",
+      "phone": "+918345104849",
+      "firstName": "Keya",
+      "lastName": "De",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "87\nPandey Road",
+        "line2": null,
+        "city": "Vellore",
+        "state": "Tripura",
+        "postalCode": "840440",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-03T13:55:06.020Z",
+      "updatedAt": "2026-12-03T13:55:06.020Z"
+    },
+    {
+      "id": "user-7797b840",
+      "email": "sai.dua.u-qafo@example.com",
+      "phone": "+914569730526",
+      "firstName": "Sai",
+      "lastName": "Dua",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "21/74, Sharaf Marg",
+        "line2": null,
+        "city": "Yamunanagar",
+        "state": "Punjab",
+        "postalCode": "800438",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-03T13:54:28.024Z",
+      "updatedAt": "2026-12-03T13:54:28.024Z"
+    },
+    {
+      "id": "user-5c8cf7f4",
+      "email": "nihal.golla.u-gu3y@example.com",
+      "phone": "+910060065377",
+      "firstName": "Nihal",
+      "lastName": "Golla",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "68\nShenoy Ganj",
+        "line2": null,
+        "city": "Patna",
+        "state": "Chhattisgarh",
+        "postalCode": "138658",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-03T13:53:46.704Z",
+      "updatedAt": "2026-12-03T13:53:46.704Z"
+    },
+    {
+      "id": "user-66fd76ec",
+      "email": "ladli.bhavsar.u-2z1z@example.com",
+      "phone": "+915424612188",
+      "firstName": "Ladli",
+      "lastName": "Bhavsar",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 24, Sridhar Circle",
+        "line2": null,
+        "city": "Thane",
+        "state": "Goa",
+        "postalCode": "111440",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-03T13:53:11.580Z",
+      "updatedAt": "2026-12-03T13:53:11.580Z"
+    },
+    {
+      "id": "user-6c18dc3f",
+      "email": "nimrat.anne.u-c9js@example.com",
+      "phone": "+913866355787",
+      "firstName": "Nimrat",
+      "lastName": "Anne",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "20/52\nBarad Road",
+        "line2": null,
+        "city": "Chittoor",
+        "state": "Andhra Pradesh",
+        "postalCode": "170563",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-03T13:52:27.464Z",
+      "updatedAt": "2026-12-03T13:52:27.464Z"
+    }
+  ],
+  "meta": {
+    "requestId": "72b822eb-aedc-434f-8501-d9bd90ccf1fb",
+    "timestamp": "2026-12-03T14:00:06.995Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5064,
+      "totalPages": 1013,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}
