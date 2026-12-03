@@ -7,6 +7,8 @@ api_timeout_s: 30.0
 max_response_time_ms: 5000
 
 auth_method: api_key   # api_key | bearer | basic | oauth2
+api_key_header: X-API-Key
+oauth_token_url: /oauth/token
 
 retry:
   max_attempts: 3

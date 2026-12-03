@@ -62,9 +62,13 @@ def auth(settings: Settings) -> AuthStrategy:
                 client_secret=get_secret(
                     "oauth-client-secret", default=settings.oauth_client_secret
                 ),
+                token_url=settings.oauth_token_url,
             )
         case _:
-            return ApiKeyAuth(api_key=get_secret("api-key", default=settings.api_key))
+            return ApiKeyAuth(
+                api_key=get_secret("api-key", default=settings.api_key),
+                header_name=settings.api_key_header,
+            )
 
 
 @pytest.fixture

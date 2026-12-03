@@ -4,6 +4,10 @@ A small, readable framework for **API test automation** in Python, run with **py
 It tests the [Bill Payment practice API](https://gauravkhurana.com/practise-api/) out of
 the box, and works for any REST API once you change the config.
 
+> **Using it for your own API?** Follow
+> **[docs/USING-FOR-YOUR-API.md](docs/USING-FOR-YOUR-API.md)**: what to keep, what to delete,
+> what to change, and a checklist.
+
 | What | Tool |
 | --- | --- |
 | HTTP client | [httpx](https://www.python-httpx.org/) (async, HTTP/2) + tenacity (retries) |
@@ -28,6 +32,21 @@ uv run pytest -n auto
 Results: open `reports/pytest-report.html`. No `.env` is needed to start: the defaults point
 at the public practice API and its demo credentials. Copy `.env.example` to `.env` when you
 want to change something.
+
+## Use it for your own API
+
+The Bill Payment services, models, test data and tests are **sample code**. The client, auth,
+assertions, config, CI and Docker are **generic** and stay as they are. In short:
+
+1. Set your `api_base_url` and `auth_method` in `config/*.yaml`, and put real credentials
+   in `.env` or environment variables (never in code).
+2. Generate models from your OpenAPI spec (`make fetch-spec gen-models`), or write them by hand.
+3. Delete the sample services in `api/services/`, the tests in `tests/api/`, and their fixtures.
+4. Add one service class per resource, a data fixture that cleans up, and your tests.
+5. Adjust `assert_error` if your API's error body looks different.
+
+The full step-by-step guide, with the exact files and code, is in
+**[docs/USING-FOR-YOUR-API.md](docs/USING-FOR-YOUR-API.md)**.
 
 ## Running a subset
 

@@ -49,6 +49,10 @@ class Settings(BaseSettings):
 
     #: Which auth the default ``api_client`` fixture uses.
     auth_method: Literal["api_key", "bearer", "basic", "oauth2"] = "api_key"
+    #: Header that carries the API key (``api_key`` auth).
+    api_key_header: str = "X-API-Key"
+    #: Token endpoint for ``oauth2`` auth, relative to ``api_base_url`` or absolute.
+    oauth_token_url: str = "/oauth/token"
 
     # Secrets: demo values for the public practice API. Override via env/.env or Key Vault.
     use_keyvault: bool = False
