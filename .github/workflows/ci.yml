@@ -1,0 +1,93 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 2 * * *" # nightly at 02:00 UTC: full suite
+  workflow_dispatch:
+    inputs:
+      markers:
+        description: "Pytest marker expression, e.g. smoke, regression, 'not slow'"
+        default: smoke
+      app_env:
+        description: Target environment
+        type: choice
+        options: [dev, stage, prod]
+        default: dev
+
+permissions:
+  contents: read
+  id-token: write # lets the job log in to Azure with OIDC (Key Vault), if configured
+
+env:
+  APP_ENV: ${{ inputs.app_env || 'dev' }}
+  # PR/push: smoke. Nightly: everything (empty = no marker filter). Manual: what you choose.
+  MARKERS: ${{ inputs.markers || (github.event_name != 'schedule' && 'smoke' || '') }}
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy src
+
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Framework unit tests (no network)
+        run: uv run pytest tests/unit
+
+  api-tests:
+    runs-on: ubuntu-latest
+    needs: [lint, unit-tests]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+
+      # Only runs if the repo has Azure variables set; otherwise the demo credentials are used.
+      - name: Azure login (OIDC)
+        if: ${{ vars.AZURE_TENANT_ID != '' }}
+        uses: azure/login@v3
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Install Key Vault extras
+        if: ${{ vars.AZURE_TENANT_ID != '' }}
+        run: uv sync --locked --extra keyvault
+
+      - name: Run API tests
+        env:
+          USE_KEYVAULT: ${{ vars.AZURE_TENANT_ID != '' }}
+          KEYVAULT_NAME: ${{ vars.KEYVAULT_NAME }}
+        run: uv run pytest tests/api -m "$MARKERS" -n auto --reruns 1
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: allure-results-api
+          path: reports/allure-results
+          retention-days: 14
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: html-report
+          path: reports/pytest-report.html
+          retention-days: 14

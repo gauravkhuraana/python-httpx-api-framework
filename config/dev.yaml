@@ -1,0 +1,14 @@
+app_env: dev
+
+# The public practice API has a single deployment; point each environment at its own URL.
+api_base_url: https://billpay-api.gauravkhurana-practice-api.workers.dev
+
+api_timeout_s: 30.0
+max_response_time_ms: 5000
+
+auth_method: api_key   # api_key | bearer | basic | oauth2
+
+retry:
+  max_attempts: 3
+  backoff_factor: 0.5
+  retry_on_status: [429, 502, 503, 504]

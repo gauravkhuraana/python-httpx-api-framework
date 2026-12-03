@@ -1,0 +1,96 @@
+[project]
+name = "httpx-api-framework"
+version = "0.1.0"
+description = "API test automation framework: httpx (client), pytest (runner), Pydantic (models)."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "allure-pytest>=2.16.2",
+    "faker>=40.69.0",
+    "httpx[http2]>=0.29.0",
+    "pydantic-settings[yaml]>=2.16.4",
+    "pydantic[email]>=2.14.4",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-html>=4.2.0",
+    "pytest-rerunfailures>=16.7",
+    "pytest-xdist>=3.8.0",
+    "python-dotenv>=1.2.4",
+    "tenacity>=9.2.1",
+]
+
+[project.optional-dependencies]
+# Only needed when USE_KEYVAULT=true:  uv sync --extra keyvault
+keyvault = ["azure-identity>=1.27.0", "azure-keyvault-secrets>=4.12.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/framework"]
+
+[dependency-groups]
+dev = [
+    "datamodel-code-generator[http]>=0.107.0",
+    "mypy>=2.4.1",
+    "pre-commit>=4.7.0",
+    "ruff>=0.17.6",
+    "types-pyyaml>=6.0.12.20261122",
+]
+
+# ---------------------------------------------------------------------------
+# Pytest
+# ---------------------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--tb=short",
+    "--html=reports/pytest-report.html",
+    "--self-contained-html",
+    "--alluredir=reports/allure-results",
+]
+markers = [
+    "smoke: critical-path subset, run on every PR",
+    "regression: wider coverage, run nightly",
+    "contract: response shape checked against the OpenAPI models",
+    "negative: invalid input, auth or state",
+    "resilience: retries, timeouts, flaky and malformed responses",
+    "slow: long-running tests",
+    "unit: framework tests that need no network (auto-applied to tests/unit)",
+    "api: tests that call the real API (auto-applied to tests/api)",
+]
+log_cli_level = "WARNING"
+
+# ---------------------------------------------------------------------------
+# Ruff (lint + format)
+# ---------------------------------------------------------------------------
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["src/framework/api/models/_generated.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PT", "RUF"]
+
+# ---------------------------------------------------------------------------
+# Mypy
+# ---------------------------------------------------------------------------
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+exclude = ["src/framework/api/models/_generated.py"]
+
+[[tool.mypy.overrides]]
+module = ["allure.*", "azure.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["framework.api.models._generated"]
+ignore_errors = true

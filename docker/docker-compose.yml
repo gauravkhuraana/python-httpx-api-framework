@@ -1,0 +1,26 @@
+services:
+  # Run tests:  docker compose -f docker/docker-compose.yml run --rm --build tests
+  # Other markers: docker compose -f docker/docker-compose.yml run --rm tests uv run --no-dev pytest -m regression -n auto
+  tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: httpx-api-framework:latest
+    environment:
+      APP_ENV: ${APP_ENV:-dev}
+    env_file:
+      - path: ../.env
+        required: false
+    volumes:
+      - ../reports:/app/reports
+
+  # Live Allure report on http://localhost:5050
+  allure:
+    image: frankescobar/allure-docker-service:latest
+    environment:
+      CHECK_RESULTS_EVERY_SECONDS: 5
+      KEEP_HISTORY: "TRUE"
+    ports:
+      - "5050:5050"
+    volumes:
+      - ../reports/allure-results:/app/allure-results
