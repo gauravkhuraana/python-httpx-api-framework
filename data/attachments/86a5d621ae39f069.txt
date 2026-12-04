@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d377e54e-2b9a-49ae-86f3-777e39f9b498
+content-length: 234
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "avi.dua.u-b6rd@example.com",
+  "phone": "+916332366059",
+  "firstName": "Avi",
+  "lastName": "Dua",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "693, Raja Marg",
+    "city": "Allahabad",
+    "state": "Maharashtra",
+    "postalCode": "543527",
+    "country": "IN"
+  }
+}

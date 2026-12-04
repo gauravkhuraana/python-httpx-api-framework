@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1134368c-a8e2-4ed0-9188-c05485c4f895
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "indali.bumb.u-lmda@example.com",
+  "phone": "+910009426199",
+  "firstName": "Indali",
+  "lastName": "Bumb",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "941\nPingle Street",
+    "city": "Khora ",
+    "state": "Chhattisgarh",
+    "postalCode": "009505",
+    "country": "IN"
+  }
+}

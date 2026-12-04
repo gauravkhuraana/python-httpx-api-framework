@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c7a7155b-d68e-4d1d-90c1-50a7b2244deb
+content-length: 318
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-n8wklk",
+  "displayName": "Dar, Dey and Chakraborty",
+  "category": "broadband",
+  "description": "Rerum recusandae accusantium pariatur labore aut.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

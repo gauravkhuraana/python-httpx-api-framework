@@ -1,0 +1,15 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/simulate/echo
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 246f4677-0071-453a-a9c7-0184fea7e756
+content-length: 17
+content-type: application/json
+x-api-key: ***
+
+{
+  "hello": "world"
+}

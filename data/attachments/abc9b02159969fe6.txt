@@ -1,0 +1,82 @@
+Status: 200  (845 ms)
+
+date: Fri, 04 Dec 2026 13:39:35 GMT
+content-type: application/json
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 67
+x-ratelimit-reset: 1796391635
+x-request-id: 2e3b8b20-0620-48f7-9a6e-d13561e3862e
+x-response-time-ms: 797
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iZJ1Eo79gn3CvFSM2uiww8bVlJqENbhfb9ON%2FE6Xd9PULwIOnDdacMRtN1VIg9gZ1am7zxnf%2BmYNa7h5kuUiB14R9Um0q0QGnehSYBwJi%2FHu5CrUNULs6lw5rREwZ43G0h%2By%2FpM7jkogiVqh%2B57UoXq%2FfweC9Xju64iMBSmSoPRXc7PhJQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a64b37d00ab903f3-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "category": "broadband",
+      "count": 33,
+      "displayName": "Broadband"
+    },
+    {
+      "category": "credit_card",
+      "count": 26,
+      "displayName": "Credit Card"
+    },
+    {
+      "category": "dth",
+      "count": 5,
+      "displayName": "Dth"
+    },
+    {
+      "category": "electricity",
+      "count": 83,
+      "displayName": "Electricity"
+    },
+    {
+      "category": "gas",
+      "count": 11,
+      "displayName": "Gas"
+    },
+    {
+      "category": "insurance",
+      "count": 8,
+      "displayName": "Insurance"
+    },
+    {
+      "category": "loan",
+      "count": 2,
+      "displayName": "Loan"
+    },
+    {
+      "category": "municipal_tax",
+      "count": 4,
+      "displayName": "Municipal Tax"
+    },
+    {
+      "category": "telecom",
+      "count": 569,
+      "displayName": "Telecom"
+    },
+    {
+      "category": "water",
+      "count": 11,
+      "displayName": "Water"
+    }
+  ],
+  "meta": {
+    "requestId": "2e3b8b20-0620-48f7-9a6e-d13561e3862e",
+    "timestamp": "2026-12-04T13:39:35.852Z",
+    "version": "v1"
+  }
+}

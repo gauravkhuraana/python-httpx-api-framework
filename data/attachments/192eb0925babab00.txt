@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a3b2c41b-d195-47a2-8cba-ebb8e7112939
+content-length: 298
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ryrep2",
+  "displayName": "Ravi and Sons",
+  "category": "water",
+  "description": "Culpa laboriosam in cum perspiciatis ad cum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

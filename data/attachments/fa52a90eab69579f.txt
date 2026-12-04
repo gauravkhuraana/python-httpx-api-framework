@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f8a4afd6-4913-4b4b-aa4e-07ab41df6ea4
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "mohammed.master.u-c3sw@example.com",
+  "phone": "+910041240551",
+  "firstName": "Mohammed",
+  "lastName": "Master",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "52/62\nBawa Marg",
+    "city": "Nandyal",
+    "state": "Manipur",
+    "postalCode": "667660",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e9084b47-1c8a-48bb-9055-a518eb2724fc
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-a8e8fbd7",
+  "billerId": "biller-389ed5bf",
+  "customerIdentifier": "0017417553",
+  "customerName": "Ekaraj Jha",
+  "nickname": "Quaerat",
+  "amount": 4231.84,
+  "currency": "INR",
+  "dueDate": "2026-12-14",
+  "billPeriod": "May 1976",
+  "status": "pending"
+}

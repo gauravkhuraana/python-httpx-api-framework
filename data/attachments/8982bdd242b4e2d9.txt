@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0d719ab7-9a34-460a-9b07-d03b7e9b97c8
+content-length: 259
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ronith.venkatesh.u-6cqm@example.com",
+  "phone": "+917939836357",
+  "firstName": "Ronith",
+  "lastName": "Venkatesh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 93, Mangal Path",
+    "city": "Rampur",
+    "state": "Madhya Pradesh",
+    "postalCode": "816185",
+    "country": "IN"
+  }
+}

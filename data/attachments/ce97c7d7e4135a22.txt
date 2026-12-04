@@ -1,0 +1,31 @@
+Status: 401  (634 ms)
+
+date: Fri, 04 Dec 2026 13:39:28 GMT
+content-type: application/json
+content-length: 178
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 95
+x-ratelimit-reset: 1796391627
+x-request-id: 6291c070-0f3e-43e1-882f-641b863fac11
+x-response-time-ms: 532
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tGWu%2Bc9QxQRzDklHZn9yXxOcwhCV8FWx9NBEWgtZ1j79Ib2QWYucVa8JzF%2B90%2F3nkfM0VqPg3ftuGpSlzXQTapva30tb9KFyClfCfFrY6vL1JE5ZEF1%2FPqivtADqBlWGWlK51K4Y84vQvub7QIXTXkRHp9emNvDdM42XgNN8VaL47X9xog%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a64b37a08caa5b23-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_CLIENT",
+    "message": "Invalid client credentials",
+    "traceId": "6291c070-0f3e-43e1-882f-641b863fac11",
+    "timestamp": "2026-12-04T13:39:28.039Z"
+  }
+}
