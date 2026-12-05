@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 5b448888-0428-41da-9ce2-472531200176
+content-length: 277
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-f1y9zn",
+  "displayName": "Din PLC",
+  "description": "Earum dolore maxime commodi recusandae officiis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

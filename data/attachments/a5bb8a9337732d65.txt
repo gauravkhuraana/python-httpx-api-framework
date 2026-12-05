@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: aa2620e4-4855-40b8-aacb-308913ea92e4
+content-length: 284
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Mishra Group",
+  "category": "water",
+  "description": "Nobis labore adipisci necessitatibus a distinctio sed.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

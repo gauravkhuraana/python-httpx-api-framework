@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 944c14ac-99d6-4398-be01-f443a13b79ed
+content-length: 282
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-v3br3x",
+  "category": "electricity",
+  "description": "Magnam voluptas iusto placeat id nisi animi officia.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

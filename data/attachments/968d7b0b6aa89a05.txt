@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c0116067-21f5-40aa-bb2b-4f4872eae79d
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "frederick.ramanathan.u-ul5t@example.com",
+  "phone": "+912114836068",
+  "firstName": "Frederick",
+  "lastName": "Ramanathan",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 17\nKari Ganj",
+    "city": "Orai",
+    "state": "Nagaland",
+    "postalCode": "168354",
+    "country": "IN"
+  }
+}

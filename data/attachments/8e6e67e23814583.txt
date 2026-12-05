@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b4e4ea44-adff-4ad4-811e-5ddb9e8b6d2e
+content-length: 279
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-w7p27q",
+  "displayName": "Sarkar and Sons",
+  "category": "gas",
+  "description": "Voluptas occaecati autem.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

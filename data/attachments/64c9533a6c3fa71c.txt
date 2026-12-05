@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2340d5ab-d69f-40a1-8109-5d1e7ce176e1
+content-length: 305
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-c3w5al",
+  "displayName": "Dube Group",
+  "category": "water",
+  "description": "Eveniet minima velit magni quae consectetur inventore.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

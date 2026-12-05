@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 95c2aebd-bfcd-4bc3-bbcc-f755c0a48bf3
+content-length: 287
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-u6jwne",
+  "displayName": "Kala Inc",
+  "category": "water",
+  "description": "Possimus tenetur labore sint non iure.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

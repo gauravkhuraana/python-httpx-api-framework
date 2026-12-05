@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1edbe514-93a7-44e1-a394-a9f6b49270e7
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "yochana.luthra.u-btob@example.com",
+  "phone": "+917628278277",
+  "firstName": "Yochana",
+  "lastName": "Luthra",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 60, Natarajan",
+    "city": "Kollam",
+    "state": "Bihar",
+    "postalCode": "486456",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e4cb63b5-f60a-49ed-a6cf-fe9437952cde
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-162fc132",
+  "billerId": "biller-fd9b4e50",
+  "customerIdentifier": "4729191132",
+  "customerName": "Brinda Singh",
+  "nickname": "Itaque",
+  "amount": 3300.09,
+  "currency": "INR",
+  "dueDate": "2026-12-13",
+  "billPeriod": "July 1984",
+  "status": "pending"
+}

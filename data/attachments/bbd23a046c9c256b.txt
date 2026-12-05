@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a521b0db-d703-4290-a719-04b6e63cb52e
+content-length: 303
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-cuhv8y",
+  "displayName": "Prakash Group",
+  "category": "broadband",
+  "description": "Natus deserunt libero possimus ratione harum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
