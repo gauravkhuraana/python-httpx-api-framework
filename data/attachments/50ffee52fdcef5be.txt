@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cdde3f72-42de-44f9-943a-12f54ae5be91
+content-length: 236
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "gavin.loke.u-gd75@example.com",
+  "phone": "+911708111060",
+  "firstName": "Gavin",
+  "lastName": "Loke",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "25/921\nPradhan",
+    "city": "Berhampore",
+    "state": "Assam",
+    "postalCode": "558117",
+    "country": "IN"
+  }
+}

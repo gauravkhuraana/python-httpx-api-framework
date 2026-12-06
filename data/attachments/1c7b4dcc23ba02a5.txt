@@ -1,0 +1,10 @@
+GET https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-does-not-exist
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a83d8240-ef93-454b-931d-6ce745d38f33
+x-api-key: ***
+

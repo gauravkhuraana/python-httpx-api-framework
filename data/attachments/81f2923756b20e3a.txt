@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f4ac187f-e1ba-46e1-91d4-92d03561c278
+content-length: 301
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ugnb5n",
+  "displayName": "Kata Group",
+  "category": "gas",
+  "description": "Aspernatur ipsum ipsum culpa totam nobis asperiores.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

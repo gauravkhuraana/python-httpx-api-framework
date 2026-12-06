@@ -1,0 +1,52 @@
+Status: 200  (752 ms)
+
+date: Sun, 06 Dec 2026 09:52:28 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sun, 06 Dec 2026 09:52:27 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 16
+x-ratelimit-reset: 1796550808
+x-request-id: c0d00516-e280-4772-a405-f4403c967c8c
+x-response-time-ms: 734
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AMJzq%2Bl0xgh%2BBstspgdMgagFpZs64zMES5UMuzruBu6hKi8mVDMQk6qDKDeDsE%2B6Irv7b9LgVBFBSKKCV6Pg1grYmqe9gKoCmtF8%2BpDcQIiI4ByBmHGiH%2FU7pGP4An5mH5zkVz3LpYqWUuGBR0iSdneUQP60EKpPVJ%2B8OEA%2F3GzeLMGH3g%3D%3D"}]}
+etag: W/"e7f7dccb4e29893908eac92ccc4655c6"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a65a65e04eb00be5-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-2a4224fd",
+    "email": "peter.rastogi.u-fa6k@example.com",
+    "phone": "+913271007349",
+    "firstName": "Peter",
+    "lastName": "Rastogi",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "03, Chhabra Zila",
+      "line2": null,
+      "city": "Secunderabad",
+      "state": "Haryana",
+      "postalCode": "629689",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-06T09:52:27.715Z",
+    "updatedAt": "2026-12-06T09:52:27.715Z"
+  },
+  "meta": {
+    "requestId": "c0d00516-e280-4772-a405-f4403c967c8c",
+    "timestamp": "2026-12-06T09:52:28.948Z",
+    "version": "v1"
+  }
+}

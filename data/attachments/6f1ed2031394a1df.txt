@@ -1,0 +1,151 @@
+Status: 200  (1031 ms)
+
+date: Sun, 06 Dec 2026 09:52:10 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=20&category=electricity>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=2&limit=20&category=electricity>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=5&limit=20&category=electricity>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 91
+x-ratelimit-reset: 1796550789
+x-request-id: edc0a608-4be8-4748-a2df-4411c20d174e
+x-response-time-ms: 999
+x-total-count: 85
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ul7e0y2Q0ZUX%2BC7EYy3WdsBkB9gcyTFN3WQOJ0Hncl981haBmufAt37j9hHRLctAmU8PJI4dZUKWjcWxQBidF%2FVOfdxQChQihqoOZmmz%2BfSP95vSkzlBeCbrRzvPHtl38FVr8E%2F2HEH%2FmSt4UKyRbN81anu9ubDkH7RgES5a4kP6T5SEBA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a65a656b7d05f674-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-adani-electricity",
+      "name": "adani",
+      "displayName": "Adani Electricity Mumbai",
+      "category": "electricity",
+      "logoUrl": "https://example.com/logos/adani.png",
+      "description": "Adani Electricity bill payment",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card",
+        "net_banking",
+        "wallet"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Account Number",
+      "customerIdPattern": "^[0-9]{9,12}$",
+      "isActive": true,
+      "createdAt": "2025-12-18 13:17:51",
+      "updatedAt": "2025-12-18 13:17:51"
+    },
+    {
+      "id": "biller-f0186794",
+      "name": "electricity_2iRUqUeGEr7Q",
+      "displayName": "Auer, Gibson and Ruecker Electricity",
+      "category": "electricity",
+      "logoUrl": "https://picsum.photos/seed/OjlfwBPD/1223/1582",
+      "description": "Horizontal executive solution",
+      "supportedPaymentModes": [
+        "upi",
+        "net_banking"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 315,
+      "maxAmount": 15069,
+      "customerIdLabel": "version Number",
+      "customerIdPattern": "^[A-Z]{2}[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-01-25T14:47:20.067Z",
+      "updatedAt": "2026-01-25T14:47:20.067Z"
+    },
+    {
+      "id": "biller-6d3be4b7",
+      "name": "bescom_test-1768335231982-m1do1f",
+      "displayName": "BESCOM Electricity",
+      "category": "electricity",
+      "logoUrl": "https://example.com/logo.png",
+      "description": "Bangalore Electricity Supply Company",
+      "supportedPaymentModes": [
+        "upi",
+        "net_banking"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 100,
+      "maxAmount": 50000,
+      "customerIdLabel": "RR Number",
+      "customerIdPattern": "^[A-Z]{2}[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-01-13T20:14:09.490Z",
+      "updatedAt": "2026-01-13T20:14:09.490Z"
+    },
+    {
+      "id": "biller-5b5495a2",
+      "name": "bescom_test-1768335472424-wtdo6r",
+      "displayName": "BESCOM Electricity",
+      "category": "electricity",
+      "logoUrl": "https://example.com/logo.png",
+      "description": "Bangalore Electricity Supply Company",
+      "supportedPaymentModes": [
+        "upi",
+        "net_banking"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 100,
+      "maxAmount": 50000,
+      "customerIdLabel": "RR Number",
+      "customerIdPattern": "^[A-Z]{2}[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-01-13T20:18:14.522Z",
+      "updatedAt": "2026-01-13T20:18:14.522Z"
+    },
+    {
+      "id": "biller-e7d3321a",
+      "name": "bescom_test-1768335648442-hqtym7",
+      "displayName": "BESCOM Electricity",
+      "category": "electricity",
+      "logoUrl": "https://example.com/logo.png",
+      "description": "Bangalore Electricity Supply Company",
+      "supportedPaymentModes": [
+        "upi",
+        "net_banking"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 100,
+      "maxAmount": 50000,
+      "customerIdLabel": "RR Number",
+      "customerIdPattern": "^[A-Z]{2}[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-01-13T20:21:11.560Z",
+      "updatedAt": "2026-01-13T20:21:11.560Z"
+    },
+    {
+      "id": "biller-0d886f75",
+      "name": "bescom_test-1768335821575-6hoxn6",
+      "displayName": "BESCOM Electricity",
+      "category": "electricity",
+      "logoUrl": "https://example.com/logo.png",
+      "description": "Bangalore Electricity Supply Company",
+      "supportedPaymentModes": [
+        "upi",
+        "net_banking"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 100,
+      "maxAmount": 50000,
+    

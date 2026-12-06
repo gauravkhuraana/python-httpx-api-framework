@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-ba8e71e8
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1e7c8a5f-9090-4850-a268-610163fe43fd
+content-length: 303
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-es4de9",
+  "displayName": "Updated Biller",
+  "category": "electricity",
+  "description": "Est quisquam tenetur sed ratione est quod.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

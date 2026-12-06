@@ -1,0 +1,109 @@
+Status: 200  (1021 ms)
+
+date: Sun, 06 Dec 2026 09:52:26 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1038&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 27
+x-ratelimit-reset: 1796550805
+x-request-id: 6de40939-f2f5-4cf6-abde-2bd6102f3779
+x-response-time-ms: 982
+x-total-count: 5190
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Wj7prhC7bpMC8D66AiKay9ldNSIW0mZdu7Bx4sPRnQVPdF9m7pT7WBB3e53qUppJJlkAxuXPtCGq0bcvmYqpTiHsfEj%2BhPKsRnydyLIm2%2FZHpzDPfN0izqFwO6lUNcyQ1b7Xa0ITt4ZrdR1h8bF4Exk4rYtjEb57HqhIcV0RL1KjA7ytCA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a65a65ccda0c19f3-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-444b9b35",
+      "email": "panini.joshi.u-61yd@example.com",
+      "phone": "+914170660226",
+      "firstName": "Panini",
+      "lastName": "Joshi",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 362\nLata Street",
+        "line2": null,
+        "city": "Karnal",
+        "state": "Tamil Nadu",
+        "postalCode": "772542",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-06T09:52:19.545Z",
+      "updatedAt": "2026-12-06T09:52:19.545Z"
+    },
+    {
+      "id": "user-e1b0fd14",
+      "email": "gavin.loke.u-gd75@example.com",
+      "phone": "+911708111060",
+      "firstName": "Gavin",
+      "lastName": "Loke",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "25/921\nPradhan",
+        "line2": null,
+        "city": "Berhampore",
+        "state": "Assam",
+        "postalCode": "558117",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-06T09:52:17.132Z",
+      "updatedAt": "2026-12-06T09:52:17.132Z"
+    },
+    {
+      "id": "user-0a5c5aa0",
+      "email": "850274e74ee34b345f29-0ec9604b57251f12c5c8-1796531526292@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-06T04:32:07.045Z",
+      "updatedAt": "2026-12-06T04:32:07.045Z"
+    },
+    {
+      "id": "user-ccfcd181",
+      "email": "850274e74ee34b345f29-0ec9604b57251f12c5c8-1796531500726@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-06T04:31:41.353Z",
+      "updatedAt": "2026-12-06T04:31:41.353Z"
+    },
+    {
+      "id": "user-40591ad1",
+      "email": "850274e74ee34b345f29-0ec9604b57251f12c5c8-1796531288053@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-06T04:28:08.806Z",
+      "updatedAt": "2026-12-06T04:28:08.806Z"
+    }
+  ],
+  "meta": {
+    "requestId": "6de40939-f2f5-4cf6-abde-2bd6102f3779",
+    "timestamp": "2026-12-06T09:52:26.094Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5190,
+      "totalPages": 1038,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

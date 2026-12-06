@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d74021cf-493c-469f-83fa-14294f78993e
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "zinal.saran.u-v7cx@example.com",
+  "phone": "+912157912391",
+  "firstName": "Zinal",
+  "lastName": "Saran",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "025, Karnik Nagar",
+    "city": "Madurai",
+    "state": "Bihar",
+    "postalCode": "760404",
+    "country": "IN"
+  }
+}

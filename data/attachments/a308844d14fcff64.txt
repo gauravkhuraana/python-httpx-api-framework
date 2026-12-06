@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3b4a05fd-815a-4c65-b5e0-0c9ecd71249d
+content-length: 247
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "manbir.wadhwa.u-sjar@example.com",
+  "phone": "+911230129059",
+  "firstName": "Manbir",
+  "lastName": "Wadhwa",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "12\nTripathi Chowk",
+    "city": "Pondicherry",
+    "state": "Sikkim",
+    "postalCode": "989737",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 494cc59e-ec7e-439b-acb6-48738b842285
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "bimala.mishra.u-mvgt@example.com",
+  "phone": "+913554812458",
+  "firstName": "Bimala",
+  "lastName": "Mishra",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "78\nMutti Road",
+    "city": "Proddatur",
+    "state": "Madhya Pradesh",
+    "postalCode": "277879",
+    "country": "IN"
+  }
+}
