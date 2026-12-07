@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-70f2152f
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c82a7134-0dbe-4185-94d1-3c3115065ffb
+content-length: 297
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-prm2dc",
+  "displayName": "Updated Biller",
+  "category": "telecom",
+  "description": "Error illum saepe voluptatibus sapiente.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

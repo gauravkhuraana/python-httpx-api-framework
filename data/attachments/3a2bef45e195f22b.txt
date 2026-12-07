@@ -1,0 +1,29 @@
+Status: 200  (416 ms)
+
+date: Mon, 07 Dec 2026 10:58:03 GMT
+content-type: application/json
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1796641143
+x-request-id: 041ee28a-c471-46ae-b52e-1fe4d769c3c2
+x-response-time-ms: 358
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kHiYb6fFpe%2Bvi7xA8Rf7iTseW%2FvsagMMsoHqV5fDNNN1Aa7szg%2BF1Vj3VU%2BjjQbweP1Nk2uRNiT%2BSfL5dzEMHKm7MMfQ3nuHZoQGFoSXDwwDBKAFD32l%2F62S3dtRY20MXGwetyFTkcKRdYFqboCZYj5vWd%2FMA%2BiNb6hnQ6jcH5lttSeeyQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303517967169d-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "access_token": "***",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "scope": "read:all write:all",
+  "created_at": 1796641083
+}

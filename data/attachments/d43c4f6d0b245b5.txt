@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c7dd335e-59fc-4aff-887d-d2f8b70f431d
+content-length: 252
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-u9k9lu",
+  "displayName": "Tata-Toor",
+  "description": "Velit tempore quidem.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

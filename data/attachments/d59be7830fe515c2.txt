@@ -1,0 +1,52 @@
+Status: 200  (617 ms)
+
+date: Mon, 07 Dec 2026 10:58:18 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 07 Dec 2026 10:58:17 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 18
+x-ratelimit-reset: 1796641157
+x-request-id: db9ab70a-8b73-4ab9-9677-a6a5d5d44c35
+x-response-time-ms: 567
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=F2hyMUut3xHhQCQ%2BH9G9XBcpezgsVtWjXgsBmHdu0UzBU9eLigHuqJl0LtfWmeeVHvddGZUXJCDyh4wza4Uxdoe%2Fh%2FrEaANcEjRZlnNRqYGbDwf5YbTZy8yV9uY8D0BCI%2BqcgBrttgorBLYc%2FPL3b4hmMDhhvlLsi3HG3ke1jbum95w2uw%3D%3D"}]}
+etag: W/"8a8a5854293476ab69fd8ef2567675f7"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303ae2b43f8d5-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-2cc43d43",
+    "email": "tanmayi.bhatnagar.u-domb@example.com",
+    "phone": "+917185796828",
+    "firstName": "Tanmayi",
+    "lastName": "Bhatnagar",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 073\nMangal Zila",
+      "line2": null,
+      "city": "Kochi",
+      "state": "Jharkhand",
+      "postalCode": "544558",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-07T10:58:17.534Z",
+    "updatedAt": "2026-12-07T10:58:17.534Z"
+  },
+  "meta": {
+    "requestId": "db9ab70a-8b73-4ab9-9677-a6a5d5d44c35",
+    "timestamp": "2026-12-07T10:58:18.533Z",
+    "version": "v1"
+  }
+}

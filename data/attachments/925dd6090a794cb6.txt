@@ -1,0 +1,117 @@
+Status: 200  (765 ms)
+
+date: Mon, 07 Dec 2026 10:58:18 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1048&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 18
+x-ratelimit-reset: 1796641157
+x-request-id: 191ce91c-648e-4059-ae7a-f368dd0f74da
+x-response-time-ms: 724
+x-total-count: 5239
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xhj3ML1OUAGTiS4lkP3OJ1mVAHiHmeE1MCvcItNSPMaYafDP2MuulmsCuVj0U6TkbxcirMJoxvpIlW%2BlIB0rzqOrQp4nVr2uso7XsmgRTuwl7mRBo0m3lCGlhh61n1qdhAyX4N4lKk65O5xq0hJyhvMCUUHkhBMwORziU%2FvciSw814Jwqw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303ae0f0e92a6-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-02cbfc85",
+      "email": "balhaar.cherian.u-0wnp@example.com",
+      "phone": "+917608065242",
+      "firstName": "Balhaar",
+      "lastName": "Cherian",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "12/009, Chadha Street",
+        "line2": null,
+        "city": "Proddatur",
+        "state": "Goa",
+        "postalCode": "686932",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-07T10:58:17.597Z",
+      "updatedAt": "2026-12-07T10:58:17.597Z"
+    },
+    {
+      "id": "user-2cc43d43",
+      "email": "tanmayi.bhatnagar.u-domb@example.com",
+      "phone": "+917185796828",
+      "firstName": "Tanmayi",
+      "lastName": "Bhatnagar",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 073\nMangal Zila",
+        "line2": null,
+        "city": "Kochi",
+        "state": "Jharkhand",
+        "postalCode": "544558",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-07T10:58:17.534Z",
+      "updatedAt": "2026-12-07T10:58:17.534Z"
+    },
+    {
+      "id": "user-989fc4f6",
+      "email": "bahadurjit.prashad.u-clf7@example.com",
+      "phone": "+911349637373",
+      "firstName": "Bahadurjit",
+      "lastName": "Prashad",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "79/02, Bir Road",
+        "line2": null,
+        "city": "Amravati",
+        "state": "Meghalaya",
+        "postalCode": "883293",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-07T10:58:09.605Z",
+      "updatedAt": "2026-12-07T10:58:09.605Z"
+    },
+    {
+      "id": "user-0acadd35",
+      "email": "850274e74ee34b345f29-0ec9604b57251f12c5c8-1796595062923@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-06T22:11:03.581Z",
+      "updatedAt": "2026-12-06T22:11:03.581Z"
+    },
+    {
+      "id": "user-0960903b",
+      "email": "850274e74ee34b345f29-0ec9604b57251f12c5c8-1796595014400@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-06T22:10:15.255Z",
+      "updatedAt": "2026-12-06T22:10:15.255Z"
+    }
+  ],
+  "meta": {
+    "requestId": "191ce91c-648e-4059-ae7a-f368dd0f74da",
+    "timestamp": "2026-12-07T10:58:18.650Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5239,
+      "totalPages": 1048,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

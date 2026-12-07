@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b34a04c8-76f1-47e4-96f4-7ea15dcce7fd
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-989fc4f6",
+  "billerId": "biller-ca846897",
+  "customerIdentifier": "0309324329",
+  "customerName": "Geetika Anne",
+  "nickname": "Soluta",
+  "amount": 2790.18,
+  "currency": "INR",
+  "dueDate": "2026-12-19",
+  "billPeriod": "August 1993",
+  "status": "pending"
+}

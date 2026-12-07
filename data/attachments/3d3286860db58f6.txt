@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2063d1a0-2817-4763-b8c5-951ee860798f
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "charan.banik.u-hw3h@example.com",
+  "phone": "+913497949831",
+  "firstName": "Charan",
+  "lastName": "Banik",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "56/019\nWason Road",
+    "city": "Amroha",
+    "state": "Goa",
+    "postalCode": "125528",
+    "country": "IN"
+  }
+}

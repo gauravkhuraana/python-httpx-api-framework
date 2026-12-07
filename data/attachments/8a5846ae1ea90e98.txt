@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 35350e05-90a6-43df-b316-4e7eda482c0a
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-6aec3965",
+  "billerId": "biller-59567e02",
+  "customerIdentifier": "8099207186",
+  "customerName": "Daniel Yohannan",
+  "nickname": "Fugit",
+  "amount": 4233.07,
+  "currency": "INR",
+  "dueDate": "2026-12-11",
+  "billPeriod": "February 2011",
+  "status": "pending"
+}

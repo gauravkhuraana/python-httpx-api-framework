@@ -1,0 +1,55 @@
+Status: 200  (563 ms)
+
+date: Mon, 07 Dec 2026 10:58:06 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 07 Dec 2026 10:58:05 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1796641145
+x-request-id: f2accfc7-630c-468c-b726-dec19d860dc2
+x-response-time-ms: 529
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5CwVaMp9MIXmN%2Fzfgq3oGoB%2BW%2Bpp3GZbea%2Bk3p3ekvJdyYRttXgl6RKXYjwW%2FqKHgNd1Bn%2ByIX9WYpn%2F6GPbcTX8nXwDmzI12xKU1yPDV%2BEOJcre3gz%2Fh0n1u79lQOk470Lo0yyu1%2FCp5ltOLSKIgZwiWnc6DQBaUkzrty4uoKslKeDjZA%3D%3D"}]}
+etag: W/"9ec744172d4aa440d8238d890b04cccd"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303606ec59b1c-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-582b93d3",
+    "userId": "user-9c9e38ce",
+    "billerId": "biller-410fc2f7",
+    "billerName": "Gara-Hegde",
+    "billerCategory": "water",
+    "customerIdentifier": "0221230776",
+    "customerName": "Gaurangi Deol",
+    "nickname": "Hic",
+    "amount": {
+      "value": 523.58,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-17",
+    "billDate": null,
+    "billPeriod": "January 1999",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-07T10:58:05.114Z",
+    "updatedAt": "2026-12-07T10:58:05.114Z"
+  },
+  "meta": {
+    "requestId": "f2accfc7-630c-468c-b726-dec19d860dc2",
+    "timestamp": "2026-12-07T10:58:06.053Z",
+    "version": "v1"
+  }
+}

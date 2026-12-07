@@ -1,0 +1,18 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/payments
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8a858e6b-be79-45a1-99c0-d7c21f5c9cf4
+content-length: 94
+content-type: application/json
+x-api-key: ***
+
+{
+  "billId": "bill-70f97f75",
+  "amount": 2790.18,
+  "currency": "INR",
+  "paymentMethodId": "pm-upi-4b8ac0"
+}

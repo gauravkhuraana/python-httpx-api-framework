@@ -1,0 +1,63 @@
+Status: 200  (562 ms)
+
+date: Mon, 07 Dec 2026 10:58:15 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 07 Dec 2026 10:58:13 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 37
+x-ratelimit-reset: 1796641154
+x-request-id: 5ecbe395-0050-452a-8493-c82103c8fbb5
+x-response-time-ms: 544
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=91lKc4lv7BXjSudYVUZPW774P8CWNmhhTTWZ7hFdt5NuiLDNVld1OwJQxECTGzCv8YCP6fw2%2BqZDl4NMAPRX61HTwh57JlsQidbVFQB%2BZKJt%2BMbbz6uunqHT0f3igaCujrDE%2FKvAbyz8h%2FT9XBR41sk4RfPuYcI2%2BMdE1REjyTjk8tBkdQ%3D%3D"}]}
+etag: W/"3e0015a24f61f15f03e0e279b3d13008"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303986ea3169d-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-85b5dede",
+    "billId": "bill-70f97f75",
+    "userId": "user-989fc4f6",
+    "billerName": "Sodhi and Sons",
+    "billNickname": "Soluta",
+    "customerIdentifier": "0309324329",
+    "amount": {
+      "value": 2790.18,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 2790.18,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-4b8ac0",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261207KL8B20",
+    "referenceNumber": "REF964770772709",
+    "billerReference": "BLRE52DB329-6",
+    "processedAt": "2026-12-07T10:58:13.537Z",
+    "createdAt": "2026-12-07T10:58:13.537Z",
+    "updatedAt": "2026-12-07T10:58:13.537Z"
+  },
+  "meta": {
+    "requestId": "5ecbe395-0050-452a-8493-c82103c8fbb5",
+    "timestamp": "2026-12-07T10:58:15.016Z",
+    "version": "v1"
+  }
+}

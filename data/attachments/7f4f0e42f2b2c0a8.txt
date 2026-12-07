@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 18239a5e-e93b-413d-b108-d7f2901683c9
+content-length: 286
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-lvjt19",
+  "displayName": "Gara-Hegde",
+  "category": "water",
+  "description": "Deleniti itaque eligendi fuga nisi.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

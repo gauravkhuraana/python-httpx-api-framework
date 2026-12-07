@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e0f27b9c-f30d-4ab3-925e-42467082a7cc
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "balhaar.cherian.u-0wnp@example.com",
+  "phone": "+917608065242",
+  "firstName": "Balhaar",
+  "lastName": "Cherian",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "12/009, Chadha Street",
+    "city": "Proddatur",
+    "state": "Goa",
+    "postalCode": "686932",
+    "country": "IN"
+  }
+}

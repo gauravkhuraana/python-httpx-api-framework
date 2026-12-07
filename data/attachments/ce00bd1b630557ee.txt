@@ -1,0 +1,167 @@
+Status: 200  (775 ms)
+
+date: Mon, 07 Dec 2026 10:58:12 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=20&category=telecom>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=2&limit=20&category=telecom>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=29&limit=20&category=telecom>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 52
+x-ratelimit-reset: 1796641151
+x-request-id: dff03920-a226-4458-92c8-8c352485aab0
+x-response-time-ms: 724
+x-total-count: 570
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Z78I9Ej78CHvG7gOkufThN%2BRFKGC51Rqjv0n2oAVak3AuvnEFiuVruqiWJz0bSSpBwnBoBfwkjFfQ3UMoSx9V%2BrXUGaGXYCNC9qxtS3FCCw5M0UoUB0ys1yj%2BCxiQDi%2BVSdyGTgDuUvh%2BCiBak4qf7qa74uOkFobhMs53ckq9zyXGdi3Xw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66303876cad1b68-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-att-wireless",
+      "name": "att",
+      "displayName": "AT&T Wireless",
+      "category": "telecom",
+      "logoUrl": "https://example.com/logos/att.png",
+      "description": "AT&T wireless phone bill payment",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card",
+        "net_banking",
+        "wallet"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 10000,
+      "customerIdLabel": "Account Number",
+      "customerIdPattern": "^[0-9]{9,12}$",
+      "isActive": true,
+      "createdAt": "2025-12-18 13:17:51",
+      "updatedAt": "2025-12-18 13:17:51"
+    },
+    {
+      "id": "biller-8437b3aa",
+      "name": "airtel_test-1768335472424-4p2dx",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 5000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-13T20:18:13.720Z",
+      "updatedAt": "2026-01-13T20:18:13.720Z"
+    },
+    {
+      "id": "biller-62fb8223",
+      "name": "airtel_test-1768335648442-20uj6c",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 5000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-13T20:21:10.766Z",
+      "updatedAt": "2026-01-13T20:21:10.766Z"
+    },
+    {
+      "id": "biller-0848965a",
+      "name": "airtel_test-1768335821575-k77lqt",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 5000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-13T20:24:02.177Z",
+      "updatedAt": "2026-01-13T20:24:02.177Z"
+    },
+    {
+      "id": "biller-8d625131",
+      "name": "airtel_test-1768336471377-l2cbb",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 5000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-13T20:34:55.007Z",
+      "updatedAt": "2026-01-13T20:34:55.007Z"
+    },
+    {
+      "id": "biller-f3dd8663",
+      "name": "airtel_test-1768498132640-xjld8q",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 5000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-15T17:29:10.296Z",
+      "updatedAt": "2026-01-15T17:29:10.296Z"
+    },
+    {
+      "id": "biller-5005f7e0",
+      "name": "airtel_test-1768661094428-djilto",
+      "displayName": "Airtel Mobile",
+      "category": "telecom",
+  
