@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e7c14284-cdd6-415c-884c-d7e2c309095d
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "finn.minhas.u-9qj3@example.com",
+  "phone": "+913640519112",
+  "firstName": "Finn",
+  "lastName": "Minhas",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "23/77, Cherian Ganj",
+    "city": "Bilaspur",
+    "state": "Himachal Pradesh",
+    "postalCode": "370866",
+    "country": "IN"
+  }
+}

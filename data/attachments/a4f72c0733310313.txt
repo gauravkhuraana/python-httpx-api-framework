@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3a32ddc0-18e2-41bc-84be-f7ddca879f84
+content-length: 256
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Nagar PLC",
+  "category": "water",
+  "description": "Neque voluptates eveniet sed.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 01de9554-9418-43fb-9474-c14d6503c3e4
+content-length: 256
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "neelima.merchant.u-16lj@example.com",
+  "phone": "+913226030501",
+  "firstName": "Neelima",
+  "lastName": "Merchant",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 270\nKrishnan Road",
+    "city": "Chennai",
+    "state": "Manipur",
+    "postalCode": "015007",
+    "country": "IN"
+  }
+}

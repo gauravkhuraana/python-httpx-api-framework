@@ -1,0 +1,52 @@
+Status: 201  (1516 ms)
+
+date: Tue, 08 Dec 2026 12:48:28 GMT
+content-type: application/json
+content-length: 557
+connection: close
+location: /v1/bills/bill-9baf01a7
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 1796734167
+x-request-id: 49aad0fa-7d3a-49f1-b566-eacfb503f229
+x-response-time-ms: 1451
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iLQMbrz7wIuXf%2F8iwtExQsJIgnSjO5%2BeoT2qH3op7PNTr9RlYc5%2BRzq11HVDsP7Y9ovuixsQb%2FeiBLNuj6NMl7cD%2Bm1AhWkV6jmTqbCZEWsRkW7%2FKdQ5VPDygXxpCFWTQbCjUiQnJ4TlrDI8b%2FtY4ISYRAlaANxJsnrZqZkg3mFgklxsAA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a66be2699b4c0d0c-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-9baf01a7",
+    "userId": "user-390ed74a",
+    "billerId": "biller-52f6d341",
+    "billerName": "Wadhwa-Kuruvilla",
+    "customerIdentifier": "0831775442",
+    "customerName": "Anay Yogi",
+    "nickname": "Occaecati",
+    "amount": {
+      "value": 1023.41,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-26",
+    "billDate": null,
+    "billPeriod": "January 2025",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-08T12:48:28.128Z",
+    "updatedAt": "2026-12-08T12:48:28.128Z"
+  },
+  "meta": {
+    "requestId": "49aad0fa-7d3a-49f1-b566-eacfb503f229",
+    "timestamp": "2026-12-08T12:48:28.613Z",
+    "version": "v1"
+  }
+}

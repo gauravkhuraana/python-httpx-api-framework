@@ -1,0 +1,57 @@
+Status: 200  (764 ms)
+
+date: Tue, 08 Dec 2026 12:48:29 GMT
+content-type: application/json
+transfer-encoding: chunked
+connection: close
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 08 Dec 2026 12:48:28 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1796734168
+x-request-id: 6a88b03a-60ce-4551-876d-3d348dd214ab
+x-response-time-ms: 715
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ml3LNxzgbreHDEmMWCWp1%2Bq4wFms0PzeWVvX0NZEwgE321ivr51DgtBLVkI31KdDwOiBG2BDyRGStMLFfO08PQ4KeDM0Efe5VX8d9tCvd2yqAJESZBlukrQQjZSKalGytJR9W1WfTHmPhprPsvh4fK6bcXSiQ7LHWTVKKm12ab%2B%2B6sPlkw%3D%3D"}]}
+etag: W/"dde49507f816850586c5d8d5f07101c5"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a66be2731f0838e8-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-9baf01a7",
+    "userId": "user-390ed74a",
+    "billerId": "biller-52f6d341",
+    "billerName": "Wadhwa-Kuruvilla",
+    "billerCategory": "water",
+    "customerIdentifier": "0831775442",
+    "customerName": "Anay Yogi",
+    "nickname": "Occaecati",
+    "amount": {
+      "value": 1023.41,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-26",
+    "billDate": null,
+    "billPeriod": "January 2025",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-08T12:48:28.128Z",
+    "updatedAt": "2026-12-08T12:48:28.128Z"
+  },
+  "meta": {
+    "requestId": "6a88b03a-60ce-4551-876d-3d348dd214ab",
+    "timestamp": "2026-12-08T12:48:29.392Z",
+    "version": "v1"
+  }
+}

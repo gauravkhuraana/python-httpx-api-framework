@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f1484639-3244-4768-8779-c483665806c8
+content-length: 284
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-gi1q7r",
+  "displayName": "Rai LLC",
+  "category": "telecom",
+  "description": "Nostrum fuga beatae atque facilis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

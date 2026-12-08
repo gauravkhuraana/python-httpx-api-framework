@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: fe2f656c-9484-4d94-83f5-5111bbf19869
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "orinder.golla.u-ebow@example.com",
+  "phone": "+910096184432",
+  "firstName": "Orinder",
+  "lastName": "Golla",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 16\nPatel Zila",
+    "city": "Bellary",
+    "state": "Bihar",
+    "postalCode": "788333",
+    "country": "IN"
+  }
+}

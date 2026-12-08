@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f5c9f68e-8d9d-405e-8414-af78b526ea15
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-18956081",
+  "billerId": "biller-610a9999",
+  "customerIdentifier": "9352940801",
+  "customerName": "Jack Wali",
+  "nickname": "Minima",
+  "amount": 1673.27,
+  "currency": "INR",
+  "dueDate": "2027-01-03",
+  "billPeriod": "July 1982",
+  "status": "pending"
+}

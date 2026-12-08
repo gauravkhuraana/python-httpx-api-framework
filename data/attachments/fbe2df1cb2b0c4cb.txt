@@ -1,0 +1,43 @@
+Status: 201  (1271 ms)
+
+date: Tue, 08 Dec 2026 12:48:38 GMT
+content-type: application/json
+content-length: 362
+connection: close
+location: /v1/payment-methods/pm-upi-201ac7
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 51
+x-ratelimit-reset: 1796734177
+x-request-id: 89300e88-823f-4156-8cb1-fbcccd0395b7
+x-response-time-ms: 1212
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c%2BBY9se%2BkveVh5qOO8Yx3y1WsyxXnEQygQbZhMLwMYyF0g0zGM9%2F9GQflGPnOPr1ER%2Bu%2Fxw30X2YtWD%2F6OtU4ASGTREw80HFpat7kAS4PKYk9w%2BpWkfqMCHD6bj3olGbh1YP2kBjlFvtRM5hLpwKLoLQ463nqVnmh0XoQcJdVOX3uwrARw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a66be2a8a82668e7-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-201ac7",
+    "userId": "user-2b60f75f",
+    "type": "upi",
+    "displayName": "UPI Arjun",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-08T12:48:37.966Z",
+    "updatedAt": "2026-12-08T12:48:37.966Z",
+    "upiId": "yashmand@okaxis"
+  },
+  "meta": {
+    "requestId": "89300e88-823f-4156-8cb1-fbcccd0395b7",
+    "timestamp": "2026-12-08T12:48:38.462Z",
+    "version": "v1"
+  }
+}

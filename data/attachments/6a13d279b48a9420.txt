@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e4fca7cd-49be-47de-a395-87bb7bec9d97
+content-length: 304
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ryg7gh",
+  "displayName": "Dutt-Sarraf",
+  "category": "telecom",
+  "description": "Veritatis quos facilis repudiandae eum temporibus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 76e356b8-79bc-4ce9-98ab-02c669e95977
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "zashil.hegde.u-fyfn@example.com",
+  "phone": "+912910589608",
+  "firstName": "Zashil",
+  "lastName": "Hegde",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 03, Dalal Street",
+    "city": "Malegaon",
+    "state": "Bihar",
+    "postalCode": "974697",
+    "country": "IN"
+  }
+}

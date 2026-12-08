@@ -1,0 +1,13 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/oauth/token
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 15309fe9-9feb-4502-86aa-6b6aec9f5cbb
+content-length: 78
+content-type: application/x-www-form-urlencoded
+x-api-key: ***
+
+grant_type=client_credentials&client_id=demo-client&client_secret=***
