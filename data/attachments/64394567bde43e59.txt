@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-3fbc9c21
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 47ad7528-e104-48c7-bab0-1bf4dce623c4
+content-length: 295
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-zkfzo5",
+  "displayName": "Updated Biller",
+  "category": "telecom",
+  "description": "Quod reprehenderit iste excepturi rem.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

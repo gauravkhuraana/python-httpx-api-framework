@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: abd8f1f4-5195-485a-b598-d6d9f8876a72
+content-length: 247
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "widisha.gupta.u-l5g7@example.com",
+  "phone": "+913652245030",
+  "firstName": "Widisha",
+  "lastName": "Gupta",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 08\nPau Zila",
+    "city": "Davanagere",
+    "state": "Haryana",
+    "postalCode": "003970",
+    "country": "IN"
+  }
+}

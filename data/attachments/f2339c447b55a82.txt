@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1a893979-5100-4f4d-9418-c8101b85e3d0
+content-length: 306
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-bxw2t7",
+  "displayName": "Sant, Mitra and Verma",
+  "category": "telecom",
+  "description": "Alias laudantium asperiores pariatur eius.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

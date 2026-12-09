@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7ca7b444-5e3f-4fd4-ae91-455cbcc7951f
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anamika.badami.u-o7yc@example.com",
+  "phone": "+910989812982",
+  "firstName": "Anamika",
+  "lastName": "Badami",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "06, Parikh Street",
+    "city": "Rajpur Sonarpur",
+    "state": "West Bengal",
+    "postalCode": "994275",
+    "country": "IN"
+  }
+}

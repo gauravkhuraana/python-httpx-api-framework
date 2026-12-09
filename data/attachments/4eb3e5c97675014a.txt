@@ -1,0 +1,65 @@
+Status: 200  (1172 ms)
+
+date: Wed, 09 Dec 2026 14:14:52 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=0>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=2&limit=0>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=758&limit=0>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 64
+x-ratelimit-reset: 1796825751
+x-request-id: aa3aedce-1b6a-4449-b52a-b75b74c9be92
+x-response-time-ms: 1109
+x-total-count: 758
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kYZrR8X0fgOqGOO6Zd8opZvJLXb8Oz%2BsStW8954zwkllUyEiBQkhhGIgzXuxwvPDQO6Hj8L63F217rJe5PcksXK4DqQPHGzCvoUCrB5wK6RDX42yHGPNeVj7wWpb92NRWR61xIhWZQW0xxNWLO6%2BkFL8hIWgpB5BnddcpccoPLrwGM94yw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6749e5a6f4c231f-CMH
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-f5f8c163",
+      "name": "auto-97e7b093",
+      "displayName": "Automation Biller e6358c5f",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": "Created by API automation suite",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-06-19T08:24:16.174Z",
+      "updatedAt": "2026-06-19T08:24:16.174Z"
+    }
+  ],
+  "meta": {
+    "requestId": "aa3aedce-1b6a-4449-b52a-b75b74c9be92",
+    "timestamp": "2026-12-09T14:14:52.381Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 1,
+      "total": 758,
+      "totalPages": 758,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

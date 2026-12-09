@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 093257ca-656f-43b3-8b2a-830cce9b480e
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anika.sen.u-unoi@example.com",
+  "phone": "+919019244179",
+  "firstName": "Anika",
+  "lastName": "Sen",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 830\nChoudhury Road",
+    "city": "Delhi",
+    "state": "Meghalaya",
+    "postalCode": "371184",
+    "country": "IN"
+  }
+}

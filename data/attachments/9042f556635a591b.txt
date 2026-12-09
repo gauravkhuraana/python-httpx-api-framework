@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1a2f389c-3ad3-45ab-b9f1-c50ab4edb3a1
+content-length: 273
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ekantika.balasubramanian.u-jj5a@example.com",
+  "phone": "+912498631701",
+  "firstName": "Ekantika",
+  "lastName": "Balasubramanian",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "58\nDhar Street",
+    "city": "Ramagundam",
+    "state": "Andhra Pradesh",
+    "postalCode": "412316",
+    "country": "IN"
+  }
+}

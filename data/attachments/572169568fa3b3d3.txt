@@ -1,0 +1,55 @@
+Status: 200  (771 ms)
+
+date: Wed, 09 Dec 2026 14:14:46 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Wed, 09 Dec 2026 14:14:45 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1796825745
+x-request-id: 8a18af2d-1e69-41ff-8b0b-6f1a12a6277b
+x-response-time-ms: 665
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=b96bxkB044%2FHqyOxkEf%2BknmsRHhgf1zwcVk80Eua3c1HIgDY30LeFp3fCrgAVft5WFS7tZKXqK6%2FAwnK3%2B8LmwdkYXSUn%2FT6oqeSPSfbqqR8KqHyEh8PGoKVFxTmn1THTqXNfL97yWI4bu9VyfwUJPq1BFcBal%2FQ8nLA3ylvH8lw03Ek%2BQ%3D%3D"}]}
+etag: W/"d49eaf687bdebb7ab60a16d67bf310c8"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6749e37eccf4520-ATL
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-46b20c48",
+    "userId": "user-b00707db",
+    "billerId": "biller-bd137a4a",
+    "billerName": "Sant, Mitra and Verma",
+    "billerCategory": "telecom",
+    "customerIdentifier": "1139218489",
+    "customerName": "Chasmum Das",
+    "nickname": "Deserunt",
+    "amount": {
+      "value": 4015.6,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-23",
+    "billDate": null,
+    "billPeriod": "May 1972",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-09T14:14:45.222Z",
+    "updatedAt": "2026-12-09T14:14:45.222Z"
+  },
+  "meta": {
+    "requestId": "8a18af2d-1e69-41ff-8b0b-6f1a12a6277b",
+    "timestamp": "2026-12-09T14:14:46.443Z",
+    "version": "v1"
+  }
+}

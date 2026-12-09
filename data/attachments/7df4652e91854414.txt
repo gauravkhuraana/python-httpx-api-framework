@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 5f55876d-4050-48a4-b625-42e114f34e44
+content-length: 315
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-2kyrf8",
+  "displayName": "Saha and Sons",
+  "category": "electricity",
+  "description": "Veritatis sed voluptas assumenda doloribus ratione est.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
