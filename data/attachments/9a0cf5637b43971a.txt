@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e5c29d28-5b52-4a2b-ad3a-8a0e77c505fa
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "advika.sheth.u-zrpu@example.com",
+  "phone": "+919844650997",
+  "firstName": "Advika",
+  "lastName": "Sheth",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 479\nButala",
+    "city": "Siliguri",
+    "state": "Himachal Pradesh",
+    "postalCode": "456313",
+    "country": "IN"
+  }
+}

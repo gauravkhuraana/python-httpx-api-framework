@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0882ae89-8679-4b39-a3ac-3cc5e7206e8c
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sathvik.buch.u-whvo@example.com",
+  "phone": "+917378721236",
+  "firstName": "Sathvik",
+  "lastName": "Buch",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 982\nDara Circle",
+    "city": "Erode",
+    "state": "Telangana",
+    "postalCode": "980303",
+    "country": "IN"
+  }
+}

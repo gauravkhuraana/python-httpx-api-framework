@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3409b16e-8be5-45df-9cfa-f041ab06a27c
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-805810a6",
+  "billerId": "biller-5900e76b",
+  "customerIdentifier": "7021248141",
+  "customerName": "Darsh Ben",
+  "nickname": "Alias",
+  "amount": 2977.02,
+  "currency": "INR",
+  "dueDate": "2026-12-20",
+  "billPeriod": "February 1994",
+  "status": "pending"
+}

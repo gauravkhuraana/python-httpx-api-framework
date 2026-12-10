@@ -1,0 +1,155 @@
+Status: 200  (1110 ms)
+
+date: Thu, 10 Dec 2026 16:21:13 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=20&category=water>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=20&category=water>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 81
+x-ratelimit-reset: 1796919732
+x-request-id: 3be4db60-0677-4d76-b1a2-66c78866ca43
+x-response-time-ms: 851
+x-total-count: 12
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=A4ZNdZf1iq3BnxQb7lVzJ8jL%2Bf2kfKiqzDpydZIEOeoWbUaM8mn3Fh6cj8P7l3zqJzN1eQCy2Hxwy4Yo0IxGRq%2BBwBsByOAErGLJFZZ%2Fa04s5T4mBRfGjfLKkqsOBYYUa48QeX%2FoetpjSXfMupJOHUEmGVEp%2BAJSrXHcMvYqlKRQfgpdvA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a67d94d09b7f2adb-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-e8636a21",
+      "name": "xquzk_1941function getMilliseconds() { [native code] }",
+      "displayName": "API Testing Official (1941function getMilliseconds() { [native code] })",
+      "category": "water",
+      "logoUrl": null,
+      "description": "Balanced systemic application - Ref: 1941function getMilliseconds() { [native code] }",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 54,
+      "maxAmount": 50000,
+      "customerIdLabel": "Account Number",
+      "customerIdPattern": "^[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-02-06T13:19:41.326Z",
+      "updatedAt": "2026-02-06T13:19:41.326Z"
+    },
+    {
+      "id": "biller-bd67c251",
+      "name": "exdsu_2220899",
+      "displayName": "API Testing Official (2220899)",
+      "category": "water",
+      "logoUrl": null,
+      "description": "Advanced client-driven moderator - Ref: 2220899",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 95,
+      "maxAmount": 50000,
+      "customerIdLabel": "Account Number",
+      "customerIdPattern": "^[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-02-06T13:22:20.944Z",
+      "updatedAt": "2026-02-06T13:22:20.944Z"
+    },
+    {
+      "id": "biller-ceea9c88",
+      "name": "xoepf_2247133",
+      "displayName": "API Testing Official (2247133)",
+      "category": "water",
+      "logoUrl": null,
+      "description": "User-friendly next generation throughput - Ref: 2247133",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": true,
+      "minAmount": 19,
+      "maxAmount": 50000,
+      "customerIdLabel": "Account Number",
+      "customerIdPattern": "^[0-9]{10}$",
+      "isActive": true,
+      "createdAt": "2026-02-06T13:22:47.185Z",
+      "updatedAt": "2026-02-06T13:22:47.185Z"
+    },
+    {
+      "id": "biller-9e4d39aa",
+      "name": "auto-ee1b6692",
+      "displayName": "Automation Biller 2a07397c",
+      "category": "water",
+      "logoUrl": null,
+      "description": "Created by API automation suite",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-06-19T08:30:08.474Z",
+      "updatedAt": "2026-06-19T08:30:08.474Z"
+    },
+    {
+      "id": "biller-eedd1b1c",
+      "name": "biller-ewfvei",
+      "displayName": "Bala, Sehgal and Gole",
+      "category": "water",
+      "logoUrl": null,
+      "description": "Odit id consequatur ratione eos dolorem.",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 50000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-12-10T16:21:10.592Z",
+      "updatedAt": "2026-12-10T16:21:10.592Z"
+    },
+    {
+      "id": "biller-delhi-jal",
+      "name": "djb",
+      "displayName": "Delhi Jal Board",
+      "category": "water",
+      "logoUrl": "https://example.com/logos/djb.png",
+      "description": "Delhi water bill payment",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card",
+        "net_banking",
+        "wallet"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 50000,
+      "customerIdLabel": "K Number",
+      "customerIdPattern": "^[A-Z][0-9]{8}$",
+      "isActiv

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6fbd78c6-a782-4c0d-af48-4c3203e09ea2
+content-length: 313
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-9punv6",
+  "displayName": "Choudhary Ltd",
+  "category": "telecom",
+  "description": "Repellat itaque magnam iure sunt dolorum rerum provident.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

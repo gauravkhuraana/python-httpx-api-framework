@@ -1,0 +1,52 @@
+Status: 200  (628 ms)
+
+date: Thu, 10 Dec 2026 16:21:27 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 10 Dec 2026 16:21:25 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 17
+x-ratelimit-reset: 1796919746
+x-request-id: e7895282-1538-4081-a7e9-eeb7c0ae365d
+x-response-time-ms: 571
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zNOclLUDW6kOYV2RLvZrS89Edh3dggHshT2rUigOruxDwsY6l%2FNdnKgObQ7JxDpGmj6Ocz5QfALDn7kEbvyxfqHvZcXDkMhJRmTIRcNRFBZhMxvTGwCtZLsQbW8Nq59bLalOyize9vgQmU%2FvDF07qBub1QY%2BJLc25tJ1A7S5PEOML2MBqQ%3D%3D"}]}
+etag: W/"7bc05a3b9e187800f46eec5189352cb2"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a67d9527efe64e81-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-9ba286d3",
+    "email": "shivansh.dutta.u-hw04@example.com",
+    "phone": "+911349345237",
+    "firstName": "Shivansh",
+    "lastName": "Dutta",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 858, Mand Path",
+      "line2": null,
+      "city": "Kottayam",
+      "state": "West Bengal",
+      "postalCode": "126498",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-10T16:21:25.979Z",
+    "updatedAt": "2026-12-10T16:21:25.979Z"
+  },
+  "meta": {
+    "requestId": "e7895282-1538-4081-a7e9-eeb7c0ae365d",
+    "timestamp": "2026-12-10T16:21:26.991Z",
+    "version": "v1"
+  }
+}

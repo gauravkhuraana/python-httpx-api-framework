@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f1551d6e-2aaa-4ba2-8b87-ef541fea299c
+content-length: 271
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-h09ojp",
+  "category": "telecom",
+  "description": "Laudantium aperiam sint perspiciatis tempora.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

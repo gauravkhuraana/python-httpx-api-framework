@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: db0fc9a3-b14b-4507-a7f5-8e5b7fb2068c
+content-length: 260
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-6mk8iy",
+  "displayName": "Ramesh, Bala and Walia",
+  "description": "Minima hic ipsa.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

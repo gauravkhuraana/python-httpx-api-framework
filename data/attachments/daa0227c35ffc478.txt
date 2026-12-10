@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7224ca03-0c4f-419e-b013-003fa092d5af
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ethan.vasa.u-d135@example.com",
+  "phone": "+919850304916",
+  "firstName": "Ethan",
+  "lastName": "Vasa",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 73\nBaral Path",
+    "city": "Solapur",
+    "state": "Bihar",
+    "postalCode": "468003",
+    "country": "IN"
+  }
+}

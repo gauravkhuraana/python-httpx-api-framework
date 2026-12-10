@@ -1,0 +1,55 @@
+Status: 200  (615 ms)
+
+date: Thu, 10 Dec 2026 16:21:12 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 10 Dec 2026 16:21:11 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1796919732
+x-request-id: 08eaefe8-e86d-4494-a952-215d56ac85b8
+x-response-time-ms: 566
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iDaZTbc9HQXw9EzuBLw9KHwwI3j2jku1hh25apD7iYnWnCr6vxdeSS92v8GUxf8j4bqWH9AhxrQcS4oK2FZoZN7b25Q4U11yMerdOiBvlWHWrUd2iar7UfkSXG3CyJX0P2bkf2GbCMk4pSCdR5lCxvJSRy98suwArkbxIHn6xLKNfg5r5A%3D%3D"}]}
+etag: W/"5778791a269d11e82b405d5419b8af04"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a67d94cf49b0eb4e-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-fef32e31",
+    "userId": "user-e16af176",
+    "billerId": "biller-eedd1b1c",
+    "billerName": "Bala, Sehgal and Gole",
+    "billerCategory": "water",
+    "customerIdentifier": "0658597592",
+    "customerName": "Jasmit Vaidya",
+    "nickname": "Illo",
+    "amount": {
+      "value": 1709.43,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-14",
+    "billDate": null,
+    "billPeriod": "March 2009",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-10T16:21:11.787Z",
+    "updatedAt": "2026-12-10T16:21:11.787Z"
+  },
+  "meta": {
+    "requestId": "08eaefe8-e86d-4494-a952-215d56ac85b8",
+    "timestamp": "2026-12-10T16:21:12.798Z",
+    "version": "v1"
+  }
+}

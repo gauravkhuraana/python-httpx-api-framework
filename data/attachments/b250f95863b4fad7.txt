@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3f2049db-dda7-4c13-8c33-8a0ff6cc0cfd
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "atharv.chhabra.u-9iyh@example.com",
+  "phone": "+916553537085",
+  "firstName": "Atharv",
+  "lastName": "Chhabra",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "27/783\nHans Zila",
+    "city": "Bokaro",
+    "state": "West Bengal",
+    "postalCode": "469208",
+    "country": "IN"
+  }
+}

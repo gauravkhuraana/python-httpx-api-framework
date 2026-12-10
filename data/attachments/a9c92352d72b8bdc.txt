@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b28d2270-ee6c-463d-b65d-2e72ea8b729a
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-80378db5",
+  "billerId": "biller-9400ed5b",
+  "customerIdentifier": "6309276663",
+  "customerName": "Ekavir Devi",
+  "nickname": "Et",
+  "amount": 2960.75,
+  "currency": "INR",
+  "dueDate": "2026-12-31",
+  "billPeriod": "February 2021",
+  "status": "pending"
+}

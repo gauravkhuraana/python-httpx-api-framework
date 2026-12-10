@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8165f68c-9a02-4e3f-b2e2-7d1e1e95f924
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-e16af176",
+  "billerId": "biller-eedd1b1c",
+  "customerIdentifier": "0658597592",
+  "customerName": "Jasmit Vaidya",
+  "nickname": "Illo",
+  "amount": 1709.43,
+  "currency": "INR",
+  "dueDate": "2026-12-14",
+  "billPeriod": "March 2009",
+  "status": "pending"
+}

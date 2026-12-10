@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-41282d03
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f149c7cd-c613-46db-bd3e-de5c855f87ea
+content-length: 308
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-kdeoy1",
+  "displayName": "Updated Biller",
+  "category": "broadband",
+  "description": "Quod magni explicabo illum veniam quam veritatis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
