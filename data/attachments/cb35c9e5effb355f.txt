@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 55926359-2255-42a4-a62d-17ff72d088bc
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "arjun.comar.u-hpfu@example.com",
+  "phone": "+915314281043",
+  "firstName": "Arjun",
+  "lastName": "Comar",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "804, Dewan Chowk",
+    "city": "Tinsukia",
+    "state": "Manipur",
+    "postalCode": "961500",
+    "country": "IN"
+  }
+}

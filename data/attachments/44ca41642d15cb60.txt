@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3d3df54d-0b10-4245-91d2-e37bfe681418
+content-length: 289
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-pmq1lh",
+  "displayName": "Raju and Sons",
+  "category": "telecom",
+  "description": "Iste rerum perspiciatis corrupti.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

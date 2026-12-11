@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d0e836aa-db87-4f5b-9e68-f7392a384356
+content-length: 327
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-3p1iow",
+  "displayName": "Jhaveri-Zachariah",
+  "category": "electricity",
+  "description": "Consequuntur sint dignissimos officiis ducimus iure quis earum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

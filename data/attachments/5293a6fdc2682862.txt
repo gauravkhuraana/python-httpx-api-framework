@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f25ccd9a-79ef-43c6-b6e0-4a025d103030
+content-length: 247
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sneha.parekh.u-v7g1@example.com",
+  "phone": "+913749055267",
+  "firstName": "Sneha",
+  "lastName": "Parekh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 63\nChahal Chowk",
+    "city": "Bangalore",
+    "state": "Kerala",
+    "postalCode": "029485",
+    "country": "IN"
+  }
+}

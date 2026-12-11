@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 4e43fecc-bc00-445f-ba89-d08460d5c847
+content-length: 233
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-e216c6ab",
+  "billerId": "biller-17f95af4",
+  "customerIdentifier": "4961688066",
+  "customerName": "Avni Om",
+  "nickname": "Vero",
+  "amount": 4373.2,
+  "currency": "INR",
+  "dueDate": "2026-12-26",
+  "billPeriod": "April 2005",
+  "status": "pending"
+}

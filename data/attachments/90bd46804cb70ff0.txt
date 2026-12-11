@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 495b4e5d-bfd9-472a-83e4-db69fd0070d8
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "charita.salvi.u-0xtw@example.com",
+  "phone": "+919346223623",
+  "firstName": "Charita",
+  "lastName": "Salvi",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "06/741\nAggarwal Street",
+    "city": "Dehri",
+    "state": "Arunachal Pradesh",
+    "postalCode": "171191",
+    "country": "IN"
+  }
+}

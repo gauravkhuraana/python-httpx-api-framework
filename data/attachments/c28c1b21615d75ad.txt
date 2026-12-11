@@ -1,0 +1,52 @@
+Status: 200  (722 ms)
+
+date: Fri, 11 Dec 2026 17:37:49 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Fri, 11 Dec 2026 17:37:48 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 17
+x-ratelimit-reset: 1797010728
+x-request-id: 908ced02-cc8f-4ab5-9b52-de0b374d582d
+x-response-time-ms: 664
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=b6gpc5IaVoSvT1LZB%2F6%2B4hCQqcK7vmMFUW2tUoEW2ppob5vEyt8BZTYy6QV0TWQC03x4C1Wjki5cYobi6BGjGpKCcLBoArWceY0dulzGav%2B%2FEFnrK6uvqJIIYw4PF0cZT8H7GWpFILebQbnQVnlEB4oiFYfMCCeRkQUnPebM0PPVOsmftw%3D%3D"}]}
+etag: W/"0946ee8192f8ecc78b07fd48311820ca"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6864266ef306c31-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-5b65a434",
+    "email": "charita.salvi.u-0xtw@example.com",
+    "phone": "+919346223623",
+    "firstName": "Charita",
+    "lastName": "Salvi",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "06/741\nAggarwal Street",
+      "line2": null,
+      "city": "Dehri",
+      "state": "Arunachal Pradesh",
+      "postalCode": "171191",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-11T17:37:48.142Z",
+    "updatedAt": "2026-12-11T17:37:48.142Z"
+  },
+  "meta": {
+    "requestId": "908ced02-cc8f-4ab5-9b52-de0b374d582d",
+    "timestamp": "2026-12-11T17:37:49.300Z",
+    "version": "v1"
+  }
+}

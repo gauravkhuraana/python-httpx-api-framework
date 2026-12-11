@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 60bb05a8-3fba-4a3d-a89a-f803cc379db9
+content-length: 302
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-flq9sx",
+  "displayName": "Dasgupta-Mahajan",
+  "category": "telecom",
+  "description": "Quae adipisci officia accusantium iure qui.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

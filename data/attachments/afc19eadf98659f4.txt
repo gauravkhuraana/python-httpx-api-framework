@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e6322cf4-640c-41d0-81f0-5eee82a1f76b
+content-length: 267
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-7no2so",
+  "displayName": "Taneja, Dara and Bali",
+  "description": "Optio culpa nulla iusto.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
