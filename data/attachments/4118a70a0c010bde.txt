@@ -1,0 +1,55 @@
+Status: 200  (680 ms)
+
+date: Sat, 12 Dec 2026 16:29:26 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 12 Dec 2026 16:29:25 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797093025
+x-request-id: cba7fe7a-90b1-4e24-93bf-9afc8ef02979
+x-response-time-ms: 649
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZBFTcbURawoptEbFHLKLAPfxymdWv5yYndduhzRh2n11sjU7YEusmd1PbAqwXiTqyD%2BqWiq1z7iEgPy3TW3Oux%2BT1%2BQaXVuhGRds4EbozalEgxhuvdkg3095HjIfid%2F9T3wyhaEKvydl9lRkO7fmXeYTdCS4Smck4HkowHMHJjOiJUen5A%3D%3D"}]}
+etag: W/"833d58290df1dcc946ad1d66755d47bf"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a68e1b9d3ff4253f-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-d5e9f6bb",
+    "userId": "user-f6ec5a55",
+    "billerId": "biller-959f5120",
+    "billerName": "Koshy, Kalla and Cherian",
+    "billerCategory": "telecom",
+    "customerIdentifier": "0825466988",
+    "customerName": "Aahana Dewan",
+    "nickname": "Architecto",
+    "amount": {
+      "value": 3899.41,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-09",
+    "billDate": null,
+    "billPeriod": "September 2020",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-12T16:29:25.499Z",
+    "updatedAt": "2026-12-12T16:29:25.499Z"
+  },
+  "meta": {
+    "requestId": "cba7fe7a-90b1-4e24-93bf-9afc8ef02979",
+    "timestamp": "2026-12-12T16:29:26.625Z",
+    "version": "v1"
+  }
+}

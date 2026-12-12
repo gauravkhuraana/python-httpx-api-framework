@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8a17e27e-a014-49d1-b754-2d00ca26b0c8
+content-length: 301
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-gtt8rq",
+  "displayName": "Date-Walla",
+  "category": "gas",
+  "description": "Ab quisquam deleniti eum itaque reiciendis mollitia.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-9b593a33
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f38c871a-e413-454f-a53b-0d785a0f20a8
+content-length: 310
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-k9xn0o",
+  "displayName": "Updated Biller",
+  "category": "telecom",
+  "description": "Quam suscipit minus perspiciatis quod veniam tempora.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

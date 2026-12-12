@@ -1,0 +1,56 @@
+Status: 200  (722 ms)
+
+date: Sat, 12 Dec 2026 16:29:25 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 12 Dec 2026 16:29:24 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1797093025
+x-request-id: 03efdb7e-f2f8-4a84-8896-617414437c2e
+x-response-time-ms: 677
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Krzj5KWu9M9ewi7KYOgebEZPTFXW5ydbH8s5QB%2BMeMOfeXnOTShRUuflYMmwCsw39N1Bd6403uxm4gjSHCaY5BHeFGc%2BM030O61xLOXS8hAmj6AQv9LQxGH3OQGvvN6kvkHBdSrwcDCi3KXbKHfrEvj8q3c%2BdUSEKKHvDP24w9Vqiwolrw%3D%3D"}]}
+etag: W/"1bbe6a0cb536e53a4373cf1faf76ffba"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a68e1b9788c5aefd-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-9b593a33",
+    "name": "biller-k9xn0o",
+    "displayName": "Sabharwal-Sandhu",
+    "category": "telecom",
+    "logoUrl": null,
+    "description": "Quam suscipit minus perspiciatis quod veniam tempora.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-12T16:29:24.593Z",
+    "updatedAt": "2026-12-12T16:29:24.593Z"
+  },
+  "meta": {
+    "requestId": "03efdb7e-f2f8-4a84-8896-617414437c2e",
+    "timestamp": "2026-12-12T16:29:25.754Z",
+    "version": "v1"
+  }
+}

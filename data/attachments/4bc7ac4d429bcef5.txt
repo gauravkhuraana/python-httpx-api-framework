@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3be1e982-8800-42c2-b6c7-2d9bcfd70b39
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ekiya.narang.u-79v3@example.com",
+  "phone": "+919425726719",
+  "firstName": "Ekiya",
+  "lastName": "Narang",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "05/25\nBasak Marg",
+    "city": "Malda",
+    "state": "Karnataka",
+    "postalCode": "718264",
+    "country": "IN"
+  }
+}

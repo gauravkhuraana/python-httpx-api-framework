@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 27b704f4-5e81-48ee-ae90-26bdafc41332
+content-length: 290
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ekhy5p",
+  "displayName": "Shah Group",
+  "category": "telecom",
+  "description": "Adipisci ad in voluptate vitae minus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

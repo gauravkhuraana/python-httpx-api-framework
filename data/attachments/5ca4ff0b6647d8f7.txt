@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8f51319e-8f86-4cba-8f1b-6ddd47ed3d4b
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-f6ec5a55",
+  "billerId": "biller-959f5120",
+  "customerIdentifier": "0825466988",
+  "customerName": "Aahana Dewan",
+  "nickname": "Architecto",
+  "amount": 3899.41,
+  "currency": "INR",
+  "dueDate": "2027-01-09",
+  "billPeriod": "September 2020",
+  "status": "pending"
+}

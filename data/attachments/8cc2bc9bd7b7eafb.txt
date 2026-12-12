@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b7b73679-2ae9-49a2-bf87-8c80025758cf
+content-length: 306
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-49t9u1",
+  "displayName": "Koshy, Kalla and Cherian",
+  "category": "telecom",
+  "description": "Doloribus iure odit expedita sit minus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,52 @@
+Status: 200  (664 ms)
+
+date: Sat, 12 Dec 2026 16:29:41 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 12 Dec 2026 16:29:40 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 19
+x-ratelimit-reset: 1797093040
+x-request-id: 5868a9fd-1fde-4bbf-9bd7-220fd673f41c
+x-response-time-ms: 642
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TqXa25IhS0e%2FK7RA3yddrkiXx3jOWhYN6bQBCCPD9porAxrcmCHcW5tljBdoYkzNxL0EQlACzjp5SqjzVKbiFO0lDmMeH%2BGo1flsB%2Fz153Hmbpo00rTAdjPvirAVpZbxMwq7HGIqv8jy8H4jNmaozX0QnCUPb%2B9RUjlnUJYc9CrJNM8W%2Fw%3D%3D"}]}
+etag: W/"82734f4b9f1e993d55d44e7dd3ba77ea"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a68e1bf8bb8337be-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-17880518",
+    "email": "udyati.choudhury.u-bs4n@example.com",
+    "phone": "+911598096804",
+    "firstName": "Udyati",
+    "lastName": "Choudhury",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "53/45, Chaudhry Nagar",
+      "line2": null,
+      "city": "Sonipat",
+      "state": "Meghalaya",
+      "postalCode": "203576",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-12T16:29:40.138Z",
+    "updatedAt": "2026-12-12T16:29:40.138Z"
+  },
+  "meta": {
+    "requestId": "5868a9fd-1fde-4bbf-9bd7-220fd673f41c",
+    "timestamp": "2026-12-12T16:29:41.250Z",
+    "version": "v1"
+  }
+}

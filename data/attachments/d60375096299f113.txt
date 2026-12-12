@@ -1,0 +1,42 @@
+Status: 201  (1133 ms)
+
+date: Sat, 12 Dec 2026 16:29:34 GMT
+content-type: application/json
+content-length: 366
+location: /v1/payment-methods/pm-upi-5ab7c1
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 51
+x-ratelimit-reset: 1797093033
+x-request-id: d57332bc-6a7a-48d2-affd-adbebb825a25
+x-response-time-ms: 1096
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qxsA6NRY5TTO7TTeez0NLb7k%2Bi4Fr8qIj9MyERfPWZQj7f9KCZpqZhPBRSLHe90myheFpvpoUB15coFyjxpmj7Pl2d0DKCACIcgWqavCVlBvBKBbB2vD5EKH5yWg7Nf%2Bnjo5BeXjE0UcI8iVv30AE8PmyDmQWq3P0qEcd7%2FuFG9kZvToIg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a68e1bce3c9be6c0-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-5ab7c1",
+    "userId": "user-3772cd0a",
+    "type": "upi",
+    "displayName": "UPI Kavya",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-12T16:29:34.478Z",
+    "updatedAt": "2026-12-12T16:29:34.478Z",
+    "upiId": "dugargeetika@okaxis"
+  },
+  "meta": {
+    "requestId": "d57332bc-6a7a-48d2-affd-adbebb825a25",
+    "timestamp": "2026-12-12T16:29:34.918Z",
+    "version": "v1"
+  }
+}

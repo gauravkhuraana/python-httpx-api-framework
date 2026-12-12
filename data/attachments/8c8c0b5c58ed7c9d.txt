@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: dd5e545d-1dc6-4219-b507-ed6301c56316
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-bf9b2f39",
+  "billerId": "biller-43e7f3ba",
+  "customerIdentifier": "2000334835",
+  "customerName": "Girish Sarkar",
+  "nickname": "Magnam",
+  "amount": 2678.23,
+  "currency": "INR",
+  "dueDate": "2027-01-06",
+  "billPeriod": "October 1981",
+  "status": "pending"
+}

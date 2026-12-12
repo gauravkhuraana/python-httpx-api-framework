@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 175f33bf-dc9c-4c5c-8df1-9b9f925047bf
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-15efc527",
+  "billerId": "biller-145583bb",
+  "customerIdentifier": "2351355175",
+  "customerName": "Devika Gala",
+  "nickname": "Voluptate",
+  "amount": 3025.55,
+  "currency": "INR",
+  "dueDate": "2026-12-29",
+  "billPeriod": "March 1993",
+  "status": "pending"
+}

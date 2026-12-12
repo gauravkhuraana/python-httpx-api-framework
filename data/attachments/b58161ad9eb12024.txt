@@ -1,0 +1,125 @@
+Status: 200  (938 ms)
+
+date: Sat, 12 Dec 2026 16:29:40 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1062&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 24
+x-ratelimit-reset: 1797093039
+x-request-id: f2dc7a8e-198f-4334-ad57-9a46a7cb176c
+x-response-time-ms: 884
+x-total-count: 5307
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xNmW5yvQXKEcQdt7h6FaM7Q9W%2FImJnGFcBn6bNKrmMpr32u0HWLdeZqp5ZRqozHzXl9KPhRW0ehM4FuHy8eb%2FTqWN7gSa4kZXaWZSAzexrCQtP88sxFRFDyn%2BEQFmRFnpLv2HdM5BjB3BPPH5quO387Ber7lxMB%2Ba77t%2BY90jZe%2FBH5%2Fqw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a68e1bf19e7661ba-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-17880518",
+      "email": "udyati.choudhury.u-bs4n@example.com",
+      "phone": "+911598096804",
+      "firstName": "Udyati",
+      "lastName": "Choudhury",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "53/45, Chaudhry Nagar",
+        "line2": null,
+        "city": "Sonipat",
+        "state": "Meghalaya",
+        "postalCode": "203576",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-12T16:29:40.138Z",
+      "updatedAt": "2026-12-12T16:29:40.138Z"
+    },
+    {
+      "id": "user-3772cd0a",
+      "email": "maya.nayar.u-q3fv@example.com",
+      "phone": "+912632785931",
+      "firstName": "Maya",
+      "lastName": "Nayar",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 88, Kapoor Nagar",
+        "line2": null,
+        "city": "Anantapur",
+        "state": "Sikkim",
+        "postalCode": "143074",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-12T16:29:31.030Z",
+      "updatedAt": "2026-12-12T16:29:31.030Z"
+    },
+    {
+      "id": "user-94015cc3",
+      "email": "tejas.dayal.u-wmdq@example.com",
+      "phone": "+914136021614",
+      "firstName": "Tejas",
+      "lastName": "Dayal",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "635\nDua Road",
+        "line2": null,
+        "city": "Khammam",
+        "state": "Karnataka",
+        "postalCode": "042830",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-11T17:37:37.462Z",
+      "updatedAt": "2026-12-11T17:37:37.462Z"
+    },
+    {
+      "id": "user-805810a6",
+      "email": "sathvik.buch.u-whvo@example.com",
+      "phone": "+917378721236",
+      "firstName": "Sathvik",
+      "lastName": "Buch",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 982\nDara Circle",
+        "line2": null,
+        "city": "Erode",
+        "state": "Telangana",
+        "postalCode": "980303",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-10T16:21:16.622Z",
+      "updatedAt": "2026-12-10T16:21:16.622Z"
+    },
+    {
+      "id": "user-ad194e84",
+      "email": "test-user.r1zsdd@example.com",
+      "phone": "+919876543210",
+      "firstName": "New",
+      "lastName": "User",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-10T07:13:39.310Z",
+      "updatedAt": "2026-12-10T07:13:39.310Z"
+    }
+  ],
+  "meta": {
+    "requestId": "f2dc7a8e-198f-4334-ad57-9a46a7cb176c",
+    "timestamp": "2026-12-12T16:29:40.367Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5307,
+      "totalPages": 1062,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

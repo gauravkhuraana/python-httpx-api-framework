@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7d673eb0-91c2-4f3c-8be4-9ebe4b840eb5
+content-length: 255
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "udyati.choudhury.u-bs4n@example.com",
+  "phone": "+911598096804",
+  "firstName": "Udyati",
+  "lastName": "Choudhury",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "53/45, Chaudhry Nagar",
+    "city": "Sonipat",
+    "state": "Meghalaya",
+    "postalCode": "203576",
+    "country": "IN"
+  }
+}

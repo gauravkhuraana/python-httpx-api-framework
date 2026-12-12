@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 876b352c-47e9-4695-a46b-6c2420760c20
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "qasim.mammen.u-uegx@example.com",
+  "phone": "+912801738996",
+  "firstName": "Qasim",
+  "lastName": "Mammen",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "94/00, Ratti Marg",
+    "city": "Aurangabad",
+    "state": "Meghalaya",
+    "postalCode": "134511",
+    "country": "IN"
+  }
+}

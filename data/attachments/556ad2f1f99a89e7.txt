@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0157a764-48dd-4cd1-82a1-d76cd266f5c3
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-3772cd0a",
+  "billerId": "biller-ccb6313a",
+  "customerIdentifier": "5830049867",
+  "customerName": "Yuvraj Karnik",
+  "nickname": "Earum",
+  "amount": 4467.14,
+  "currency": "INR",
+  "dueDate": "2026-12-15",
+  "billPeriod": "February 1973",
+  "status": "pending"
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 608dbe68-4df6-4ef0-b74e-c01950bc4900
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "jai.raghavan.u-82qi@example.com",
+  "phone": "+912458198326",
+  "firstName": "Jai",
+  "lastName": "Raghavan",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 11\nVohra Nagar",
+    "city": "Bhilai",
+    "state": "Maharashtra",
+    "postalCode": "538512",
+    "country": "IN"
+  }
+}

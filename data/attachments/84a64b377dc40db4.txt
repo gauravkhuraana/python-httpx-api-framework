@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d9c00340-c76d-4e78-ac1f-e3aec471b4ca
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "chameli.lall.u-htmi@example.com",
+  "phone": "+918039739405",
+  "firstName": "Chameli",
+  "lastName": "Lall",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 905, Hora Chowk",
+    "city": "Amravati",
+    "state": "Punjab",
+    "postalCode": "444476",
+    "country": "IN"
+  }
+}

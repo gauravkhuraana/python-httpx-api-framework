@@ -1,0 +1,61 @@
+Status: 201  (2643 ms)
+
+date: Sat, 12 Dec 2026 16:29:37 GMT
+content-type: application/json
+content-length: 717
+location: /v1/payments/pay-ffaf91d0
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 45
+x-ratelimit-reset: 1797093034
+x-request-id: 5e46cfd5-908b-49ae-8e92-5d1bfef5b481
+x-response-time-ms: 2623
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7u5daOK7tWZ1oYrXzpzEsgv0jGNBUihLyV1MkQQKtLNkOekV1XLO4H9pzOtn0YUxK5o270zx24wYC06xyQaKXC%2BYre51xvHvjCfIuFL4oWjKbOcO49XO8RhpU%2FHlWHGKgnSuFV4OFyivDO%2FxQZhl9sBGdtLt5%2B1fWmySoDpR%2FS8kWVHBGQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a68e1bd55cb2e6c0-ORD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-ffaf91d0",
+    "billId": "bill-e71b8911",
+    "userId": "user-3772cd0a",
+    "billerName": "Shah Group",
+    "billNickname": "Earum",
+    "customerIdentifier": "5830049867",
+    "amount": {
+      "value": 4467.14,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 4467.14,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-5ab7c1",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN202612129449SI",
+    "referenceNumber": "REF173833779177",
+    "billerReference": "BLR22045311-7",
+    "processedAt": "2026-12-12T16:29:35.815Z",
+    "createdAt": "2026-12-12T16:29:35.815Z",
+    "updatedAt": "2026-12-12T16:29:35.815Z"
+  },
+  "meta": {
+    "requestId": "5e46cfd5-908b-49ae-8e92-5d1bfef5b481",
+    "timestamp": "2026-12-12T16:29:37.561Z",
+    "version": "v1"
+  }
+}

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 75d07138-03d2-401c-9d90-e2bbf0818fff
+content-length: 282
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-fenpcz",
+  "displayName": "Ramachandran Inc",
+  "category": "gas",
+  "description": "Alias harum rerum corrupti.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
