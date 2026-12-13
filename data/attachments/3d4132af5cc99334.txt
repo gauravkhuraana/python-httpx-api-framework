@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-214b0007
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c52c2980-cf43-4247-a43c-7e76bb1cdd6b
+content-length: 287
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-6c3ex9",
+  "displayName": "Updated Biller",
+  "category": "electricity",
+  "description": "Dicta ipsam sed assumenda.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

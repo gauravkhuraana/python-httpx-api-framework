@@ -1,0 +1,133 @@
+Status: 200  (2255 ms)
+
+date: Sun, 13 Dec 2026 15:31:13 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1062&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 24
+x-ratelimit-reset: 1797175931
+x-request-id: 760dc395-39bf-4f6c-80a2-e67620c254a7
+x-response-time-ms: 2178
+x-total-count: 5308
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Rjdwj3%2F4KDE4JSvI1IOtPVQSIB5dzr50TzIa%2FoJeR6hX99T66sCGprTgSKZmYAnh1Gg2d8lKHFUUxYPl7HIjzPR9Qp5MrrzvRgnpUi%2Fb12gMLkRt7escfGN8kw7y0FiRrXcyWNMSVlQIjprabE%2FcJEQpbRoawr0ZmIvVpfBUsc03%2F0mLWg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a69603aa7815b203-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-588cfdaa",
+      "email": "udant.ghose.u-cfkj@example.com",
+      "phone": "+912580622624",
+      "firstName": "Udant",
+      "lastName": "Ghose",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "17/013, Kari Circle",
+        "line2": null,
+        "city": "Patna",
+        "state": "Gujarat",
+        "postalCode": "251443",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-13T15:31:12.664Z",
+      "updatedAt": "2026-12-13T15:31:12.664Z"
+    },
+    {
+      "id": "user-82f2806c",
+      "email": "neel.nagi.u-xq8b@example.com",
+      "phone": "+919771550766",
+      "firstName": "Neel",
+      "lastName": "Nagi",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "20/38, Sethi Road",
+        "line2": null,
+        "city": "Berhampore",
+        "state": "Manipur",
+        "postalCode": "099532",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-13T15:31:00.155Z",
+      "updatedAt": "2026-12-13T15:31:00.155Z"
+    },
+    {
+      "id": "user-3772cd0a",
+      "email": "maya.nayar.u-q3fv@example.com",
+      "phone": "+912632785931",
+      "firstName": "Maya",
+      "lastName": "Nayar",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 88, Kapoor Nagar",
+        "line2": null,
+        "city": "Anantapur",
+        "state": "Sikkim",
+        "postalCode": "143074",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-12T16:29:31.030Z",
+      "updatedAt": "2026-12-12T16:29:31.030Z"
+    },
+    {
+      "id": "user-94015cc3",
+      "email": "tejas.dayal.u-wmdq@example.com",
+      "phone": "+914136021614",
+      "firstName": "Tejas",
+      "lastName": "Dayal",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "635\nDua Road",
+        "line2": null,
+        "city": "Khammam",
+        "state": "Karnataka",
+        "postalCode": "042830",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-11T17:37:37.462Z",
+      "updatedAt": "2026-12-11T17:37:37.462Z"
+    },
+    {
+      "id": "user-805810a6",
+      "email": "sathvik.buch.u-whvo@example.com",
+      "phone": "+917378721236",
+      "firstName": "Sathvik",
+      "lastName": "Buch",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 982\nDara Circle",
+        "line2": null,
+        "city": "Erode",
+        "state": "Telangana",
+        "postalCode": "980303",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-10T16:21:16.622Z",
+      "updatedAt": "2026-12-10T16:21:16.622Z"
+    }
+  ],
+  "meta": {
+    "requestId": "760dc395-39bf-4f6c-80a2-e67620c254a7",
+    "timestamp": "2026-12-13T15:31:13.324Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5308,
+      "totalPages": 1062,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

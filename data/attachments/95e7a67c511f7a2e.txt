@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a531a3ed-4cf7-4991-9ed3-77b27c0856b9
+content-length: 260
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "raagini.sandal.u-kede@example.com",
+  "phone": "+910009360252",
+  "firstName": "Raagini",
+  "lastName": "Sandal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 657, Khare Path",
+    "city": "Proddatur",
+    "state": "Himachal Pradesh",
+    "postalCode": "652952",
+    "country": "IN"
+  }
+}

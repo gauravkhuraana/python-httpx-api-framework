@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6e576541-d60a-447f-8c70-4164220e9059
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "neel.nagi.u-xq8b@example.com",
+  "phone": "+919771550766",
+  "firstName": "Neel",
+  "lastName": "Nagi",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "20/38, Sethi Road",
+    "city": "Berhampore",
+    "state": "Manipur",
+    "postalCode": "099532",
+    "country": "IN"
+  }
+}

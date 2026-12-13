@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1c47c541-94be-4e60-a873-2bdef8ecfed9
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "udant.ghose.u-cfkj@example.com",
+  "phone": "+912580622624",
+  "firstName": "Udant",
+  "lastName": "Ghose",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "17/013, Kari Circle",
+    "city": "Patna",
+    "state": "Gujarat",
+    "postalCode": "251443",
+    "country": "IN"
+  }
+}

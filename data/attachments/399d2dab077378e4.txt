@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ca41563a-26ec-4d66-86be-8c7325e7a7ce
+content-length: 306
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-wdajko",
+  "displayName": "Mane, Sule and Nazareth",
+  "category": "telecom",
+  "description": "Asperiores saepe sunt incidunt incidunt.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

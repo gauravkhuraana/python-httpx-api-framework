@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 95c5bb91-9d76-4875-ae39-b4662cdace79
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "azaan.narula.u-y1oa@example.com",
+  "phone": "+915657578755",
+  "firstName": "Azaan",
+  "lastName": "Narula",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "18, Patla Nagar",
+    "city": "Sambalpur",
+    "state": "Jharkhand",
+    "postalCode": "855605",
+    "country": "IN"
+  }
+}

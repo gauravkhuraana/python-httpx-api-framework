@@ -1,0 +1,53 @@
+Status: 201  (1026 ms)
+
+date: Sun, 13 Dec 2026 15:30:54 GMT
+content-type: application/json
+content-length: 606
+location: /v1/billers/biller-214b0007
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 85
+x-ratelimit-reset: 1797175913
+x-request-id: 45cb3f07-71db-48f8-b6f6-87246805527d
+x-response-time-ms: 951
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kBxFo12rmqrRv%2Bh7WD0Vug1jcC7dO35S5jJu61Ou6yhu6UucEt1Hab7S6WlCHVJAh%2BGKjBm8p%2BEdpLkNx43%2BO7b%2BqFgcbxxF1tyJyzywnUp3yQpRKwYggJaJszEWEFTL0conRgQ4T3it%2BsxaULnkg7kVciyjqLyp4KpVXURRXA0u%2BuW6kA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a696033c4d481100-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-214b0007",
+    "name": "biller-6c3ex9",
+    "displayName": "Prabhu, Bawa and Borde",
+    "category": "electricity",
+    "logoUrl": null,
+    "description": "Dicta ipsam sed assumenda.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-13T15:30:53.979Z",
+    "updatedAt": "2026-12-13T15:30:53.979Z"
+  },
+  "meta": {
+    "requestId": "45cb3f07-71db-48f8-b6f6-87246805527d",
+    "timestamp": "2026-12-13T15:30:54.464Z",
+    "version": "v1"
+  }
+}
