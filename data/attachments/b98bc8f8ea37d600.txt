@@ -1,0 +1,52 @@
+Status: 200  (779 ms)
+
+date: Mon, 14 Dec 2026 16:51:31 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 14 Dec 2026 16:51:30 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 17
+x-ratelimit-reset: 1797267150
+x-request-id: 6fcef030-9e60-415d-b446-3e6483859e84
+x-response-time-ms: 735
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rcH%2B%2BbEIg2n9dY0oGSU8wTpvPBVvXWfbWQKr782MdTm1EU%2BTk8FiV0YIxqnVqpPMi2JunD5JONnBHQx6%2BcOMW0SmBOgqXHDT2PhGkmKfLxMhFx1yCV6G5VBfDS3mXYwTdjErwPdsmIjK9E5zWWrlVv4X1fP2hztg19nmd%2B%2ByE%2Ft9slkBig%3D%3D"}]}
+etag: W/"7c41ef1365cdaab8bccc34e969ff1231"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a69eb6b668c3128e-CLT
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-3b0af6e6",
+    "email": "siddharth.vaidya.u-vyuw@example.com",
+    "phone": "+913658023797",
+    "firstName": "Siddharth",
+    "lastName": "Vaidya",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "712, Rege Marg",
+      "line2": null,
+      "city": "Bhubaneswar",
+      "state": "Mizoram",
+      "postalCode": "209743",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-14T16:51:30.428Z",
+    "updatedAt": "2026-12-14T16:51:30.428Z"
+  },
+  "meta": {
+    "requestId": "6fcef030-9e60-415d-b446-3e6483859e84",
+    "timestamp": "2026-12-14T16:51:31.679Z",
+    "version": "v1"
+  }
+}

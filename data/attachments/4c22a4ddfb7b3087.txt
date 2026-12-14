@@ -1,0 +1,153 @@
+Status: 200  (886 ms)
+
+date: Mon, 14 Dec 2026 16:51:18 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=5>; rel="prev", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=3&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=153&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 72
+x-ratelimit-reset: 1797267137
+x-request-id: cde5ba8b-4396-4e1e-8cd4-e44a13b67b46
+x-response-time-ms: 770
+x-total-count: 763
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=w1R4798qPGw2ibH6iU3CpjqL39pgal57eTLnBa7NvBYjkIs8p%2BcE8aYkGLmezpWpcDbx71qTtvY%2BfWM5sZ1DSqMWELHgi5F%2FLZMBFHP%2BYy44QbjrtB8cjwvBSm3atOXRywd8erwG5coMgtBlI4%2F9wRKTtWhhPQYDe1SLK09eTsZ%2BYNgGWQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a69eb663cb210527-PHX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-27c58e2d",
+      "name": "Kajal K",
+      "displayName": "New Biller Inc.",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-28T10:31:19.278Z",
+      "updatedAt": "2026-01-28T10:31:19.278Z"
+    },
+    {
+      "id": "biller-fb4d8eb0",
+      "name": "Kajal K",
+      "displayName": "New Biller Inc.",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-28T10:31:39.294Z",
+      "updatedAt": "2026-01-28T10:31:39.294Z"
+    },
+    {
+      "id": "biller-0dc03b27",
+      "name": "Kajal K",
+      "displayName": "New Biller Inc.",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-28T10:38:26.298Z",
+      "updatedAt": "2026-01-28T10:38:26.298Z"
+    },
+    {
+      "id": "biller-6f342b40",
+      "name": "Kajal K",
+      "displayName": "New Biller Inc.",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-28T10:38:38.387Z",
+      "updatedAt": "2026-01-28T10:38:38.387Z"
+    },
+    {
+      "id": "biller-1be0d56f",
+      "name": "Kajal K",
+      "displayName": "New Biller Inc.",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": null,
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 1,
+      "maxAmount": 100000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-01-28T10:38:45.586Z",
+      "updatedAt": "2026-01-28T10:38:45.586Z"
+    }
+  ],
+  "meta": {
+    "requestId": "cde5ba8b-4396-4e1e-8cd4-e44a13b67b46",
+    "timestamp": "2026-12-14T16:51:18.529Z",
+    "version": "v1",
+    "pagination": {
+      "page": 2,
+      "limit": 5,
+      "total": 763,
+      "totalPages": 153,
+      "hasNext": true,
+      "hasPrev": true,
+      "offset": 5
+    }
+  }
+}

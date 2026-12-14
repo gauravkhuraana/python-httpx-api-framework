@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7386b305-a3f2-4dd0-bf0d-62ec7a67a6ad
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-70dd57d1",
+  "billerId": "biller-2fbce8d2",
+  "customerIdentifier": "7871195646",
+  "customerName": "Rajata Bandi",
+  "nickname": "Adipisci",
+  "amount": 1966.29,
+  "currency": "INR",
+  "dueDate": "2027-01-06",
+  "billPeriod": "July 1999",
+  "status": "pending"
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 5ce7f8d6-1e93-48ae-b645-1a6babb74cb7
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "harsh.raj.u-57my@example.com",
+  "phone": "+914395100323",
+  "firstName": "Harsh",
+  "lastName": "Raj",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "795, Merchant Ganj",
+    "city": "Gaya",
+    "state": "Himachal Pradesh",
+    "postalCode": "368408",
+    "country": "IN"
+  }
+}

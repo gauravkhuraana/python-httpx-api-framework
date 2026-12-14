@@ -1,0 +1,42 @@
+Status: 201  (1219 ms)
+
+date: Mon, 14 Dec 2026 16:51:24 GMT
+content-type: application/json
+content-length: 364
+location: /v1/payment-methods/pm-upi-9405dd
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 51
+x-ratelimit-reset: 1797267143
+x-request-id: 0dab226f-9fed-433b-80bf-c6252901c472
+x-response-time-ms: 964
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=eCRzLdJCCiiDD1MsY1RmhQbgavBgf7HpcGlqEcpcFUpQqX9DD9CvOLgIkjkM8OmU%2FpDdYbdZizwHr7mNYGvqu%2FHj9oKwa2VoyN1CMru1bg8EfauQH2BpRFL2EN16CUUrjUgKs7AfSe%2F7JQTq3avZvzSDxQLF6tFC1ALbSe6ZX72gGxAKtA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a69eb684bce33005-PHX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-9405dd",
+    "userId": "user-e4c275d4",
+    "type": "upi",
+    "displayName": "UPI Gunbir",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-14T16:51:23.739Z",
+    "updatedAt": "2026-12-14T16:51:23.739Z",
+    "upiId": "shazilmil@okaxis"
+  },
+  "meta": {
+    "requestId": "0dab226f-9fed-433b-80bf-c6252901c472",
+    "timestamp": "2026-12-14T16:51:24.122Z",
+    "version": "v1"
+  }
+}

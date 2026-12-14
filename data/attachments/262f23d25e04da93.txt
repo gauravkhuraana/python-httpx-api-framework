@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 5cd8e366-797c-49a8-85fb-1bf13e7023d4
+content-length: 254
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "baghyawati.rajan.u-7tc9@example.com",
+  "phone": "+916292740394",
+  "firstName": "Baghyawati",
+  "lastName": "Rajan",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "65/790\nTara Chowk",
+    "city": "Howrah",
+    "state": "Chhattisgarh",
+    "postalCode": "228104",
+    "country": "IN"
+  }
+}

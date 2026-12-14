@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 21e28a35-33b0-4ea8-8250-beaa54c76ee8
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-c51b87b1",
+  "billerId": "biller-d1d37c25",
+  "customerIdentifier": "3891646394",
+  "customerName": "Yashasvi Bera",
+  "nickname": "Iusto",
+  "amount": 3657.58,
+  "currency": "INR",
+  "dueDate": "2026-12-28",
+  "billPeriod": "February 1998",
+  "status": "pending"
+}

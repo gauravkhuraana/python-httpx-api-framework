@@ -1,0 +1,61 @@
+Status: 201  (2589 ms)
+
+date: Mon, 14 Dec 2026 16:51:26 GMT
+content-type: application/json
+content-length: 717
+location: /v1/payments/pay-bd80a103
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 46
+x-ratelimit-reset: 1797267144
+x-request-id: ebd4a12a-0d59-4c74-aa4e-f5d7a5d2b08e
+x-response-time-ms: 2492
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4dBTGg%2BQIeZQ7qIYMSO3u21qr7jcNSIK6a6jrKBtIKyYW3Ge2Tumgnm2EVSmSFo0viVyHC4FFFHYuEUUc0v6eBUsQiIS9R%2BWxGB9QU%2Bn1eNWvMuI0dBjuy2%2FFU6TzrXWmBk2Cq7ebn2gcDUJBOIwz9cyrry8oEf9oabKyaTV5VsM6w2l8w%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a69eb68c5a053005-PHX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-bd80a103",
+    "billId": "bill-8477fe9d",
+    "userId": "user-e4c275d4",
+    "billerName": "Oza Group",
+    "billNickname": "Facere",
+    "customerIdentifier": "0322066788",
+    "amount": {
+      "value": 3828.13,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 3828.13,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-9405dd",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261214ZKXJMO",
+    "referenceNumber": "REF966627788304",
+    "billerReference": "BLR464E5611-C",
+    "processedAt": "2026-12-14T16:51:25.003Z",
+    "createdAt": "2026-12-14T16:51:25.003Z",
+    "updatedAt": "2026-12-14T16:51:25.003Z"
+  },
+  "meta": {
+    "requestId": "ebd4a12a-0d59-4c74-aa4e-f5d7a5d2b08e",
+    "timestamp": "2026-12-14T16:51:26.724Z",
+    "version": "v1"
+  }
+}

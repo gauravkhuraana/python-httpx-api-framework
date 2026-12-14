@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3edc2d7b-137b-4d33-99cc-3846189a75b5
+content-length: 288
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Dhar Inc",
+  "category": "telecom",
+  "description": "Reiciendis eius consequuntur ullam ipsa delectus laboriosam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

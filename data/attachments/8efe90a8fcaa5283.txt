@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3195046d-02fe-42b1-ba30-e15076b6f611
+content-length: 318
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-eu0tov",
+  "displayName": "Bera Ltd",
+  "category": "electricity",
+  "description": "Omnis nostrum consequatur maxime corrupti velit ducimus beatae.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

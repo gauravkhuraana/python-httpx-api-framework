@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a5e64023-6a61-4b77-b14d-c8ab653173fa
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "reva.ramaswamy.u-ys4l@example.com",
+  "phone": "+915618928330",
+  "firstName": "Reva",
+  "lastName": "Ramaswamy",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "10\nMann Street",
+    "city": "Anand",
+    "state": "Odisha",
+    "postalCode": "457856",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,55 @@
+Status: 200  (787 ms)
+
+date: Mon, 14 Dec 2026 16:51:15 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 14 Dec 2026 16:51:14 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797267134
+x-request-id: 125eaebc-80f4-490a-88a0-c0d98690dde9
+x-response-time-ms: 718
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=M7pHHgH%2BalEKAz0i0fT73ceSg0q%2B6T8UV%2FXGqLnaYWac7pYp4s0cn%2BQJhDhD1tzz0pVk5nMauGRh7FDJ2rnzP%2BytqleXFImFmY%2Fs1Rd3yH9WaGsg2DAC%2BdPyijlRSdgYeDMjRVAwW38rYFv3VSXU0DXnuD%2FwYumDpdKjSzrX7BaNRLo%2Bkg%3D%3D"}]}
+etag: W/"93ee22b83e35e259e6a9a661f3a02a03"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a69eb650fa52c039-CLT
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-192505a9",
+    "userId": "user-70dd57d1",
+    "billerId": "biller-2fbce8d2",
+    "billerName": "Bera Ltd",
+    "billerCategory": "electricity",
+    "customerIdentifier": "7871195646",
+    "customerName": "Rajata Bandi",
+    "nickname": "Adipisci",
+    "amount": {
+      "value": 1966.29,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-06",
+    "billDate": null,
+    "billPeriod": "July 1999",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-14T16:51:14.188Z",
+    "updatedAt": "2026-12-14T16:51:14.188Z"
+  },
+  "meta": {
+    "requestId": "125eaebc-80f4-490a-88a0-c0d98690dde9",
+    "timestamp": "2026-12-14T16:51:15.460Z",
+    "version": "v1"
+  }
+}

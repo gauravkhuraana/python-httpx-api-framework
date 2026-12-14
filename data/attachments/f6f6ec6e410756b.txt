@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 87eb17f1-5e91-4dc9-9eff-c43a89d237b6
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-e4c275d4",
+  "billerId": "biller-14255ebf",
+  "customerIdentifier": "0322066788",
+  "customerName": "Om Sarin",
+  "nickname": "Facere",
+  "amount": 3828.13,
+  "currency": "INR",
+  "dueDate": "2026-12-29",
+  "billPeriod": "October 1983",
+  "status": "pending"
+}

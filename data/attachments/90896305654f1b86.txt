@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 61290a57-0093-4bd3-98c4-bfd7da311d7e
+content-length: 326
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-vjw36p",
+  "displayName": "Sura, Rama and Vig",
+  "category": "gas",
+  "description": "Tempora laboriosam distinctio laudantium itaque numquam odit quaerat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

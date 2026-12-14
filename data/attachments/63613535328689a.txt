@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ec54d862-2ba1-4407-926d-7afcb6079e6b
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "adya.bains.u-rcs9@example.com",
+  "phone": "+913817088074",
+  "firstName": "Adya",
+  "lastName": "Bains",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "80/44, Rastogi Chowk",
+    "city": "Dehradun",
+    "state": "Karnataka",
+    "postalCode": "558128",
+    "country": "IN"
+  }
+}
