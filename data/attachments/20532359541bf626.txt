@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7f5f5cbe-c3cc-4edf-a9de-365f4e572002
+content-length: 253
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "yauvani.chowdhury.u-v1pn@example.com",
+  "phone": "+912143421771",
+  "firstName": "Yauvani",
+  "lastName": "Chowdhury",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 608\nManda Ganj",
+    "city": "Panipat",
+    "state": "Assam",
+    "postalCode": "649834",
+    "country": "IN"
+  }
+}

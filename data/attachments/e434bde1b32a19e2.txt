@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6a58aab7-6b0f-4efa-8cef-ac6b270d64a3
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "zilmil.date.u-ragh@example.com",
+  "phone": "+910750770836",
+  "firstName": "Zilmil",
+  "lastName": "Date",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 55\nNagar Chowk",
+    "city": "Amritsar",
+    "state": "Assam",
+    "postalCode": "165864",
+    "country": "IN"
+  }
+}

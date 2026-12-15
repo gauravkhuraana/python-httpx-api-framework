@@ -1,0 +1,51 @@
+Status: 201  (1320 ms)
+
+date: Tue, 15 Dec 2026 21:11:28 GMT
+content-type: application/json
+content-length: 564
+location: /v1/bills/bill-1e08f0dd
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 76
+x-ratelimit-reset: 1797369147
+x-request-id: c77eff53-b50e-42e2-8a09-a6f0072b3d6b
+x-response-time-ms: 1143
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6xhFaqg53oSTwyU0y9A4vJ65YCfTgZjP4rLarHl1cchpyOGkpR86dKbuVeBWG1%2BZzFFq%2B1NMI0MZIKRemwhTYXEfAqP0QCBT5xuNycTfL197kYEGNSHP0EpZ6KkFRNdl3hl6QeZfUPyA8Vxs6JdxvpVXmVMdnOOZecyTcmo0TJDsS8oY1A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6a870dc7896816b-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-1e08f0dd",
+    "userId": "user-e4cec9d0",
+    "billerId": "biller-359b133c",
+    "billerName": "Walia, Sama and Gara",
+    "customerIdentifier": "2264789911",
+    "customerName": "Guneet Gokhale",
+    "nickname": "Error",
+    "amount": {
+      "value": 4653.26,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-23",
+    "billDate": null,
+    "billPeriod": "September 2017",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-15T21:11:28.249Z",
+    "updatedAt": "2026-12-15T21:11:28.249Z"
+  },
+  "meta": {
+    "requestId": "c77eff53-b50e-42e2-8a09-a6f0072b3d6b",
+    "timestamp": "2026-12-15T21:11:28.651Z",
+    "version": "v1"
+  }
+}

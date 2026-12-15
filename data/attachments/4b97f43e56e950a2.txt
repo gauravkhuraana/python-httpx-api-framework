@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 9e150c96-b6a8-464f-8aed-43ffec74957a
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-177d2afe",
+  "billerId": "biller-8a1e04db",
+  "customerIdentifier": "8508077275",
+  "customerName": "Shivani Khurana",
+  "nickname": "Blanditiis",
+  "amount": 1044.73,
+  "currency": "INR",
+  "dueDate": "2026-12-23",
+  "billPeriod": "November 1994",
+  "status": "pending"
+}

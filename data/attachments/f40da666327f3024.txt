@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c9634a5d-e6c7-4d61-ac6a-a89785c9e41d
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "arjun.sachdev.u-zubp@example.com",
+  "phone": "+913540156158",
+  "firstName": "Arjun",
+  "lastName": "Sachdev",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 13\nKhalsa Zila",
+    "city": "Fatehpur",
+    "state": "Himachal Pradesh",
+    "postalCode": "351711",
+    "country": "IN"
+  }
+}

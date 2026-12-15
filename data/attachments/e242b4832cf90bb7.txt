@@ -1,0 +1,101 @@
+Status: 200  (1022 ms)
+
+date: Tue, 15 Dec 2026 21:11:41 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1102&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 21
+x-ratelimit-reset: 1797369160
+x-request-id: e34af98a-99b4-4ff8-9737-56c58c0fb094
+x-response-time-ms: 698
+x-total-count: 5507
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FAoX0kauaAjTUtwyehXAbExKr7JqP%2BFeKVX53ioDlspjfsNeQqgH449bmxQX4QdPwVk4SpjLcbhoTjG3ubkDpu%2FirsZiaHqAZ1OOaPiF0NqrJTPBzPqXR2obF7EnjenNKHfBWKznUu84DUX0a0etaRrqE2C9EolQMi5Ppg%2FPV6burhUYig%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6a8712cb9162276-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-59e04e0a",
+      "email": "ekta.kar.u-ci8d@example.com",
+      "phone": "+917071845627",
+      "firstName": "Ekta",
+      "lastName": "Kar",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 971, Bhavsar Road",
+        "line2": null,
+        "city": "Ratlam",
+        "state": "West Bengal",
+        "postalCode": "903833",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-15T21:11:30.050Z",
+      "updatedAt": "2026-12-15T21:11:30.050Z"
+    },
+    {
+      "id": "user-92ce37f7",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1797368353723@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-15T20:59:14.578Z",
+      "updatedAt": "2026-12-15T20:59:14.578Z"
+    },
+    {
+      "id": "user-8e0b23df",
+      "email": "850274e74ee34b345f29-80a00bd8f7b6bef91109-1797368346935@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-15T20:59:07.707Z",
+      "updatedAt": "2026-12-15T20:59:07.707Z"
+    },
+    {
+      "id": "user-0c610b52",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1797368338072@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-15T20:58:58.849Z",
+      "updatedAt": "2026-12-15T20:58:58.849Z"
+    },
+    {
+      "id": "user-2cf7053f",
+      "email": "850274e74ee34b345f29-80a00bd8f7b6bef91109-1797368337431@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-15T20:58:58.224Z",
+      "updatedAt": "2026-12-15T20:58:58.224Z"
+    }
+  ],
+  "meta": {
+    "requestId": "e34af98a-99b4-4ff8-9737-56c58c0fb094",
+    "timestamp": "2026-12-15T21:11:41.000Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5507,
+      "totalPages": 1102,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

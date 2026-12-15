@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 76ffa4f8-0fd6-4b97-989a-1f2724ba6c62
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ekta.kar.u-ci8d@example.com",
+  "phone": "+917071845627",
+  "firstName": "Ekta",
+  "lastName": "Kar",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 971, Bhavsar Road",
+    "city": "Ratlam",
+    "state": "West Bengal",
+    "postalCode": "903833",
+    "country": "IN"
+  }
+}

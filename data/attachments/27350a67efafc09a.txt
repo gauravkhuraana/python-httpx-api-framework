@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e98784e4-f27a-4ad1-a437-b794f5bd262a
+content-length: 320
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-2anm3o",
+  "displayName": "Walia, Sama and Gara",
+  "category": "broadband",
+  "description": "Maiores quam consequatur vel sapiente quaerat deleniti.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

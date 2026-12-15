@@ -1,0 +1,28 @@
+Status: 401  (692 ms)
+
+date: Tue, 15 Dec 2026 21:11:23 GMT
+content-type: application/json
+content-length: 185
+access-control-allow-origin: *
+www-authenticate: Bearer realm="billpay-api", Basic realm="billpay-api"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-request-id: cbaf8143-45e4-44b1-ae70-e195a2a10643
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DuW8XcF8ouZofe5lb%2BO0Mkp%2B21gCD%2FqrQH9Ypd1Qsv9Sr01XuTsPKhgVXGqj%2BMWOup0MWrCftceU5n%2FaZsmehoeykJi96jNzX5ag2IdMLlFcDK7tTxEfDh17niZ5olqbh1Guw%2FxB0qU5J%2FlliiFSI6Ex%2Bcj6euhhi1tOAeogFhrF%2B3V9dQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6a870c21d018ec4-FRA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_API_KEY",
+    "message": "The provided API key is invalid.",
+    "traceId": "cbaf8143-45e4-44b1-ae70-e195a2a10643",
+    "timestamp": "2026-12-15T21:11:23.599Z"
+  }
+}

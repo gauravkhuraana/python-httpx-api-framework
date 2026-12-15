@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d72c41b4-8979-40bf-9853-625769f34ef2
+content-length: 292
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-cblg7r",
+  "displayName": "Narain LLC",
+  "category": "broadband",
+  "description": "Iure nihil delectus dignissimos quas.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

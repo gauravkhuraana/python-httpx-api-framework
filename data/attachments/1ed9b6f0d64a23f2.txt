@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c77eff53-b50e-42e2-8a09-a6f0072b3d6b
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-e4cec9d0",
+  "billerId": "biller-359b133c",
+  "customerIdentifier": "2264789911",
+  "customerName": "Guneet Gokhale",
+  "nickname": "Error",
+  "amount": 4653.26,
+  "currency": "INR",
+  "dueDate": "2026-12-23",
+  "billPeriod": "September 2017",
+  "status": "pending"
+}
