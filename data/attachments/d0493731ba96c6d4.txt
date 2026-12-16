@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8fb327c2-073e-480e-a6f0-79d874d9952a
+content-length: 247
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "mahika.dar.u-zmug@example.com",
+  "phone": "+914912062488",
+  "firstName": "Mahika",
+  "lastName": "Dar",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 574\nBajwa Road",
+    "city": "Muzaffarpur",
+    "state": "Karnataka",
+    "postalCode": "111394",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cebdb57f-ee53-4b20-a6c8-129cdab00ac8
+content-length: 306
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-dykjxt",
+  "displayName": "Mohan and Sons",
+  "category": "broadband",
+  "description": "Corporis earum nemo magnam dignissimos debitis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

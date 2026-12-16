@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 843425bf-43c4-4cca-9d85-f041ab167604
+content-length: 260
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Chander and Sons",
+  "category": "broadband",
+  "description": "Molestias amet ad cum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

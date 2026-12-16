@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2681fcd1-9a5e-4f03-a6d6-4faf44be1a09
+content-length: 307
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ytah95",
+  "displayName": "Sathe, Dasgupta and Ram",
+  "category": "gas",
+  "description": "Necessitatibus eius animi adipisci ipsam aut.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

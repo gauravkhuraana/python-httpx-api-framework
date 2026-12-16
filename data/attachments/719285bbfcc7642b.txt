@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1a2f8d49-eff4-41f0-b3fc-ff8dc8c83398
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sneha.zacharia.u-uiie@example.com",
+  "phone": "+917628728241",
+  "firstName": "Sneha",
+  "lastName": "Zacharia",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "38/34\nShan Path",
+    "city": "Mysore",
+    "state": "Assam",
+    "postalCode": "584689",
+    "country": "IN"
+  }
+}

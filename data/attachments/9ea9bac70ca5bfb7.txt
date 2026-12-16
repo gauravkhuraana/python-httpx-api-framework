@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 96167ab4-e136-48a2-a68f-985ad07c3da7
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "charles.badal.u-gy69@example.com",
+  "phone": "+911960912883",
+  "firstName": "Charles",
+  "lastName": "Badal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "75/70, Sethi Ganj",
+    "city": "Mirzapur",
+    "state": "Gujarat",
+    "postalCode": "992486",
+    "country": "IN"
+  }
+}

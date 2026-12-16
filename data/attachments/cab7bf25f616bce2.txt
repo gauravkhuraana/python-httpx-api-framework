@@ -1,0 +1,52 @@
+Status: 200  (732 ms)
+
+date: Wed, 16 Dec 2026 13:10:20 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Wed, 16 Dec 2026 13:10:19 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 21
+x-ratelimit-reset: 1797426679
+x-request-id: a784333a-e1e1-4ff6-add7-64f411e65964
+x-response-time-ms: 696
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=h7M4DeOaut61FdsXPWQ9IxaZuYbkvv3w8k7s%2B1YPqAFiIaaTPwlsxNj5xcAbgqbM%2FB3ISA%2Bv7ikW9ovEkYoWDmIyBa2AbKwu07UjRw%2BlZlQeAWgqtC9kZzf1EDn26805kiRrjQQ6Tr4iTDN9TqBhfrgDL%2FMjQVnqerTNM%2FDmTjqJr9xQUg%3D%3D"}]}
+etag: W/"3a02bdc76efc65e422a96b0ff4b63593"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6aded73fe8aa20c-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-13efa753",
+    "email": "shivani.mahajan.u-eyyf@example.com",
+    "phone": "+910948081432",
+    "firstName": "Shivani",
+    "lastName": "Mahajan",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "60/897, Sangha Path",
+      "line2": null,
+      "city": "Kadapa",
+      "state": "Odisha",
+      "postalCode": "998184",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-16T13:10:19.014Z",
+    "updatedAt": "2026-12-16T13:10:19.014Z"
+  },
+  "meta": {
+    "requestId": "a784333a-e1e1-4ff6-add7-64f411e65964",
+    "timestamp": "2026-12-16T13:10:20.218Z",
+    "version": "v1"
+  }
+}

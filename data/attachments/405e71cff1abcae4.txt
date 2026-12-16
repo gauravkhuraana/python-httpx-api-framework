@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3bb45bee-1c49-4e8c-b1de-1069cfeb64da
+content-length: 295
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-xqenye",
+  "displayName": "Keer-Sabharwal",
+  "category": "gas",
+  "description": "Blanditiis deleniti eos asperiores soluta.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

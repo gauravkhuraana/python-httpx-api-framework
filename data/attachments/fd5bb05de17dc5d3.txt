@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ba6af5f0-fbb2-4b82-b83a-4454f0364f15
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-cca0f4d6",
+  "billerId": "biller-aa905e42",
+  "customerIdentifier": "5604967429",
+  "customerName": "William Date",
+  "nickname": "Sed",
+  "amount": 3672.88,
+  "currency": "INR",
+  "dueDate": "2027-01-02",
+  "billPeriod": "August 1973",
+  "status": "pending"
+}

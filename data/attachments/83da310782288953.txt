@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6c5d205e-570e-48d5-a3af-aadae3c61ec0
+content-length: 321
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-9eqf5g",
+  "displayName": "Reddy, Maharaj and Pal",
+  "category": "electricity",
+  "description": "Nihil consequuntur architecto tempore dolor maiores.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c008393a-c503-43a5-84ba-666103891834
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "divya.bains.u-9l9k@example.com",
+  "phone": "+918404966157",
+  "firstName": "Divya",
+  "lastName": "Bains",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "750, Dey Road",
+    "city": "Durgapur",
+    "state": "Tamil Nadu",
+    "postalCode": "309351",
+    "country": "IN"
+  }
+}
