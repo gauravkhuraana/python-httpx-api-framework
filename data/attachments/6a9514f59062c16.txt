@@ -1,0 +1,10 @@
+HEAD https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-40abf87f
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3910d9c5-2dd4-4425-aeb0-c7f43eac3e88
+x-api-key: ***
+

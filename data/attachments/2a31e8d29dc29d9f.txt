@@ -1,0 +1,61 @@
+Status: 201  (2402 ms)
+
+date: Thu, 17 Dec 2026 08:02:22 GMT
+content-type: application/json
+content-length: 716
+location: /v1/payments/pay-f39182f5
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 45
+x-ratelimit-reset: 1797494600
+x-request-id: c7a064c3-5219-4b17-b2d2-fab55a21bc74
+x-response-time-ms: 2368
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4sP5dX8dpWrFz14Ra5hhbrvEEgz%2FM1%2FlEIj8%2BJyF3kirKz93qtqZNfVnBiSPL6rTb4pMi6UNCLt%2BIOYBijMx2%2BrXTQ8qLP4FLegauerHjlmCVsH4TVXSII%2FCn3peZ1%2BbU11LOgdZmlzrLoYIj5Ivp3lJ8UsIrnl%2FH9ZrMJthXcx7wYBdtQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6b467ad5bf82491-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-f39182f5",
+    "billId": "bill-052b1347",
+    "userId": "user-bbf33b31",
+    "billerName": "Menon-Oza",
+    "billNickname": "Aperiam",
+    "customerIdentifier": "1663956054",
+    "amount": {
+      "value": 525.75,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 525.75,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-811807",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261217SJ7B3P",
+    "referenceNumber": "REF302190712167",
+    "billerReference": "BLRB588BDF4-3",
+    "processedAt": "2026-12-17T08:02:21.121Z",
+    "createdAt": "2026-12-17T08:02:21.121Z",
+    "updatedAt": "2026-12-17T08:02:21.121Z"
+  },
+  "meta": {
+    "requestId": "c7a064c3-5219-4b17-b2d2-fab55a21bc74",
+    "timestamp": "2026-12-17T08:02:22.751Z",
+    "version": "v1"
+  }
+}

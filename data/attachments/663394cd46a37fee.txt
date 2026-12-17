@@ -1,0 +1,117 @@
+Status: 200  (808 ms)
+
+date: Thu, 17 Dec 2026 08:02:26 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1117&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 19
+x-ratelimit-reset: 1797494605
+x-request-id: 46009f7b-e01a-4c30-b6cc-f8e7eedcf448
+x-response-time-ms: 737
+x-total-count: 5581
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GOzU4aaV5HMYEBafSUOIY5H2xMgCkwynqufxJV2FD8lafyVO8i8P9ZIlA2U7ctXQ3SE5AGECP4jnekFz2MvrYbquIZkY%2FeKdKZzQLMtDoRJMroZkfoXYgh7JZpWdvPjjSo3JLi4hCi4qECYQ5F0Mf%2FyLVFmEp4ZnXNNgcNHl3qhwyAjS5A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6b467cd3d5ce3ae-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-a836ea7e",
+      "email": "azad.mangal.u-swkz@example.com",
+      "phone": "+915062688248",
+      "firstName": "Azad",
+      "lastName": "Mangal",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 90\nGanesh Road",
+        "line2": null,
+        "city": "Unnao",
+        "state": "Rajasthan",
+        "postalCode": "511362",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-17T08:02:25.671Z",
+      "updatedAt": "2026-12-17T08:02:25.671Z"
+    },
+    {
+      "id": "user-1bfd9304",
+      "email": "naksh.raj.u-3h8l@example.com",
+      "phone": "+913895848870",
+      "firstName": "Naksh",
+      "lastName": "Raj",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "82/21\nSarraf Circle",
+        "line2": null,
+        "city": "Tiruchirappalli",
+        "state": "Himachal Pradesh",
+        "postalCode": "136829",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-17T08:02:25.630Z",
+      "updatedAt": "2026-12-17T08:02:25.630Z"
+    },
+    {
+      "id": "user-bbf33b31",
+      "email": "aarav.ramachandran.u-7rlq@example.com",
+      "phone": "+915253376594",
+      "firstName": "Aarav",
+      "lastName": "Ramachandran",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "14\nDas Nagar",
+        "line2": null,
+        "city": "Silchar",
+        "state": "Arunachal Pradesh",
+        "postalCode": "187863",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-17T08:02:17.066Z",
+      "updatedAt": "2026-12-17T08:02:17.066Z"
+    },
+    {
+      "id": "user-a70c2af2",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1797441354910@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-16T17:15:55.802Z",
+      "updatedAt": "2026-12-16T17:15:55.802Z"
+    },
+    {
+      "id": "user-9b84e1de",
+      "email": "850274e74ee34b345f29-80a00bd8f7b6bef91109-1797441348422@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-16T17:15:49.205Z",
+      "updatedAt": "2026-12-16T17:15:49.205Z"
+    }
+  ],
+  "meta": {
+    "requestId": "46009f7b-e01a-4c30-b6cc-f8e7eedcf448",
+    "timestamp": "2026-12-17T08:02:26.235Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5581,
+      "totalPages": 1117,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

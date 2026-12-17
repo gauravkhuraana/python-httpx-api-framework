@@ -1,0 +1,16 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/payments
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f7044e3f-5134-4c17-8db4-5cfbcedc40a0
+content-length: 45
+content-type: application/json
+x-api-key: ***
+
+{
+  "billId": "bill-does-not-exist",
+  "amount": 100
+}

@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-9b71466d
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e41be9d3-3e6e-4283-b801-d4948bb06ddd
+content-length: 291
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-dom1rg",
+  "displayName": "Updated Biller",
+  "category": "broadband",
+  "description": "Accusantium provident sint enim.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

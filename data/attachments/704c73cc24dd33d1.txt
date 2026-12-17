@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f07ff106-02c8-4b2d-bdf1-21b7e48b1ca2
+content-length: 255
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "naksh.raj.u-3h8l@example.com",
+  "phone": "+913895848870",
+  "firstName": "Naksh",
+  "lastName": "Raj",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "82/21\nSarraf Circle",
+    "city": "Tiruchirappalli",
+    "state": "Himachal Pradesh",
+    "postalCode": "136829",
+    "country": "IN"
+  }
+}

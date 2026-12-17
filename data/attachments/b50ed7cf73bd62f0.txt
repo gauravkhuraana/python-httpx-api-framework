@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0ede3957-da40-4d09-81c7-2725acadd2fd
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-7d7b9477",
+  "billerId": "biller-5724b3cf",
+  "customerIdentifier": "8243403541",
+  "customerName": "Jackson Sem",
+  "nickname": "Facilis",
+  "amount": 2833.95,
+  "currency": "INR",
+  "dueDate": "2026-12-27",
+  "billPeriod": "June 1978",
+  "status": "pending"
+}

@@ -1,0 +1,42 @@
+Status: 201  (988 ms)
+
+date: Thu, 17 Dec 2026 08:02:20 GMT
+content-type: application/json
+content-length: 366
+location: /v1/payment-methods/pm-upi-811807
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 51
+x-ratelimit-reset: 1797494599
+x-request-id: cb815ba6-4172-4bcd-b90c-1229c4b56875
+x-response-time-ms: 925
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pDdwbOc9K1jyZ37h740EM19ivyhvLkGp0JA3Z%2BWxjFM2DmoJ3Eq8lwDKmar6VATuxwqiYU7ISIz7A1XY4i29pG8i4HjNC69zouhg7NIyctjFStPs2XHX%2B7Hn238i%2BiUFb9RaUw3dj%2FQzf8uvVR6nRjlcfvsC5m1FeGOTg5Lyya0KptXMeg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6b467a72f0d2491-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-811807",
+    "userId": "user-bbf33b31",
+    "type": "upi",
+    "displayName": "UPI Naveen",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-17T08:02:19.977Z",
+    "updatedAt": "2026-12-17T08:02:19.977Z",
+    "upiId": "nirjaparmar@okaxis"
+  },
+  "meta": {
+    "requestId": "cb815ba6-4172-4bcd-b90c-1229c4b56875",
+    "timestamp": "2026-12-17T08:02:20.348Z",
+    "version": "v1"
+  }
+}

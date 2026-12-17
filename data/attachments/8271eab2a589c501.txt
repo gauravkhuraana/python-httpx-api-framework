@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b99bd93b-df76-4952-9f5b-cc8656588d78
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-eb16f9d3",
+  "billerId": "biller-cb4a8f84",
+  "customerIdentifier": "8741028840",
+  "customerName": "Victor Deshmukh",
+  "nickname": "Totam",
+  "amount": 2147.91,
+  "currency": "INR",
+  "dueDate": "2027-01-01",
+  "billPeriod": "July 2026",
+  "status": "pending"
+}

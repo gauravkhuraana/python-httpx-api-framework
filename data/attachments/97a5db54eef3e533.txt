@@ -1,0 +1,56 @@
+Status: 200  (588 ms)
+
+date: Thu, 17 Dec 2026 08:02:13 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 17 Dec 2026 08:02:12 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797494592
+x-request-id: cc724025-d3c2-449a-9714-dd672286a55b
+x-response-time-ms: 542
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oj%2Bp0%2Bd3RYkD4HxYlHFgVa61RfmNQRuzjyvW3tppGTvgNPS2PVV3vmSctGwnnJHgy7b%2FHLfzGclVYbKNjUoWQrWBZk%2FI3VO89OV77OTFGzLCZON%2Bn7AMA%2B7Hk48YMf02e6h26NnI7IR1lkTs24%2B3AQUs2PFlx2YpVdEnHbi6XR%2FO0JPbaw%3D%3D"}]}
+etag: W/"a9d272e7facfdbc1a45bec5955f3fc2f"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6b4677dce491d4d-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-9b71466d",
+    "name": "biller-dom1rg",
+    "displayName": "Arora, Agarwal and Bains",
+    "category": "broadband",
+    "logoUrl": null,
+    "description": "Accusantium provident sint enim.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-17T08:02:12.376Z",
+    "updatedAt": "2026-12-17T08:02:12.376Z"
+  },
+  "meta": {
+    "requestId": "cc724025-d3c2-449a-9714-dd672286a55b",
+    "timestamp": "2026-12-17T08:02:13.332Z",
+    "version": "v1"
+  }
+}

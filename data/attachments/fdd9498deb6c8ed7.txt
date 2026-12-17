@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cca919c9-9009-43dc-a63a-c434deb75a4c
+content-length: 291
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-qda58s",
+  "displayName": "Nadig Ltd",
+  "category": "broadband",
+  "description": "Sunt fugit cupiditate ea aut non non.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

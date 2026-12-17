@@ -1,0 +1,55 @@
+Status: 200  (601 ms)
+
+date: Thu, 17 Dec 2026 08:02:13 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 17 Dec 2026 08:02:12 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797494592
+x-request-id: f4beb100-b8f4-4073-b112-1a7939723437
+x-response-time-ms: 543
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mWQR7CjU7siZIk4WvL8er16gD0MUFbRdAHINhA4S3iwL6GhZMlEq%2BFikWGGMHi%2FkkLkTNGe4NDnVgto9q%2BBAryVPqnGyQM2UsDQWsRhE8fyi9cfIM0t8Xp35AX1hFyQmpjGHEn1hwuBXk0zkuLgogqMYqoChRXjcjkmRVHIWHZBLIeRkaA%3D%3D"}]}
+etag: W/"c6cf8d269eb943d98e151fb998297fd9"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6b4677dda842aaf-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-84b741a0",
+    "userId": "user-1e4368e2",
+    "billerId": "biller-941d62ea",
+    "billerName": "Bains, Devi and Arya",
+    "billerCategory": "broadband",
+    "customerIdentifier": "6137319368",
+    "customerName": "Tamanna Choudhry",
+    "nickname": "Voluptatibus",
+    "amount": {
+      "value": 1430.89,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-12",
+    "billDate": null,
+    "billPeriod": "June 1989",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-17T08:02:12.383Z",
+    "updatedAt": "2026-12-17T08:02:12.383Z"
+  },
+  "meta": {
+    "requestId": "f4beb100-b8f4-4073-b112-1a7939723437",
+    "timestamp": "2026-12-17T08:02:13.355Z",
+    "version": "v1"
+  }
+}

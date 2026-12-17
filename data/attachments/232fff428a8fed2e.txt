@@ -1,0 +1,52 @@
+Status: 200  (581 ms)
+
+date: Thu, 17 Dec 2026 08:02:26 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 17 Dec 2026 08:02:25 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 17
+x-ratelimit-reset: 1797494606
+x-request-id: f8adc036-d621-4ed9-a820-486ec6012f06
+x-response-time-ms: 536
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=V3txo1Smq069xsx9JrfY3IFYtei0wD7rEh3OHUKvJbQGW4rMpmsF8US9jQwOW45JQVbxYSeJzrALN%2BcRvVF6e5AsjEuNPv1Huwwf4XejjqIYybkzyuuKNZ%2B6H4XS0W7ZeuQV2XyKXviKenJEo2bEwguCoBKwOT8WP5OEc3XhDVV6BcitOw%3D%3D"}]}
+etag: W/"6b6690694c486b329e1933a59b36ff10"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6b467d0e9ca2f7c-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-a836ea7e",
+    "email": "azad.mangal.u-swkz@example.com",
+    "phone": "+915062688248",
+    "firstName": "Azad",
+    "lastName": "Mangal",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 90\nGanesh Road",
+      "line2": null,
+      "city": "Unnao",
+      "state": "Rajasthan",
+      "postalCode": "511362",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-17T08:02:25.671Z",
+    "updatedAt": "2026-12-17T08:02:25.671Z"
+  },
+  "meta": {
+    "requestId": "f8adc036-d621-4ed9-a820-486ec6012f06",
+    "timestamp": "2026-12-17T08:02:26.628Z",
+    "version": "v1"
+  }
+}
