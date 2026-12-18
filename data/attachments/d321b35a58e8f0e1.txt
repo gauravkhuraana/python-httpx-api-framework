@@ -1,9 +1,0 @@
-GET https://billpay-api.gauravkhurana-practice-api.workers.dev/health
-
-host: billpay-api.gauravkhurana-practice-api.workers.dev
-accept-encoding: gzip, deflate
-connection: keep-alive
-user-agent: python-httpx/0.29.0
-accept: application/json
-x-request-id: ebe1713f-f61d-4a25-bab0-8b85108f883d
-

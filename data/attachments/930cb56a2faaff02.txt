@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8289014e-6908-430d-b01b-6b6e7d3855a7
+content-length: 291
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-mwun55",
+  "displayName": "Raghavan, Samra and Boase",
+  "category": "gas",
+  "description": "Eaque deleniti aut debitis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 70fedf90-9df0-49d9-8ac2-c5b6718451a7
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ishaan.bhagat.u-3e0k@example.com",
+  "phone": "+911274792171",
+  "firstName": "Ishaan",
+  "lastName": "Bhagat",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 156, Dube Path",
+    "city": "Mirzapur",
+    "state": "Odisha",
+    "postalCode": "709139",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,51 @@
+Status: 201  (1301 ms)
+
+date: Fri, 18 Dec 2026 07:43:57 GMT
+content-type: application/json
+content-length: 557
+location: /v1/bills/bill-0b58e1e1
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 81
+x-ratelimit-reset: 1797579896
+x-request-id: 62b018d9-2ce1-4543-b66d-e8e299adda54
+x-response-time-ms: 1257
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9IUReqDe0pNwRJcrgbY4jCQAV%2FjmGAGjFcOuqJN8%2BZNOLPL91fZeZ1SMvffFbRY1uqqq%2BWByVcp%2BDz9R7ZJZzZBKCumPJ5cPbR861Jzem2QwS0G%2FyfQ4PzT8uBc1HdgzLzn6cVN1w1IaO0eRubGUAzpt3GlHV1DRLi62L8SEXaAlxyz5LQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6bc8a1a2fe46a7e-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-0b58e1e1",
+    "userId": "user-915771a7",
+    "billerId": "biller-91899aee",
+    "billerName": "Balasubramanian-Bhatia",
+    "customerIdentifier": "8622834284",
+    "customerName": "Theodore Dave",
+    "nickname": "Id",
+    "amount": {
+      "value": 1138.6,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-01",
+    "billDate": null,
+    "billPeriod": "March 2024",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-18T07:43:57.366Z",
+    "updatedAt": "2026-12-18T07:43:57.366Z"
+  },
+  "meta": {
+    "requestId": "62b018d9-2ce1-4543-b66d-e8e299adda54",
+    "timestamp": "2026-12-18T07:43:57.782Z",
+    "version": "v1"
+  }
+}

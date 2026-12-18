@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e55b0c97-a2af-442b-9447-ea6b33ae02c3
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-4217b4a4",
+  "billerId": "biller-be738b61",
+  "customerIdentifier": "4098439825",
+  "customerName": "Harshil Borah",
+  "nickname": "Quidem",
+  "amount": 2964.94,
+  "currency": "INR",
+  "dueDate": "2027-01-11",
+  "billPeriod": "December 1981",
+  "status": "pending"
+}

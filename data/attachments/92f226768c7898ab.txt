@@ -1,0 +1,56 @@
+Status: 200  (658 ms)
+
+date: Fri, 18 Dec 2026 07:43:56 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Fri, 18 Dec 2026 07:43:54 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1797579895
+x-request-id: 7a5753bd-e308-458a-8a9f-7f655139d62b
+x-response-time-ms: 632
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AdR8NnkHxjhCr1sj%2F2Bp%2Bmvt%2BDy1pb68CBR1wvJs6NXqy0BDKofYnfTjA51iJxaW7DIa6R%2F4YHLxfN4kK1yglr%2FBFskM%2Frv6tidzi0RLs0sgdnxUx8YZzzEs5KiTIWHpouW%2B2laI5iFNSnEL%2BiIvt2%2BXi51H8oEVIBo4EV8XLs0FJXyYDA%3D%3D"}]}
+etag: W/"b6cc72fcc1f02a6db16ff52095793e50"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6bc8a134c124950-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-bb017725",
+    "name": "biller-2ilblx",
+    "displayName": "Muni, Grover and Grewal",
+    "category": "gas",
+    "logoUrl": null,
+    "description": "Nesciunt dicta ipsam.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-18T07:43:54.963Z",
+    "updatedAt": "2026-12-18T07:43:54.963Z"
+  },
+  "meta": {
+    "requestId": "7a5753bd-e308-458a-8a9f-7f655139d62b",
+    "timestamp": "2026-12-18T07:43:56.040Z",
+    "version": "v1"
+  }
+}

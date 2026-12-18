@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d13da417-1092-4228-a803-d8bfb9129950
+content-length: 265
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "vyanjana.contractor.u-evnn@example.com",
+  "phone": "+911316828140",
+  "firstName": "Vyanjana",
+  "lastName": "Contractor",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 242, Varughese Ganj",
+    "city": "Rajkot",
+    "state": "Tamil Nadu",
+    "postalCode": "018659",
+    "country": "IN"
+  }
+}

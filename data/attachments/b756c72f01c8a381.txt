@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 62b018d9-2ce1-4543-b66d-e8e299adda54
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-915771a7",
+  "billerId": "biller-91899aee",
+  "customerIdentifier": "8622834284",
+  "customerName": "Theodore Dave",
+  "nickname": "Id",
+  "amount": 1138.6,
+  "currency": "INR",
+  "dueDate": "2027-01-01",
+  "billPeriod": "March 2024",
+  "status": "pending"
+}

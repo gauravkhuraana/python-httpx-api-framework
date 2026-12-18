@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0860e4dd-3efc-45d6-92ad-1ec9458df13d
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-24ed4ad9",
+  "billerId": "biller-260f0bbb",
+  "customerIdentifier": "7731269019",
+  "customerName": "Vasatika Gandhi",
+  "nickname": "Aut",
+  "amount": 4261.08,
+  "currency": "INR",
+  "dueDate": "2026-12-26",
+  "billPeriod": "March 2007",
+  "status": "pending"
+}

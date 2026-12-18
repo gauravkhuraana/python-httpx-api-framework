@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3a86455a-fbbd-44bc-b62d-0c1c0c11dae0
+content-length: 283
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-3a6485",
+  "displayName": "Handa Inc",
+  "description": "Rerum molestias aut veniam repellendus iure quaerat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

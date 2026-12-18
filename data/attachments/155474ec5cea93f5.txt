@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7c981703-b31d-408a-bf23-d4b9b7795ad8
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "unni.sarraf.u-7gut@example.com",
+  "phone": "+918431879482",
+  "firstName": "Unni",
+  "lastName": "Sarraf",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "665\nZacharia Nagar",
+    "city": "Karaikudi",
+    "state": "Chhattisgarh",
+    "postalCode": "145490",
+    "country": "IN"
+  }
+}

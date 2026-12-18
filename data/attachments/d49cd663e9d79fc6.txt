@@ -1,0 +1,55 @@
+Status: 200  (673 ms)
+
+date: Fri, 18 Dec 2026 07:43:56 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Fri, 18 Dec 2026 07:43:55 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1797579896
+x-request-id: d5317625-9c8c-45b5-a9e4-59e859ea5542
+x-response-time-ms: 635
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6gzXYr1SVTjxCkR6JJQ2RGzKULYwSkeDM9%2FA9Ig58Uzi9vVB%2FejlFQfm6v4YLJCYq7voHp9GJVr7sNqxKiWviv5manJSS1h%2F%2FZ5ChIDDLbss23Gd4IXe%2Bt%2FqOZvKOBadtc3ocFrgSYg8qBkwrd1dRsOMap1b43hew7UAi%2BGlthbacPalMA%3D%3D"}]}
+etag: W/"b0bb49db71ea376ab0f63868a41a6bd8"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6bc8a18cc3ff09e-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-079b13a0",
+    "userId": "user-4217b4a4",
+    "billerId": "biller-be738b61",
+    "billerName": "Konda-Guha",
+    "billerCategory": "gas",
+    "customerIdentifier": "4098439825",
+    "customerName": "Harshil Borah",
+    "nickname": "Quidem",
+    "amount": {
+      "value": 2964.94,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-11",
+    "billDate": null,
+    "billPeriod": "December 1981",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-18T07:43:55.831Z",
+    "updatedAt": "2026-12-18T07:43:55.831Z"
+  },
+  "meta": {
+    "requestId": "d5317625-9c8c-45b5-a9e4-59e859ea5542",
+    "timestamp": "2026-12-18T07:43:56.936Z",
+    "version": "v1"
+  }
+}
