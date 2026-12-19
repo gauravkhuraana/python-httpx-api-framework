@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ee1f2d67-c188-42d9-84e3-3dd70e4398fd
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "chaitanya.dixit.u-4v86@example.com",
+  "phone": "+910514531948",
+  "firstName": "Chaitanya",
+  "lastName": "Dixit",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "10/79\nSetty Road",
+    "city": "Aligarh",
+    "state": "Meghalaya",
+    "postalCode": "529861",
+    "country": "IN"
+  }
+}

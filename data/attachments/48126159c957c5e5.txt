@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 27400d50-3988-4810-b19c-6520e4624851
+content-length: 308
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-crvjos",
+  "displayName": "Chadha LLC",
+  "category": "electricity",
+  "description": "Provident vel corporis ipsum aliquid in recusandae.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

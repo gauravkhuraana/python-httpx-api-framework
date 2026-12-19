@@ -1,0 +1,19 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/payment-methods
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1e08162b-1d7d-436c-947a-13f2e6a8e402
+content-length: 115
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-a1738eaf",
+  "type": "upi",
+  "displayName": "UPI Ekaraj",
+  "upiId": "janakipradhan@okaxis",
+  "isDefault": false
+}

@@ -1,0 +1,55 @@
+Status: 200  (567 ms)
+
+date: Sat, 19 Dec 2026 07:26:56 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 19 Dec 2026 07:26:55 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797665276
+x-request-id: 1456e701-edfc-4dce-82c5-daa56f59cd11
+x-response-time-ms: 537
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wwk14mL5VCcwnd%2BAXTH1NLAFNLcARd%2BlT2Hzwf0PnBnFg%2FndPNG0KpfVfazz4klb7ZqWSIdNZc2VBZwTDuabhJG1DUt%2BPkZoOLb9a2jrcH5MkILkp8GcUlPgRW6cDXMjfkMaH6JG8rkiSL19Bia3ZCrJvMxotq21gK1f9%2BkfzC9nE3IyZQ%3D%3D"}]}
+etag: W/"88e3f1b3bb2e6e218bc3eaacb9fc42c7"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6c4ae91fd1f4e7c-PDX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-eabfce6c",
+    "userId": "user-ab99f545",
+    "billerId": "biller-99670160",
+    "billerName": "Kothari Group",
+    "billerCategory": "water",
+    "customerIdentifier": "8997178822",
+    "customerName": "Nidhi Bera",
+    "nickname": "Voluptatibus",
+    "amount": {
+      "value": 4782.53,
+      "currency": "INR"
+    },
+    "dueDate": "2026-12-26",
+    "billDate": null,
+    "billPeriod": "January 2016",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-19T07:26:55.927Z",
+    "updatedAt": "2026-12-19T07:26:55.927Z"
+  },
+  "meta": {
+    "requestId": "1456e701-edfc-4dce-82c5-daa56f59cd11",
+    "timestamp": "2026-12-19T07:26:56.872Z",
+    "version": "v1"
+  }
+}

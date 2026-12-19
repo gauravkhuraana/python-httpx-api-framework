@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d8ab2cbc-bf13-4796-9f6c-bf3995d2ed22
+content-length: 256
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "samaksh.purohit.u-llsh@example.com",
+  "phone": "+913379111882",
+  "firstName": "Samaksh",
+  "lastName": "Purohit",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 444\nHayer Chowk",
+    "city": "Amritsar",
+    "state": "Tamil Nadu",
+    "postalCode": "350539",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a055b8f1-64c0-446b-879e-8232acab0509
+content-length: 258
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "vyanjana.jha.u-3vm8@example.com",
+  "phone": "+911417907331",
+  "firstName": "Vyanjana",
+  "lastName": "Jha",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 985\nDhingra Nagar",
+    "city": "Muzaffarnagar",
+    "state": "Maharashtra",
+    "postalCode": "997349",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,42 @@
+Status: 201  (933 ms)
+
+date: Sat, 19 Dec 2026 07:27:03 GMT
+content-type: application/json
+content-length: 368
+location: /v1/payment-methods/pm-upi-11f712
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 50
+x-ratelimit-reset: 1797665282
+x-request-id: 1e08162b-1d7d-436c-947a-13f2e6a8e402
+x-response-time-ms: 901
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1cjumTIOGSr%2BcP9WPhHJoQ2ykrtzjbVcTkDfHy9QFpFCIDgW2c8Zc9qhSCtIuoYIEsOZ4R9QhePWeWBWx8VjN0KB1Gr9tm7in1IJxAHHgD3g0O0j2qvFpPk%2FdK8nBb4pMydFqso%2B%2FCJP9weIixAuMVFeZxU5o9cC8oYYwuvAyz0jYit0BA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6c4aeba7c29efd6-PDX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-11f712",
+    "userId": "user-a1738eaf",
+    "type": "upi",
+    "displayName": "UPI Ekaraj",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-19T07:27:03.342Z",
+    "updatedAt": "2026-12-19T07:27:03.342Z",
+    "upiId": "janakipradhan@okaxis"
+  },
+  "meta": {
+    "requestId": "1e08162b-1d7d-436c-947a-13f2e6a8e402",
+    "timestamp": "2026-12-19T07:27:03.704Z",
+    "version": "v1"
+  }
+}

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8765d447-3ef0-49d5-8e01-77d778f590a3
+content-length: 287
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-cn52s6",
+  "displayName": "Korpal Inc",
+  "category": "electricity",
+  "description": "Quas quisquam omnis molestiae.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

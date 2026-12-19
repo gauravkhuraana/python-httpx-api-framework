@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1bf5aaf6-597e-48d0-9961-4c997b82c0fb
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-eedec4cc",
+  "billerId": "biller-b817fab4",
+  "customerIdentifier": "9162534187",
+  "customerName": "Samuel Mukherjee",
+  "nickname": "Quam",
+  "amount": 2769.46,
+  "currency": "INR",
+  "dueDate": "2027-01-14",
+  "billPeriod": "December 1978",
+  "status": "pending"
+}
