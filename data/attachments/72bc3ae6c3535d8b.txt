@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f7eadd6d-05d7-46f7-8938-9bca69a9d3ee
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-e7cf6466",
+  "billerId": "biller-52c2f960",
+  "customerIdentifier": "0674453806",
+  "customerName": "Avni Prabhu",
+  "nickname": "Quam",
+  "amount": 4757.84,
+  "currency": "INR",
+  "dueDate": "2027-01-01",
+  "billPeriod": "October 2023",
+  "status": "pending"
+}

@@ -1,0 +1,53 @@
+Status: 201  (1010 ms)
+
+date: Sun, 20 Dec 2026 07:35:21 GMT
+content-type: application/json
+content-length: 613
+location: /v1/billers/biller-cc94d7df
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 67
+x-ratelimit-reset: 1797752180
+x-request-id: 4ac3d42e-d53e-4f3d-a434-7f6aefdd08cb
+x-response-time-ms: 974
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=95%2BdPgyTjS60WjBvSEN0DYmQr%2F1ukv1606VLfaZAusYad2NSJFAHlUlPqG14v%2Fsfil4Z4y1rMHTaNr2sBMuwdkkbQQZP9Jz%2BjxByrz6sNwwytNnCpGdCF0yEK%2BUy9GYDQls%2Bbws4OfqM0N%2F1mfgjIDHKdUbRCZ%2B8EkiIvsNqgA5Y5s%2BMPw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ccf842ff4814f4-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-cc94d7df",
+    "name": "biller-wjhf1s",
+    "displayName": "Tailor-Varma",
+    "category": "telecom",
+    "logoUrl": null,
+    "description": "Cupiditate alias aliquam voluptatem voluptatum.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-20T07:35:21.296Z",
+    "updatedAt": "2026-12-20T07:35:21.296Z"
+  },
+  "meta": {
+    "requestId": "4ac3d42e-d53e-4f3d-a434-7f6aefdd08cb",
+    "timestamp": "2026-12-20T07:35:21.788Z",
+    "version": "v1"
+  }
+}

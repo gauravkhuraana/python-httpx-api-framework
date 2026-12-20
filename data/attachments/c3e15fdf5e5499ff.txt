@@ -1,0 +1,55 @@
+Status: 200  (748 ms)
+
+date: Sun, 20 Dec 2026 07:35:17 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sun, 20 Dec 2026 07:35:16 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1797752176
+x-request-id: 741ceff1-9814-4c3a-9bb0-759a4b0b590c
+x-response-time-ms: 719
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=M21jL%2B7kCoMrmm61REwMidNMpvyIzn9ig%2BTnYmKlGpMiSrHYtRgPVvKltiIOQZODACQhK%2FxeBVNOL3dE1YlaJMZo%2FJfVAGF6VF9koBym29lcOf1sWofM4pjFG8MnAOiHptBIrlflZRSWeJ8U8L4ELb7YfA3Wz9NAlNcIFxVyWFWPNnOIXA%3D%3D"}]}
+etag: W/"041355d2df927d0f13ca026d7c078708"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ccf8293e0524a2-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-5b000bbf",
+    "userId": "user-e7cf6466",
+    "billerId": "biller-52c2f960",
+    "billerName": "Aurora Group",
+    "billerCategory": "gas",
+    "customerIdentifier": "0674453806",
+    "customerName": "Avni Prabhu",
+    "nickname": "Quam",
+    "amount": {
+      "value": 4757.84,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-01",
+    "billDate": null,
+    "billPeriod": "October 2023",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-20T07:35:16.181Z",
+    "updatedAt": "2026-12-20T07:35:16.181Z"
+  },
+  "meta": {
+    "requestId": "741ceff1-9814-4c3a-9bb0-759a4b0b590c",
+    "timestamp": "2026-12-20T07:35:17.411Z",
+    "version": "v1"
+  }
+}

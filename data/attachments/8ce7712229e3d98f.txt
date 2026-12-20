@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b3323d8c-803b-4dee-b643-3b4568afe8e0
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "diya.bhatia.u-020w@example.com",
+  "phone": "+919565426244",
+  "firstName": "Diya",
+  "lastName": "Bhatia",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "66/37\nBaria Nagar",
+    "city": "Thanjavur",
+    "state": "Jharkhand",
+    "postalCode": "248060",
+    "country": "IN"
+  }
+}

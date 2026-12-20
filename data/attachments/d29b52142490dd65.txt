@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-0010bdb9
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c39b5322-b600-49b2-a7d6-eb9e8fc41b87
+content-length: 301
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-tbgmyu",
+  "displayName": "Updated Biller",
+  "category": "electricity",
+  "description": "Occaecati consequuntur possimus facilis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

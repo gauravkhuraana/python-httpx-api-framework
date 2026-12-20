@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2676c328-4894-4b5c-938d-c36dc9070413
+content-length: 296
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-tbgmyu",
+  "displayName": "Bal-Desai",
+  "category": "electricity",
+  "description": "Occaecati consequuntur possimus facilis.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

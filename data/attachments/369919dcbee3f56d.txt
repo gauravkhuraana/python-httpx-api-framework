@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0bde1d7a-0929-4dd6-a921-aec05f0406bd
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "udyati.warrior.u-aaw4@example.com",
+  "phone": "+918344592093",
+  "firstName": "Udyati",
+  "lastName": "Warrior",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "182, Tak Chowk",
+    "city": "Giridih",
+    "state": "Jharkhand",
+    "postalCode": "556684",
+    "country": "IN"
+  }
+}

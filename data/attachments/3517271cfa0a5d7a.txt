@@ -1,0 +1,53 @@
+Status: 201  (971 ms)
+
+date: Sun, 20 Dec 2026 07:35:25 GMT
+content-type: application/json
+content-length: 599
+location: /v1/billers/biller-9b0eb4c3
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 50
+x-ratelimit-reset: 1797752185
+x-request-id: e799fcd2-7acf-4c7a-b74d-b4c7d3686dca
+x-response-time-ms: 941
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rBfQB6l2R9cWxvfDcJwdEs4PkAie%2B7Y3wIlc1D0KmknxZVMBUEtwng7PLUdhmmuclijKToKVNCoIJbMwk3O9URx8bNuijJVDPdNgMaov6RkkOiWLKfuXed0C5VSTbPWshIkmDB9qwu5FqTqeBKEmUzcbNbptA3rPmI1wymGAZqMHUhni2w%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ccf85d7ff5a504-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-9b0eb4c3",
+    "name": "biller-1e5qo8",
+    "displayName": "Bath, Bal and Sharaf",
+    "category": "gas",
+    "logoUrl": null,
+    "description": "Unde quidem atque recusandae.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2026-12-20T07:35:25.527Z",
+    "updatedAt": "2026-12-20T07:35:25.527Z"
+  },
+  "meta": {
+    "requestId": "e799fcd2-7acf-4c7a-b74d-b4c7d3686dca",
+    "timestamp": "2026-12-20T07:35:25.990Z",
+    "version": "v1"
+  }
+}

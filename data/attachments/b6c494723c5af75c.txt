@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cce9cad8-4c90-4f90-85c0-9c94bea682a7
+content-length: 253
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "logan.pillay.u-7vq8@example.com",
+  "phone": "+913361709628",
+  "firstName": "Logan",
+  "lastName": "Pillay",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 152\nPatla Marg",
+    "city": "Miryalaguda",
+    "state": "Uttarakhand",
+    "postalCode": "053628",
+    "country": "IN"
+  }
+}

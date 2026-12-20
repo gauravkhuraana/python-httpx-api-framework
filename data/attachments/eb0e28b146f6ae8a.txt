@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b9505b09-3e1e-4a95-bd96-1cc6a43549dd
+content-length: 270
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-d6uctd",
+  "category": "water",
+  "description": "Modi eum dolor cumque pariatur commodi maxime.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 512cf480-0023-4281-afaa-2e8ea4c13113
+content-length: 320
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-hfg25n",
+  "displayName": "Palan, Bhagat and Nair",
+  "category": "telecom",
+  "description": "Quos eveniet autem nihil tempora labore iste excepturi.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
