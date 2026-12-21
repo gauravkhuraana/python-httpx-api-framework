@@ -1,0 +1,10 @@
+DELETE https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills/bill-1393c659
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3e2ff0af-ecf9-4756-ac7f-1a69ffa3d205
+x-api-key: ***
+

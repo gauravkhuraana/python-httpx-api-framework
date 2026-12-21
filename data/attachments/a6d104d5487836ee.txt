@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0e136a9a-a4cc-4957-b023-80a085b20034
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "niharika.kulkarni.u-2ayh@example.com",
+  "phone": "+910942490341",
+  "firstName": "Niharika",
+  "lastName": "Kulkarni",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "22/745, Shan Nagar",
+    "city": "Vijayanagaram",
+    "state": "Kerala",
+    "postalCode": "386492",
+    "country": "IN"
+  }
+}

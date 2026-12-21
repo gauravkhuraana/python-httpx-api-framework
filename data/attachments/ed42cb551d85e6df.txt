@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cb78e53e-f2a4-4c68-a399-1bd9a06233f4
+content-length: 333
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-rup5kk",
+  "displayName": "Handa Group",
+  "category": "electricity",
+  "description": "Occaecati tempora perspiciatis consequuntur error aut sapiente consequatur.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,61 @@
+Status: 201  (2761 ms)
+
+date: Mon, 21 Dec 2026 08:23:14 GMT
+content-type: application/json
+content-length: 714
+location: /v1/payments/pay-b2b3bf09
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 45
+x-ratelimit-reset: 1797841452
+x-request-id: 1aa82927-e42d-4eae-9a67-c280d0c60ef1
+x-response-time-ms: 2738
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fsQybFiY28Tx%2F53DwlWW%2BDq6YqulCGGD2lUgsPOPLfT3UcoR%2F%2BypFRlmguQo8tYK9wJbXw33xM4%2F6k1w36yOPxWc6ikBx45Qw94l09VsZ4cDzXIJ8JLXtDF0qLBKd0PljGhVYoUQBwb0HtoL4AIDUrB%2BLtH2PPgcls1leWjoyrKLEfCqTw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6d57bbc8ce405ea-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-b2b3bf09",
+    "billId": "bill-1393c659",
+    "userId": "user-1e7d67cb",
+    "billerName": "Buch PLC",
+    "billNickname": "Odio",
+    "customerIdentifier": "1058759385",
+    "amount": {
+      "value": 4855.83,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 4855.83,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-982e11",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261221ZT32WQ",
+    "referenceNumber": "REF779040098429",
+    "billerReference": "BLR2455F610-9",
+    "processedAt": "2026-12-21T08:23:13.034Z",
+    "createdAt": "2026-12-21T08:23:13.034Z",
+    "updatedAt": "2026-12-21T08:23:13.034Z"
+  },
+  "meta": {
+    "requestId": "1aa82927-e42d-4eae-9a67-c280d0c60ef1",
+    "timestamp": "2026-12-21T08:23:14.836Z",
+    "version": "v1"
+  }
+}

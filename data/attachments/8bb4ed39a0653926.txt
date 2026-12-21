@@ -1,0 +1,51 @@
+Status: 201  (1465 ms)
+
+date: Mon, 21 Dec 2026 08:23:11 GMT
+content-type: application/json
+content-length: 550
+location: /v1/bills/bill-be2536db
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 50
+x-ratelimit-reset: 1797841450
+x-request-id: e069cad7-fb07-4dbc-9692-a00dc80d5067
+x-response-time-ms: 1436
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9YKnJkPVmlrExvmrreZLn7FHENw4sbDZU9wELXPzfmOnegBmU3gTRZuafDgA3FGp5Awkkxr1qWGwZI2HbfflqicmnLoTbB7wFGSK9Gdcrgg%2BhL6SHGHHI9uLLl21NTeCGCnBNR9OrWA2mSBywetmmVAtaWYxqOhU0qGd64iWuDrABbMVUw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6d57bb29b913020-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-be2536db",
+    "userId": "user-08ef836a",
+    "billerId": "biller-d6f58043",
+    "billerName": "Kadakia Ltd",
+    "customerIdentifier": "8935124739",
+    "customerName": "Sneha Gopal",
+    "nickname": "Fuga",
+    "amount": {
+      "value": 2562.45,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-05",
+    "billDate": null,
+    "billPeriod": "December 2003",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-21T08:23:11.473Z",
+    "updatedAt": "2026-12-21T08:23:11.473Z"
+  },
+  "meta": {
+    "requestId": "e069cad7-fb07-4dbc-9692-a00dc80d5067",
+    "timestamp": "2026-12-21T08:23:11.949Z",
+    "version": "v1"
+  }
+}

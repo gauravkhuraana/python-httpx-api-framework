@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c9f904ee-46de-44f9-bbe0-4380229bfa4c
+content-length: 292
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-zhmyo2",
+  "displayName": "Varty-Sura",
+  "category": "electricity",
+  "description": "Dolorem voluptas similique placeat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

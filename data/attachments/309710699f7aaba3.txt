@@ -1,0 +1,42 @@
+Status: 201  (1214 ms)
+
+date: Mon, 21 Dec 2026 08:23:12 GMT
+content-type: application/json
+content-length: 366
+location: /v1/payment-methods/pm-upi-982e11
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 47
+x-ratelimit-reset: 1797841450
+x-request-id: 76caec65-725b-413c-8d9d-1f130df5cf10
+x-response-time-ms: 1195
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Tchnsj%2BlsWZGAE3yWpOCzjuLpJImB6siaB6I2WrEC0RDD1DkQ28ouOby7uo5WIRuyTM8WUGebkeSjaM7HJRukU4ytaB6%2BtCZnhU0EWnAVVBL52rBiVuEKqCH%2Bc32TuCqP1rAD9yiJF6FRnH7iHevbifPOC5arXeMw2LnE1QtKuD0tI4S6A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6d57bb4ff4505ea-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-982e11",
+    "userId": "user-1e7d67cb",
+    "type": "upi",
+    "displayName": "UPI Yashoda",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-21T08:23:11.572Z",
+    "updatedAt": "2026-12-21T08:23:11.572Z",
+    "upiId": "malllipika@okaxis"
+  },
+  "meta": {
+    "requestId": "76caec65-725b-413c-8d9d-1f130df5cf10",
+    "timestamp": "2026-12-21T08:23:12.073Z",
+    "version": "v1"
+  }
+}

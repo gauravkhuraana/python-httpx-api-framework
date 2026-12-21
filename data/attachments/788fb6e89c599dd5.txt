@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b771fa32-264c-4da5-a50f-45c9fbd91ad1
+content-length: 236
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "hitesh.wagle.u-iqul@example.com",
+  "phone": "+916634483526",
+  "firstName": "Hitesh",
+  "lastName": "Wagle",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "56, Rau Street",
+    "city": "Bhind",
+    "state": "Haryana",
+    "postalCode": "511433",
+    "country": "IN"
+  }
+}

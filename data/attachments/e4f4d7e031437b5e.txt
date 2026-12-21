@@ -1,0 +1,133 @@
+Status: 200  (1004 ms)
+
+date: Mon, 21 Dec 2026 08:23:17 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1117&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 25
+x-ratelimit-reset: 1797841456
+x-request-id: 0cc32f6b-1dd2-42be-b512-f20f8d93b89f
+x-response-time-ms: 960
+x-total-count: 5583
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cqGkBnQcg3R99SAr346ZrpIuJbNsRl11lR53ucU3wL98SMiuFT5blXV%2B2edRS%2FIgUYAKAsPFdeLroJteK%2F0QIaG%2BcUnhhR0NauinG54zh8UWbwVatI3xKnIDF4xhoZ6cYjQMCrF8ZKUEYivF27dq3RBeuaZZCI18AAGMLJcV0FxEo6K05g%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6d57bd9abed7e51-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-1e7d67cb",
+      "email": "niharika.kulkarni.u-2ayh@example.com",
+      "phone": "+910942490341",
+      "firstName": "Niharika",
+      "lastName": "Kulkarni",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "22/745, Shan Nagar",
+        "line2": null,
+        "city": "Vijayanagaram",
+        "state": "Kerala",
+        "postalCode": "386492",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-21T08:23:07.865Z",
+      "updatedAt": "2026-12-21T08:23:07.865Z"
+    },
+    {
+      "id": "user-cb4b28c8",
+      "email": "diya.bhatia.u-020w@example.com",
+      "phone": "+919565426244",
+      "firstName": "Diya",
+      "lastName": "Bhatia",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "66/37\nBaria Nagar",
+        "line2": null,
+        "city": "Thanjavur",
+        "state": "Jharkhand",
+        "postalCode": "248060",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-20T07:35:22.100Z",
+      "updatedAt": "2026-12-20T07:35:22.100Z"
+    },
+    {
+      "id": "user-a1738eaf",
+      "email": "yatin.ghosh.u-vqoz@example.com",
+      "phone": "+912092551885",
+      "firstName": "Yatin",
+      "lastName": "Ghosh",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "42/15, Bumb Nagar",
+        "line2": null,
+        "city": "Erode",
+        "state": "Assam",
+        "postalCode": "435775",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-19T07:27:00.521Z",
+      "updatedAt": "2026-12-19T07:27:00.521Z"
+    },
+    {
+      "id": "user-24ed4ad9",
+      "email": "unni.sarraf.u-7gut@example.com",
+      "phone": "+918431879482",
+      "firstName": "Unni",
+      "lastName": "Sarraf",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "665\nZacharia Nagar",
+        "line2": null,
+        "city": "Karaikudi",
+        "state": "Chhattisgarh",
+        "postalCode": "145490",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-18T07:44:01.119Z",
+      "updatedAt": "2026-12-18T07:44:01.119Z"
+    },
+    {
+      "id": "user-bbf33b31",
+      "email": "aarav.ramachandran.u-7rlq@example.com",
+      "phone": "+915253376594",
+      "firstName": "Aarav",
+      "lastName": "Ramachandran",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "14\nDas Nagar",
+        "line2": null,
+        "city": "Silchar",
+        "state": "Arunachal Pradesh",
+        "postalCode": "187863",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-17T08:02:17.066Z",
+      "updatedAt": "2026-12-17T08:02:17.066Z"
+    }
+  ],
+  "meta": {
+    "requestId": "0cc32f6b-1dd2-42be-b512-f20f8d93b89f",
+    "timestamp": "2026-12-21T08:23:17.722Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5583,
+      "totalPages": 1117,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

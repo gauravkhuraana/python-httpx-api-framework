@@ -1,0 +1,31 @@
+Status: 404  (746 ms)
+
+date: Mon, 21 Dec 2026 08:23:21 GMT
+content-type: application/json
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 10
+x-ratelimit-reset: 1797841461
+x-request-id: 3b40c6e2-8a19-4a79-9f2c-3a5d22fe89f4
+x-response-time-ms: 695
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ja1IQoSMCsZ09iMfJMkOMD12psC6t1McXfeEfDYIJKyooCEt1nmyUcfBkRFcyvGyb7T9vPkHlGAY9Su8ifsLDQ9cCRx1o%2FMgZq77Bm%2Fa%2B3GCG%2FCqBG%2BNLmBgDLG78fR7ExLCKniQOLXDLaWVGP9TTuUT77BI4vlcfhjasxbLvTF5fUvCfA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6d57bf438346973-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": false,
+  "error": {
+    "code": "NOT_FOUND",
+    "message": "User with ID 'user-does-not-exist' not found",
+    "traceId": "3b40c6e2-8a19-4a79-9f2c-3a5d22fe89f4",
+    "timestamp": "2026-12-21T08:23:21.714Z"
+  }
+}
