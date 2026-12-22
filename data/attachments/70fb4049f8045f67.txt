@@ -1,0 +1,61 @@
+Status: 201  (2612 ms)
+
+date: Tue, 22 Dec 2026 08:28:06 GMT
+content-type: application/json
+content-length: 731
+location: /v1/payments/pay-72d95e08
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 40
+x-ratelimit-reset: 1797928144
+x-request-id: b8e9ac6b-10d0-4b7b-9035-cdc42dd33b98
+x-response-time-ms: 2569
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1v5%2FSoP7p5OLPMMiCjDsbYmqMj1bI1KCxIx2rp1I9h3INFWrzdWFjdaNr4py9MfEYbOu7x94DkG1PPUjRmSZj4sqkmj%2Fa43Pj%2FdKwNA1%2FhgNm3Zlx0PdPAffiPRvKfzVyIbUyLVkPJMjVzjbsmNL1ObohAhh%2Bbes7Q9BZ4b%2FowVOH6%2FwZw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ddc03dde1a9791-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-72d95e08",
+    "billId": "bill-3aca050d",
+    "userId": "user-d2a31a30",
+    "billerName": "Bose, Mand and Mukherjee",
+    "billNickname": "Ducimus",
+    "customerIdentifier": "8317666427",
+    "amount": {
+      "value": 549.62,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 549.62,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-6437ff",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261222NWLX6R",
+    "referenceNumber": "REF767550539710",
+    "billerReference": "BLRB54F0FB5-8",
+    "processedAt": "2026-12-22T08:28:04.953Z",
+    "createdAt": "2026-12-22T08:28:04.953Z",
+    "updatedAt": "2026-12-22T08:28:04.953Z"
+  },
+  "meta": {
+    "requestId": "b8e9ac6b-10d0-4b7b-9035-cdc42dd33b98",
+    "timestamp": "2026-12-22T08:28:06.726Z",
+    "version": "v1"
+  }
+}

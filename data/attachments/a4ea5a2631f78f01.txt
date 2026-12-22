@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: aa18253d-e125-4388-803d-ca411df75493
+content-length: 298
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-qc48uj",
+  "displayName": "Swaminathan-Murty",
+  "category": "telecom",
+  "description": "Nisi dolor est aspernatur accusantium.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

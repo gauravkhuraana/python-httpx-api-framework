@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 41fcc1c1-28e6-4704-878b-bcca2f7428ee
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "aayush.gill.u-w93k@example.com",
+  "phone": "+910832654262",
+  "firstName": "Aayush",
+  "lastName": "Gill",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "721\nBasak Street",
+    "city": "Shivpuri",
+    "state": "Uttar Pradesh",
+    "postalCode": "903833",
+    "country": "IN"
+  }
+}

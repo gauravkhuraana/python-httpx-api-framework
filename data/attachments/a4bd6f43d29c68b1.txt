@@ -1,0 +1,15 @@
+PATCH https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-81277230
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3dff94ed-c771-447d-b8ad-c95b32eac5bd
+content-length: 18
+content-type: application/json
+x-api-key: ***
+
+{
+  "isActive": false
+}

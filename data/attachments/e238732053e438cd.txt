@@ -1,0 +1,49 @@
+Status: 201  (1117 ms)
+
+date: Tue, 22 Dec 2026 08:27:53 GMT
+content-type: application/json
+content-length: 490
+location: /v1/users/user-4a095fd3
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 100
+x-ratelimit-reset: 1797928132
+x-request-id: 874965fa-4680-4741-8377-78cb941e678d
+x-response-time-ms: 1025
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2BcBLZwo6Fk3vJelVNcT52PVaW1eN2QTrbu936OtlVl6B7jGv2G5CqEBif8XpMEyv7oRSz6K1gvpIFGixXuVrdb46Q9M5%2Fu5bRRCdnckn78ys9JWx43HfpbrJIdGgNh0sLKHjeBHF6c7eWuYL9JYtgFI0uruzfPJ9QyXi1sESL9ZN8Ags8w%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ddbff6aebb2939-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-4a095fd3",
+    "email": "anmol.bahl.u-sfxm@example.com",
+    "phone": "+912008703395",
+    "firstName": "Anmol",
+    "lastName": "Bahl",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 589\nSaraf Road",
+      "line2": null,
+      "city": "Ambala",
+      "state": "Haryana",
+      "postalCode": "498233",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-22T08:27:53.385Z",
+    "updatedAt": "2026-12-22T08:27:53.385Z"
+  },
+  "meta": {
+    "requestId": "874965fa-4680-4741-8377-78cb941e678d",
+    "timestamp": "2026-12-22T08:27:53.790Z",
+    "version": "v1"
+  }
+}

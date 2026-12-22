@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 874965fa-4680-4741-8377-78cb941e678d
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anmol.bahl.u-sfxm@example.com",
+  "phone": "+912008703395",
+  "firstName": "Anmol",
+  "lastName": "Bahl",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 589\nSaraf Road",
+    "city": "Ambala",
+    "state": "Haryana",
+    "postalCode": "498233",
+    "country": "IN"
+  }
+}

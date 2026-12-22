@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0395b2ee-1297-49e7-98a4-7d857f8f191e
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "max.narula.u-ypzi@example.com",
+  "phone": "+912812037219",
+  "firstName": "Max",
+  "lastName": "Narula",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "955, Yadav Road",
+    "city": "Ghaziabad",
+    "state": "Madhya Pradesh",
+    "postalCode": "116505",
+    "country": "IN"
+  }
+}

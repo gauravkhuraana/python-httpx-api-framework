@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 091409e7-ce4f-4018-96e8-ae199f1d2189
+content-length: 299
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-8hiheg",
+  "displayName": "Bose, Mand and Mukherjee",
+  "category": "gas",
+  "description": "Aspernatur natus porro mollitia qui.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

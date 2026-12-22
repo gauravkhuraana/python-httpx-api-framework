@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 094f093c-88db-4261-8aa3-17dfd911029b
+content-length: 252
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "nicholas.chada.u-c4p7@example.com",
+  "phone": "+919075611495",
+  "firstName": "Nicholas",
+  "lastName": "Chada",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 166, Nigam",
+    "city": "Satara",
+    "state": "Himachal Pradesh",
+    "postalCode": "302222",
+    "country": "IN"
+  }
+}

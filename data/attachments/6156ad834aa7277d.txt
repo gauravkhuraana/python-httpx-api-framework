@@ -1,0 +1,52 @@
+Status: 200  (568 ms)
+
+date: Tue, 22 Dec 2026 08:28:09 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 22 Dec 2026 08:28:08 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 19
+x-ratelimit-reset: 1797928148
+x-request-id: da6e54f5-59c3-4f16-b8ce-bf45bf7074d8
+x-response-time-ms: 546
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=D962O4m8Q7ma8Kli%2FqA34eErIW%2FazThZ6m6rNN583KYOR8WLR87QE0tIASngsUfk1VcJWsKnPj4bb3MEts9yHT1n6SRh3oKjISpFYYf3JbFgLaKsbMAnHsZ9oJkNLOqxP%2FndJjpWEGR1ui27urDJ0YnHDvGLWUaPsQL8T7%2FwTYhUxqlVdA%3D%3D"}]}
+etag: W/"7f8b78bd09748713496d8fa565076a45"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ddc05a7b560712-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-4d6fe4f2",
+    "email": "nicholas.chada.u-c4p7@example.com",
+    "phone": "+919075611495",
+    "firstName": "Nicholas",
+    "lastName": "Chada",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 166, Nigam",
+      "line2": null,
+      "city": "Satara",
+      "state": "Himachal Pradesh",
+      "postalCode": "302222",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-22T08:28:08.333Z",
+    "updatedAt": "2026-12-22T08:28:08.333Z"
+  },
+  "meta": {
+    "requestId": "da6e54f5-59c3-4f16-b8ce-bf45bf7074d8",
+    "timestamp": "2026-12-22T08:28:09.269Z",
+    "version": "v1"
+  }
+}

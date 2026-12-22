@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e0bb67ea-0dc0-4852-bc1c-f6dad6467b85
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "eiravati.rege.u-uc2j@example.com",
+  "phone": "+916176314828",
+  "firstName": "Eiravati",
+  "lastName": "Rege",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "53/18, Kar Zila",
+    "city": "Gopalpur",
+    "state": "Maharashtra",
+    "postalCode": "441079",
+    "country": "IN"
+  }
+}

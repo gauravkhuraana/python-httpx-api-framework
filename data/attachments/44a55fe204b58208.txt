@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3cecbe39-12b2-454b-9f2a-d059e8520b3f
+content-length: 303
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-fxc12p",
+  "displayName": "Raj, Madan and Kala",
+  "category": "water",
+  "description": "Exercitationem occaecati deleniti voluptas.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

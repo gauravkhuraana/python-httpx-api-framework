@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c0c4367b-c250-4e1e-a29a-1bd4167dc902
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "urmi.ramesh.u-sn2z@example.com",
+  "phone": "+910246954464",
+  "firstName": "Urmi",
+  "lastName": "Ramesh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "578, Mannan Path",
+    "city": "Medininagar",
+    "state": "Telangana",
+    "postalCode": "252855",
+    "country": "IN"
+  }
+}
