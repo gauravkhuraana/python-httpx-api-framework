@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d835e0b6-6c81-41dc-b7f3-70ba812063c0
+content-length: 234
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ladli.salvi.u-tz0d@example.com",
+  "phone": "+914380837734",
+  "firstName": "Ladli",
+  "lastName": "Salvi",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 15\nRavi",
+    "city": "Kochi",
+    "state": "Manipur",
+    "postalCode": "407966",
+    "country": "IN"
+  }
+}

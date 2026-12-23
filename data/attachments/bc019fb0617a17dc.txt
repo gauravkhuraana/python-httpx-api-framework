@@ -1,0 +1,61 @@
+Status: 201  (2447 ms)
+
+date: Wed, 23 Dec 2026 08:18:58 GMT
+content-type: application/json
+content-length: 734
+location: /v1/payments/pay-caef041c
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 45
+x-ratelimit-reset: 1798013996
+x-request-id: 231f660c-6e4c-41e8-a8eb-66ca254cef14
+x-response-time-ms: 2409
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iMiFRZKAN97w3A6pov4HT%2BSSwoSqYs3uPinzget1CaCJPcKSylstbaxHUuCEcKtR%2FVF0lIyyS%2BOJCOEkpCClNTNkuGs5stjLvmvQPtB2YmbRPH26V3dEKFszN26%2F8X8LEd%2Bbyxx2RnAFja%2BZ%2FBvf%2BvyH6M%2BhG4f3kkliZ5%2B1NWtDp3V%2FYg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6e5f03ceed29bf9-PDX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-caef041c",
+    "billId": "bill-3392c9c8",
+    "userId": "user-be2ec1d9",
+    "billerName": "Kaur, Comar and Chaudhari",
+    "billNickname": "Quibusdam",
+    "customerIdentifier": "2608542974",
+    "amount": {
+      "value": 1032.8,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 1032.8,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-f7cd69",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261223GC36Z5",
+    "referenceNumber": "REF640833175820",
+    "billerReference": "BLRB872B229-D",
+    "processedAt": "2026-12-23T08:18:56.895Z",
+    "createdAt": "2026-12-23T08:18:56.895Z",
+    "updatedAt": "2026-12-23T08:18:56.895Z"
+  },
+  "meta": {
+    "requestId": "231f660c-6e4c-41e8-a8eb-66ca254cef14",
+    "timestamp": "2026-12-23T08:18:58.569Z",
+    "version": "v1"
+  }
+}

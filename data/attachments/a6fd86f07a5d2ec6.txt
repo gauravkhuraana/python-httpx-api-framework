@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 13365c50-dad3-44c5-87bb-b3d203099365
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-8554fb8f",
+  "billerId": "biller-7f8bd3bc",
+  "customerIdentifier": "9835796449",
+  "customerName": "Kamala Kaul",
+  "nickname": "Aliquid",
+  "amount": 3143.13,
+  "currency": "INR",
+  "dueDate": "2027-01-16",
+  "billPeriod": "May 1996",
+  "status": "pending"
+}

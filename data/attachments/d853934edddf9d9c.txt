@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 727b5218-8c3e-49cd-ae16-f63afca90cd0
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "vedant.kurian.u-8tm3@example.com",
+  "phone": "+912798803004",
+  "firstName": "Vedant",
+  "lastName": "Kurian",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 53\nGanesan Nagar",
+    "city": "Bhind",
+    "state": "Maharashtra",
+    "postalCode": "027735",
+    "country": "IN"
+  }
+}

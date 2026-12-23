@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 11cc60a0-5cea-4de2-9841-72e681021606
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "theodore.handa.u-kt0f@example.com",
+  "phone": "+916974475012",
+  "firstName": "Theodore",
+  "lastName": "Handa",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "91, Sangha Marg",
+    "city": "Mirzapur",
+    "state": "Meghalaya",
+    "postalCode": "144955",
+    "country": "IN"
+  }
+}

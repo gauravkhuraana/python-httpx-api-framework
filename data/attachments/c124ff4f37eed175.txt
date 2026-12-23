@@ -1,0 +1,42 @@
+Status: 201  (944 ms)
+
+date: Wed, 23 Dec 2026 08:18:56 GMT
+content-type: application/json
+content-length: 360
+location: /v1/payment-methods/pm-upi-f7cd69
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 48
+x-ratelimit-reset: 1798013995
+x-request-id: 07852d64-622f-418e-8d4b-bbb112341975
+x-response-time-ms: 905
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=puDcvqMfdel9IG4QwlFkm7QNeXAYu7UlyuFYO1zB%2FHhZsNZrtdTl2hH0bkmd66%2BEChb9zVTrBA3XILCZOTayASLu5Xxe%2BoYYKEmGPlqO6iOFrtWLAXW%2BVuQ%2FYEUk%2F8S5o%2BhKKEu%2BEfpcn3tuxvQdxMKyE%2Bl6MYOMUzgFbEWZrQ1j6n9GLg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6e5f036fd429bf9-PDX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-f7cd69",
+    "userId": "user-be2ec1d9",
+    "type": "upi",
+    "displayName": "UPI Fariq",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-23T08:18:55.761Z",
+    "updatedAt": "2026-12-23T08:18:55.761Z",
+    "upiId": "bina90@okaxis"
+  },
+  "meta": {
+    "requestId": "07852d64-622f-418e-8d4b-bbb112341975",
+    "timestamp": "2026-12-23T08:18:56.121Z",
+    "version": "v1"
+  }
+}
