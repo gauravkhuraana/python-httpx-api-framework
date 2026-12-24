@@ -1,0 +1,65 @@
+Status: 201  (2306 ms)
+
+date: Thu, 24 Dec 2026 08:17:37 GMT
+content-type: application/json
+content-length: 772
+location: /v1/payments/pay-43ce2f04
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 44
+x-ratelimit-reset: 1798100315
+x-request-id: ba338c3e-5902-4e50-953f-d27168f6756b
+x-response-time-ms: 2281
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gd4fI%2FBYep0%2BVooHDYB%2Bw2gth2KDIJizto2Epd%2F8occd%2FP%2FPGXybFXcXM5i%2Fl06KRvZiQLoF3MRlSbfJq%2F7Ax9%2FWWKwJgjB9HtnsirT6SuFYjdU0T5boYrusZNR6D1hj%2Bc8RKtnMt%2BXLbubYiW0nLcY8w3HdU0oXYak2iCj0NOpnjCTNxA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ee2ba23bbd16e7-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-43ce2f04",
+    "billId": "bill-0141f8cd",
+    "userId": "user-b6e4c70c",
+    "billerName": "Pai, Singh and Dutta",
+    "billNickname": "Quidem",
+    "customerIdentifier": "9383316432",
+    "amount": {
+      "value": 1551.8,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 1551.8,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-dff753",
+      "type": "upi",
+      "details": null
+    },
+    "status": "failed",
+    "transactionId": "TXN20261224DOEHAN",
+    "referenceNumber": "REF625730117950",
+    "billerReference": "BLR440918E4-4",
+    "failure": {
+      "reason": "Payment declined by bank",
+      "code": "BANK_DECLINED"
+    },
+    "processedAt": null,
+    "createdAt": "2026-12-24T08:17:36.052Z",
+    "updatedAt": "2026-12-24T08:17:36.052Z"
+  },
+  "meta": {
+    "requestId": "ba338c3e-5902-4e50-953f-d27168f6756b",
+    "timestamp": "2026-12-24T08:17:37.366Z",
+    "version": "v1"
+  }
+}

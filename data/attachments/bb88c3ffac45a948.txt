@@ -1,0 +1,55 @@
+Status: 200  (750 ms)
+
+date: Thu, 24 Dec 2026 08:17:26 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 24 Dec 2026 08:17:24 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798100305
+x-request-id: 75327d2b-48e8-496e-b098-5787c835547e
+x-response-time-ms: 698
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4YIv0ZORhJy%2FXU0k7YmSIDGjF3ekTEaexsEk0el7Tb%2BVMX5b8glA1ud5DmmsM7aSI%2BnlJtjL7cqRIOtgz6s0aYTNbKMZcKCKas%2F2CAAZqjIpYffL3%2Btu4LrQiITYP3xWOb%2Ba%2Fdy%2FCtoUd1chDRmK1rTwjT1h6HHnf2Wfn1oFuiivizfvgw%3D%3D"}]}
+etag: W/"06e9543cc38e3beaf840c424a8d20e8c"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ee2b661b50828d-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-1a14dfe3",
+    "userId": "user-3bc5933e",
+    "billerId": "biller-a2b37b2d",
+    "billerName": "Sastry-Barad",
+    "billerCategory": "gas",
+    "customerIdentifier": "5822182649",
+    "customerName": "Finn Mandal",
+    "nickname": "Asperiores",
+    "amount": {
+      "value": 4157.72,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-06",
+    "billDate": null,
+    "billPeriod": "April 1990",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-24T08:17:24.967Z",
+    "updatedAt": "2026-12-24T08:17:24.967Z"
+  },
+  "meta": {
+    "requestId": "75327d2b-48e8-496e-b098-5787c835547e",
+    "timestamp": "2026-12-24T08:17:26.189Z",
+    "version": "v1"
+  }
+}

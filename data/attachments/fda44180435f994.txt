@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: fb61c21e-ce67-4807-bce0-7ceebf0af274
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-b6e4c70c",
+  "billerId": "biller-d1b47816",
+  "customerIdentifier": "9383316432",
+  "customerName": "Elijah Sethi",
+  "nickname": "Quidem",
+  "amount": 1551.8,
+  "currency": "INR",
+  "dueDate": "2027-01-09",
+  "billPeriod": "December 2010",
+  "status": "pending"
+}

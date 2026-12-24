@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 68ab35fb-eecd-4a96-9339-e8eec8ff55f6
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "vanya.dani.u-cgh7@example.com",
+  "phone": "+916515557002",
+  "firstName": "Vanya",
+  "lastName": "Dani",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 09, Ray Zila",
+    "city": "Coimbatore",
+    "state": "Maharashtra",
+    "postalCode": "660064",
+    "country": "IN"
+  }
+}

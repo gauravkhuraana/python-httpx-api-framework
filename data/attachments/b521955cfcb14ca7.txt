@@ -1,0 +1,52 @@
+Status: 200  (746 ms)
+
+date: Thu, 24 Dec 2026 08:17:43 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 24 Dec 2026 08:17:42 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 13
+x-ratelimit-reset: 1798100322
+x-request-id: ff1a46e1-3e8b-49bb-9c14-c1207a2768fb
+x-response-time-ms: 709
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XRbfUPMAPOSW%2F8zTnaAEDYeZMr8e2WqUSFLkJQ7XfneUJExljcHw748pF%2F1ffdFq9gDmE5zNVgc1ZmtgyltyKnoJgZtqrAjaTXh1QlHyM7Bf985E7jiTvpNFkuL14YTtp1AVofoOSc5oDeW%2F8hBIbfEdSlQe1U4SuLXjfX43ljegxUFr9g%3D%3D"}]}
+etag: W/"422d9c846072d319e40152a7da288d3b"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ee2bd26cdca159-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-8b197b77",
+    "email": "qasim.goyal.u-rblo@example.com",
+    "phone": "+917848292318",
+    "firstName": "Qasim",
+    "lastName": "Goyal",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 64, Ghose Path",
+      "line2": null,
+      "city": "Bikaner",
+      "state": "Mizoram",
+      "postalCode": "817888",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-24T08:17:42.260Z",
+    "updatedAt": "2026-12-24T08:17:42.260Z"
+  },
+  "meta": {
+    "requestId": "ff1a46e1-3e8b-49bb-9c14-c1207a2768fb",
+    "timestamp": "2026-12-24T08:17:43.514Z",
+    "version": "v1"
+  }
+}

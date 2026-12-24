@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 700f4f95-3941-435d-98c2-9f22d5f9dc55
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-f44ff71a",
+  "billerId": "biller-7a364416",
+  "customerIdentifier": "2963659201",
+  "customerName": "Dalbir Rattan",
+  "nickname": "Fuga",
+  "amount": 1831.64,
+  "currency": "INR",
+  "dueDate": "2027-01-19",
+  "billPeriod": "November 1984",
+  "status": "pending"
+}

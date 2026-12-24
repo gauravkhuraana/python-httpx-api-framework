@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 535ae76d-1ffd-49e1-a5f9-0e43f4342545
+content-length: 233
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "harish.mitter.u-0cr9@example.com",
+  "phone": "+913304467563",
+  "firstName": "Harish",
+  "lastName": "Mitter",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "046, Sheth",
+    "city": "Dhule",
+    "state": "Punjab",
+    "postalCode": "508395",
+    "country": "IN"
+  }
+}

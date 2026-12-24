@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ecee436b-7e0d-4eee-a3f2-0affb118c20e
+content-length: 253
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "udant.parikh.u-ixtl@example.com",
+  "phone": "+919517457143",
+  "firstName": "Udant",
+  "lastName": "Parikh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "07/21, Khatri Street",
+    "city": "Anantapur",
+    "state": "Andhra Pradesh",
+    "postalCode": "551475",
+    "country": "IN"
+  }
+}

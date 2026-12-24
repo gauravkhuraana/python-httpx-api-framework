@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 86bc878c-26a2-4768-b3ad-864cfee1928b
+content-length: 255
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ishanvi.parikh.u-xx9g@example.com",
+  "phone": "+916165280638",
+  "firstName": "Ishanvi",
+  "lastName": "Parikh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "74/790\nSrinivasan Path",
+    "city": "Aligarh",
+    "state": "Maharashtra",
+    "postalCode": "712337",
+    "country": "IN"
+  }
+}

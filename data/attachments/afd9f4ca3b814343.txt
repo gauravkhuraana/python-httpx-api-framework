@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1cad6475-1d3a-48de-a5d7-f689e0bf4d4a
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-3bc5933e",
+  "billerId": "biller-a2b37b2d",
+  "customerIdentifier": "5822182649",
+  "customerName": "Finn Mandal",
+  "nickname": "Asperiores",
+  "amount": 4157.72,
+  "currency": "INR",
+  "dueDate": "2027-01-06",
+  "billPeriod": "April 1990",
+  "status": "pending"
+}

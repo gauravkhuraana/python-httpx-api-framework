@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d6db4afe-8139-4651-87e9-7c091c8d1bb5
+content-length: 291
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-xdh272",
+  "displayName": "Pau, Acharya and Sur",
+  "category": "water",
+  "description": "Ad dolorum facilis voluptatum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

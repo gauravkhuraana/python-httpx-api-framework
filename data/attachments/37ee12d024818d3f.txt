@@ -1,0 +1,109 @@
+Status: 200  (1014 ms)
+
+date: Thu, 24 Dec 2026 08:17:41 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1119&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 20
+x-ratelimit-reset: 1798100320
+x-request-id: 548be7cd-403f-4906-ba17-0868200e5dac
+x-response-time-ms: 952
+x-total-count: 5595
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6WgXDv%2B1GtwPP4Wu%2FMZLDnoWTqu0TEHdNqAnW3DAZfui0WZGQQpyliick2064Z6M8JkKruva57lJLtG9A3tofWDCkQDyHCQlIC9hfFsdNaMpK3aJFs65%2FLb1rxiyehuXhetepqlmALyNxm4E9wRMz7%2Fz9F6P6ZI16JfofDiFQnVPFSZbvA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ee2bc3fa846623-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-7705432e",
+      "email": "kashish.kapadia.u-wv17@example.com",
+      "phone": "+913180294979",
+      "firstName": "Kashish",
+      "lastName": "Kapadia",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "897, Venkataraman",
+        "line2": null,
+        "city": "Jalandhar",
+        "state": "Mizoram",
+        "postalCode": "751793",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-24T08:17:40.867Z",
+      "updatedAt": "2026-12-24T08:17:40.867Z"
+    },
+    {
+      "id": "user-b6e4c70c",
+      "email": "vanya.dani.u-cgh7@example.com",
+      "phone": "+916515557002",
+      "firstName": "Vanya",
+      "lastName": "Dani",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 09, Ray Zila",
+        "line2": null,
+        "city": "Coimbatore",
+        "state": "Maharashtra",
+        "postalCode": "660064",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-24T08:17:30.924Z",
+      "updatedAt": "2026-12-24T08:17:30.924Z"
+    },
+    {
+      "id": "user-0544cf0f",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1798081696240@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-24T03:08:16.986Z",
+      "updatedAt": "2026-12-24T03:08:16.986Z"
+    },
+    {
+      "id": "user-446a0e02",
+      "email": "850274e74ee34b345f29-80a00bd8f7b6bef91109-1798081689075@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-24T03:08:09.906Z",
+      "updatedAt": "2026-12-24T03:08:09.906Z"
+    },
+    {
+      "id": "user-db66789b",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1798081676725@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-24T03:07:57.315Z",
+      "updatedAt": "2026-12-24T03:07:57.315Z"
+    }
+  ],
+  "meta": {
+    "requestId": "548be7cd-403f-4906-ba17-0868200e5dac",
+    "timestamp": "2026-12-24T08:17:41.446Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5595,
+      "totalPages": 1119,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}
