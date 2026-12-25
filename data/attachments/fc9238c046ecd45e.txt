@@ -1,0 +1,42 @@
+Status: 201  (1201 ms)
+
+date: Fri, 25 Dec 2026 08:33:47 GMT
+content-type: application/json
+content-length: 368
+location: /v1/payment-methods/pm-upi-fc2551
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 51
+x-ratelimit-reset: 1798187686
+x-request-id: 1eeaae9b-b557-47b5-926e-b547304e9620
+x-response-time-ms: 1166
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7t7f8NnIXQ35DGPrmaOha9A4wRMSlbXW1QYvXYShxwyXnL8sWJ71ZrR7pAXYrPnKnhLOpcpoSudqrILSyAli3%2BobUZkQXznrIK7%2BUTneMSp%2F6t4tb1LdCuFvPEtvQ4As38%2Fx9hVeSkTUhsvR%2FXt7qPgryW54vw4dBqPz6UI2SpcHVHZroQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f680b7ebec6108-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-fc2551",
+    "userId": "user-d4ad6cd2",
+    "type": "upi",
+    "displayName": "UPI Yashica",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-25T08:33:46.944Z",
+    "updatedAt": "2026-12-25T08:33:46.944Z",
+    "upiId": "sehgalbimala@okaxis"
+  },
+  "meta": {
+    "requestId": "1eeaae9b-b557-47b5-926e-b547304e9620",
+    "timestamp": "2026-12-25T08:33:47.412Z",
+    "version": "v1"
+  }
+}

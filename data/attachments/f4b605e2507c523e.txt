@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6e4bb34c-eb6a-47cc-9e4c-d69a44546eac
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "omya.chhabra.u-s8ct@example.com",
+  "phone": "+919586905033",
+  "firstName": "Omya",
+  "lastName": "Chhabra",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "01, Vala Road",
+    "city": "Vellore",
+    "state": "Andhra Pradesh",
+    "postalCode": "877105",
+    "country": "IN"
+  }
+}

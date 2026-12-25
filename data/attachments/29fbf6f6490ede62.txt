@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 16f66416-163f-4ecb-a28b-6af1921c15ab
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-b83d4f89",
+  "billerId": "biller-6670b372",
+  "customerIdentifier": "5564044724",
+  "customerName": "Jeremiah Ramaswamy",
+  "nickname": "Harum",
+  "amount": 2388.75,
+  "currency": "INR",
+  "dueDate": "2027-01-09",
+  "billPeriod": "November 1980",
+  "status": "pending"
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2d381bd9-242f-4b75-83df-f4561b196b47
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anvi.dora.u-l7ws@example.com",
+  "phone": "+912538394620",
+  "firstName": "Anvi",
+  "lastName": "Dora",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "18/86, Mangal Nagar",
+    "city": "Saharanpur",
+    "state": "Maharashtra",
+    "postalCode": "392507",
+    "country": "IN"
+  }
+}

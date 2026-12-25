@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-453015cd
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f3c7713e-4e03-4f11-8d58-947ae500d2b7
+content-length: 288
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-rqtsl2",
+  "displayName": "Updated Biller",
+  "category": "water",
+  "description": "Incidunt aut dolor quae mollitia.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

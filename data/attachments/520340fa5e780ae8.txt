@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 97f6c3f1-09f2-447f-95db-00eda527694b
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "gagan.lata.u-36n2@example.com",
+  "phone": "+915902861557",
+  "firstName": "Gagan",
+  "lastName": "Lata",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 29, Bhatnagar Street",
+    "city": "Serampore",
+    "state": "Tripura",
+    "postalCode": "312173",
+    "country": "IN"
+  }
+}

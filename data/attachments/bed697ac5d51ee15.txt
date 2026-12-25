@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: c6535818-eec4-4cbf-98c9-05e7f9553e94
+content-length: 302
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Behl, Narula and Natarajan",
+  "category": "water",
+  "description": "Explicabo natus recusandae eaque molestiae harum nesciunt.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

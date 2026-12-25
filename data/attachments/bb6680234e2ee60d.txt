@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 5afd3c8b-0874-4b62-a726-77af8545aa59
+content-length: 292
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-2xnhjn",
+  "displayName": "Batra, Pant and Batta",
+  "category": "telecom",
+  "description": "A ea ex nisi unde quibusdam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

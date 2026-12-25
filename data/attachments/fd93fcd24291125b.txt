@@ -1,0 +1,55 @@
+Status: 200  (755 ms)
+
+date: Fri, 25 Dec 2026 08:33:38 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Fri, 25 Dec 2026 08:33:37 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1798187677
+x-request-id: c08ebe1c-74bc-4498-bae8-eb6ea97345ca
+x-response-time-ms: 719
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JYFXEKQm8e4jOfgbaoYh5ZKPFcv%2BhSCv083HI6d7RE2OPcmMXEuNlDyckRVj%2FRkl78psmeLhmtC3M9mXq4nAcLJvOMGoaZUklp1yLES4p24WItpYl%2FY%2B9wzvwl9oLplt7Ia46Wu6cBjoeQmF8%2B61FQZtuPJhBOWGP%2F63LTIvbDD9MD9gFg%3D%3D"}]}
+etag: W/"17ec1149edd23b3a014e2270238fb21f"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6f680840d643928-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-048a4ce7",
+    "userId": "user-b83d4f89",
+    "billerId": "biller-6670b372",
+    "billerName": "Sahni PLC",
+    "billerCategory": "telecom",
+    "customerIdentifier": "5564044724",
+    "customerName": "Jeremiah Ramaswamy",
+    "nickname": "Harum",
+    "amount": {
+      "value": 2388.75,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-09",
+    "billDate": null,
+    "billPeriod": "November 1980",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-25T08:33:37.428Z",
+    "updatedAt": "2026-12-25T08:33:37.428Z"
+  },
+  "meta": {
+    "requestId": "c08ebe1c-74bc-4498-bae8-eb6ea97345ca",
+    "timestamp": "2026-12-25T08:33:38.666Z",
+    "version": "v1"
+  }
+}
