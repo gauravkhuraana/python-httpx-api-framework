@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 4d6ed05c-4f24-4c04-8def-7753e3cc22cf
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-b13867f3",
+  "billerId": "biller-b6fdb4a0",
+  "customerIdentifier": "3975038279",
+  "customerName": "Maanas Comar",
+  "nickname": "Earum",
+  "amount": 4275.65,
+  "currency": "INR",
+  "dueDate": "2027-01-01",
+  "billPeriod": "September 2007",
+  "status": "pending"
+}

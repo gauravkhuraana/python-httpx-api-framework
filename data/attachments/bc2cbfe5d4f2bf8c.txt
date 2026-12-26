@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b271b172-ae6b-40bf-a37e-37ea98bdaf45
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "manya.chahal.u-onlj@example.com",
+  "phone": "+910749367572",
+  "firstName": "Manya",
+  "lastName": "Chahal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "06\nSule",
+    "city": "Sonipat",
+    "state": "Uttar Pradesh",
+    "postalCode": "308420",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,61 @@
+Status: 201  (2476 ms)
+
+date: Sat, 26 Dec 2026 08:08:48 GMT
+content-type: application/json
+content-length: 718
+location: /v1/payments/pay-24a4835a
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 47
+x-ratelimit-reset: 1798272585
+x-request-id: 346a98a1-5699-4052-9c08-68d3464f1613
+x-response-time-ms: 2434
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WY6ZO8F6VoG22GEJK5Zs%2FNegSAPKvTTvBtbgPetGu6BFCW9s9wHIKTQK2E72H%2BvrpeiP7W7UNSPy7KJtJR8Ug2MYafc8EeopUv4slYcrvSOnbR%2FL7gzDb7NGUTaDRQgDHbGUXjPwW50QtM95caXaMcTn%2BUNbnyloP7WkAHeZH%2FsfPYE3jg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe99769e694711-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-24a4835a",
+    "billId": "bill-83130224",
+    "userId": "user-d6633ad0",
+    "billerName": "Hayer Group",
+    "billNickname": "Velit",
+    "customerIdentifier": "1294972840",
+    "amount": {
+      "value": 4456.43,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 4456.43,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-d77b89",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261226GGDHH2",
+    "referenceNumber": "REF124758362771",
+    "billerReference": "BLR61E6C0A6-7",
+    "processedAt": "2026-12-26T08:08:46.601Z",
+    "createdAt": "2026-12-26T08:08:46.601Z",
+    "updatedAt": "2026-12-26T08:08:46.601Z"
+  },
+  "meta": {
+    "requestId": "346a98a1-5699-4052-9c08-68d3464f1613",
+    "timestamp": "2026-12-26T08:08:48.313Z",
+    "version": "v1"
+  }
+}

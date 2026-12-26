@@ -1,0 +1,52 @@
+Status: 200  (580 ms)
+
+date: Sat, 26 Dec 2026 08:08:51 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 26 Dec 2026 08:08:50 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 20
+x-ratelimit-reset: 1798272590
+x-request-id: 13321f89-45b9-4a68-9eed-0f6bbd9565ae
+x-response-time-ms: 534
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XW%2BuBpxvQ8wl2y6kpPk8vxtGX0tEwaM45Aw099PZPfSosvnrD8gX4UMFtk09yzxH8vaiwSTc03ZLANbgXmL7OmxL23XsFy647XMqYhSVnAYZFPflCRk2ClqtvsirB050q2%2BiKYJYlMUjsSJaTtE8wwholzPia%2BlFUUlTzIDCfpJSfF%2FK4A%3D%3D"}]}
+etag: W/"72c25ae0d9cccd87cfcb5c4e846d6568"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6fe9996798649d0-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-638be1e0",
+    "email": "nidra.gaba.u-p1yy@example.com",
+    "phone": "+918393649028",
+    "firstName": "Nidra",
+    "lastName": "Gaba",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "705\nPrashad Nagar",
+      "line2": null,
+      "city": "Thoothukudi",
+      "state": "Uttarakhand",
+      "postalCode": "289092",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-26T08:08:50.562Z",
+    "updatedAt": "2026-12-26T08:08:50.562Z"
+  },
+  "meta": {
+    "requestId": "13321f89-45b9-4a68-9eed-0f6bbd9565ae",
+    "timestamp": "2026-12-26T08:08:51.512Z",
+    "version": "v1"
+  }
+}

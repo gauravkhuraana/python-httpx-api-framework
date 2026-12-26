@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ba05ca89-f243-4136-9f92-0323fbe31b1a
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-d6633ad0",
+  "billerId": "biller-6aa0c14c",
+  "customerIdentifier": "1294972840",
+  "customerName": "Ranveer Mistry",
+  "nickname": "Velit",
+  "amount": 4456.43,
+  "currency": "INR",
+  "dueDate": "2027-01-08",
+  "billPeriod": "June 1978",
+  "status": "pending"
+}

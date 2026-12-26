@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 74eb3f9e-2f73-4560-970d-8c495333ed7f
+content-length: 255
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "thomas.chandran.u-0zyw@example.com",
+  "phone": "+915870172804",
+  "firstName": "Thomas",
+  "lastName": "Chandran",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 58, Kumer Zila",
+    "city": "Maheshtala",
+    "state": "Telangana",
+    "postalCode": "178944",
+    "country": "IN"
+  }
+}

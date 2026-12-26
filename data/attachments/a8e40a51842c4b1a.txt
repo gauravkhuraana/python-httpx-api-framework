@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0d61df31-038f-4faa-af48-c5dc4c806a89
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-7bf92bf8",
+  "billerId": "biller-51fc21b4",
+  "customerIdentifier": "8252509728",
+  "customerName": "Turvi Lal",
+  "nickname": "Culpa",
+  "amount": 2834.67,
+  "currency": "INR",
+  "dueDate": "2026-12-27",
+  "billPeriod": "November 2006",
+  "status": "pending"
+}

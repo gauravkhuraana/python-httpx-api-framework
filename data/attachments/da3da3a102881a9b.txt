@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 4f9929ad-5c00-467a-a229-424092b0472e
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "inaya.vala.u-xauh@example.com",
+  "phone": "+914162552798",
+  "firstName": "Inaya",
+  "lastName": "Vala",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 884, Rao Path",
+    "city": "Tenali",
+    "state": "Madhya Pradesh",
+    "postalCode": "101001",
+    "country": "IN"
+  }
+}

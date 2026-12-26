@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 53a38584-5b30-4d9a-bc70-1d571dbe54e2
+content-length: 252
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "divya.ramesh.u-by3l@example.com",
+  "phone": "+917424478547",
+  "firstName": "Divya",
+  "lastName": "Ramesh",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 49\nBehl Nagar",
+    "city": "Hindupur",
+    "state": "Andhra Pradesh",
+    "postalCode": "911231",
+    "country": "IN"
+  }
+}

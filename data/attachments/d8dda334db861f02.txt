@@ -1,0 +1,55 @@
+Status: 200  (573 ms)
+
+date: Sat, 26 Dec 2026 08:08:39 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 26 Dec 2026 08:08:38 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798272578
+x-request-id: 6b72cf5d-e17f-4d07-83f7-d7ca1f746b89
+x-response-time-ms: 531
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JJZXG5U5jT0XT1WHtyinJv88n0aYIxny57AWYzR6CMp9NGXg0NBl9xU59qoGo3DrsGyMRpmGwaWXrDAEjHDhuzlNUT3GZCvIU3m96Ywk3rq1J7mlW%2FRhl3iKrULdneSybWwopgTZS0fFFZF80T830Gkrf%2BuW42%2FTjrYdOBtxaZEeTfu2AQ%3D%3D"}]}
+etag: W/"a45fb16adf5ba4a61d6eb004f51cae1d"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6fe99489db0dcc7-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-f20fa97b",
+    "userId": "user-dfd53d46",
+    "billerId": "biller-1d760ecb",
+    "billerName": "Bhasin, Chandran and Dubey",
+    "billerCategory": "broadband",
+    "customerIdentifier": "4272855726",
+    "customerName": "Yachana Mitra",
+    "nickname": "Eligendi",
+    "amount": {
+      "value": 1569.9,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-19",
+    "billDate": null,
+    "billPeriod": "April 1978",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-26T08:08:38.112Z",
+    "updatedAt": "2026-12-26T08:08:38.112Z"
+  },
+  "meta": {
+    "requestId": "6b72cf5d-e17f-4d07-83f7-d7ca1f746b89",
+    "timestamp": "2026-12-26T08:08:39.045Z",
+    "version": "v1"
+  }
+}

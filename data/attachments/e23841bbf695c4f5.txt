@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 9b87678b-ab89-47fc-abbf-5f8b2273cfd2
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "deepa.shetty.u-h676@example.com",
+  "phone": "+919708277148",
+  "firstName": "Deepa",
+  "lastName": "Shetty",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 954\nWalia Zila",
+    "city": "Gaya",
+    "state": "Uttar Pradesh",
+    "postalCode": "156902",
+    "country": "IN"
+  }
+}

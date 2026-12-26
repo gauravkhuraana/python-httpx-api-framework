@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 8ffed383-f255-4a86-bd99-6f2b8ef9ce52
+content-length: 313
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-kuf33e",
+  "displayName": "Bawa-Swamy",
+  "category": "broadband",
+  "description": "Sunt veniam incidunt numquam reprehenderit ad sed laborum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,42 @@
+Status: 201  (936 ms)
+
+date: Sat, 26 Dec 2026 08:08:45 GMT
+content-type: application/json
+content-length: 363
+location: /v1/payment-methods/pm-upi-d77b89
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 52
+x-ratelimit-reset: 1798272584
+x-request-id: 5bd864f9-7247-4989-9959-baa847d11bb1
+x-response-time-ms: 895
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=W9nMtlPCIGVzB%2FSE%2FpCQUlLtpTEDvvoxUC121zZGNgThSM%2Br%2F0wp%2B3Lan3aJPYDg39cByBDHxPVnwNAQWXxuImY0A0bFzgJHqFRmW1d9%2BuCrfh2xffzVP3WPXYW5WC%2BcqH5FFfkyXiFnUCOe56m3ZnC1yXxJ3ZkOpO514iqutiYcE45Ksg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe9970bea44711-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-d77b89",
+    "userId": "user-d6633ad0",
+    "type": "upi",
+    "displayName": "UPI Wriddhish",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-26T08:08:45.474Z",
+    "updatedAt": "2026-12-26T08:08:45.474Z",
+    "upiId": "gbawa@okaxis"
+  },
+  "meta": {
+    "requestId": "5bd864f9-7247-4989-9959-baa847d11bb1",
+    "timestamp": "2026-12-26T08:08:45.834Z",
+    "version": "v1"
+  }
+}

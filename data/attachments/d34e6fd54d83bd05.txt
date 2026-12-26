@@ -1,0 +1,125 @@
+Status: 200  (813 ms)
+
+date: Sat, 26 Dec 2026 08:08:51 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1120&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 23
+x-ratelimit-reset: 1798272590
+x-request-id: 6dd17a67-6ee8-4705-a40b-6c2942e99259
+x-response-time-ms: 740
+x-total-count: 5597
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=m9A2uWq6N3mY9bb8pUDlIWf72S%2FilysgHSWgQ%2Bi0P5LWBLXKn7f1GqF%2F%2FlCcLSIH7G5U5NbNTRAdjgC504DCC27ZJQV1cKxwthAcigd%2B5u%2FTr2A%2BBQcw8GJA9fic4BAUNwcOLZDEm5%2B3VE5bVLqpOIUh1G6L5PC9z7DptTc6kPiT6xOp3g%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6fe999209762f67-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-638be1e0",
+      "email": "nidra.gaba.u-p1yy@example.com",
+      "phone": "+918393649028",
+      "firstName": "Nidra",
+      "lastName": "Gaba",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "705\nPrashad Nagar",
+        "line2": null,
+        "city": "Thoothukudi",
+        "state": "Uttarakhand",
+        "postalCode": "289092",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-26T08:08:50.562Z",
+      "updatedAt": "2026-12-26T08:08:50.562Z"
+    },
+    {
+      "id": "user-d6633ad0",
+      "email": "deepa.shetty.u-h676@example.com",
+      "phone": "+919708277148",
+      "firstName": "Deepa",
+      "lastName": "Shetty",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 954\nWalia Zila",
+        "line2": null,
+        "city": "Gaya",
+        "state": "Uttar Pradesh",
+        "postalCode": "156902",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-26T08:08:42.613Z",
+      "updatedAt": "2026-12-26T08:08:42.613Z"
+    },
+    {
+      "id": "user-d4ad6cd2",
+      "email": "aadi.narang.u-2kil@example.com",
+      "phone": "+913462672564",
+      "firstName": "Aadi",
+      "lastName": "Narang",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "14\nDass Zila",
+        "line2": null,
+        "city": "Muzaffarpur",
+        "state": "Arunachal Pradesh",
+        "postalCode": "991397",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-25T08:33:43.309Z",
+      "updatedAt": "2026-12-25T08:33:43.309Z"
+    },
+    {
+      "id": "user-b6e4c70c",
+      "email": "vanya.dani.u-cgh7@example.com",
+      "phone": "+916515557002",
+      "firstName": "Vanya",
+      "lastName": "Dani",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 09, Ray Zila",
+        "line2": null,
+        "city": "Coimbatore",
+        "state": "Maharashtra",
+        "postalCode": "660064",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-24T08:17:30.924Z",
+      "updatedAt": "2026-12-24T08:17:30.924Z"
+    },
+    {
+      "id": "user-0544cf0f",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1798081696240@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-24T03:08:16.986Z",
+      "updatedAt": "2026-12-24T03:08:16.986Z"
+    }
+  ],
+  "meta": {
+    "requestId": "6dd17a67-6ee8-4705-a40b-6c2942e99259",
+    "timestamp": "2026-12-26T08:08:51.011Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5597,
+      "totalPages": 1120,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

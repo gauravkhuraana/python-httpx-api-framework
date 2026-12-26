@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 67cdb319-d325-42e0-975b-29d61f16519d
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-dfd53d46",
+  "billerId": "biller-1d760ecb",
+  "customerIdentifier": "4272855726",
+  "customerName": "Yachana Mitra",
+  "nickname": "Eligendi",
+  "amount": 1569.9,
+  "currency": "INR",
+  "dueDate": "2027-01-19",
+  "billPeriod": "April 1978",
+  "status": "pending"
+}

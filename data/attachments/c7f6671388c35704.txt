@@ -1,0 +1,51 @@
+Status: 201  (1101 ms)
+
+date: Sat, 26 Dec 2026 08:08:38 GMT
+content-type: application/json
+content-length: 567
+location: /v1/bills/bill-f20fa97b
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 1798272577
+x-request-id: 67cdb319-d325-42e0-975b-29d61f16519d
+x-response-time-ms: 1051
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=eNuPgBCwFQryeUbOQDjlHDNY783YD69MwXFjyA6ifPD7yvpGEyYQTDMUEInt5TX6uVs%2BvFj5RKLowCyhq9q8NsIaYp7N%2BFJg97daKLu4FY%2BFm%2F%2B%2B3Cnj13OMl%2FtyqFur5tObY1H2PEr1lEbII9gNbkDlQgzuBbYmnT6WIG08l%2F%2FMu7fb8g%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe9941ad04dcc7-LAX
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-f20fa97b",
+    "userId": "user-dfd53d46",
+    "billerId": "biller-1d760ecb",
+    "billerName": "Bhasin, Chandran and Dubey",
+    "customerIdentifier": "4272855726",
+    "customerName": "Yachana Mitra",
+    "nickname": "Eligendi",
+    "amount": {
+      "value": 1569.9,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-19",
+    "billDate": null,
+    "billPeriod": "April 1978",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-26T08:08:38.112Z",
+    "updatedAt": "2026-12-26T08:08:38.112Z"
+  },
+  "meta": {
+    "requestId": "67cdb319-d325-42e0-975b-29d61f16519d",
+    "timestamp": "2026-12-26T08:08:38.466Z",
+    "version": "v1"
+  }
+}

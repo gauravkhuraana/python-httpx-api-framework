@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 89be46dc-b0ee-4e09-8dba-a2e0d6abc5d2
+content-length: 234
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "nisha.dass.u-aekc@example.com",
+  "phone": "+919231197232",
+  "firstName": "Nisha",
+  "lastName": "Dass",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 42\nDada",
+    "city": "Dewas",
+    "state": "Jharkhand",
+    "postalCode": "600973",
+    "country": "IN"
+  }
+}

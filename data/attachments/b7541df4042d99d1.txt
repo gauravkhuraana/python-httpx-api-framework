@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 436cec3f-cea5-4a38-9c35-2b235d248fe2
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "nidra.gaba.u-p1yy@example.com",
+  "phone": "+918393649028",
+  "firstName": "Nidra",
+  "lastName": "Gaba",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "705\nPrashad Nagar",
+    "city": "Thoothukudi",
+    "state": "Uttarakhand",
+    "postalCode": "289092",
+    "country": "IN"
+  }
+}
