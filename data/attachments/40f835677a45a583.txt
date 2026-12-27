@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e3dec17f-203d-4a4a-a26b-a3f4c56c0ac1
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-dc475e9e",
+  "billerId": "biller-81ad0195",
+  "customerIdentifier": "9752693024",
+  "customerName": "Neha Ramachandran",
+  "nickname": "Odit",
+  "amount": 3523.18,
+  "currency": "INR",
+  "dueDate": "2027-01-18",
+  "billPeriod": "May 2006",
+  "status": "pending"
+}

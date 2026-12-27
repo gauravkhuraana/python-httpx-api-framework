@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3351a0a4-6707-4dbd-a054-59f2bd90a14b
+content-length: 281
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-3u753z",
+  "displayName": "Dalal Group",
+  "category": "telecom",
+  "description": "Harum rem quod repudiandae.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

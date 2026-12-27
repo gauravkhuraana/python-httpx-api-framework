@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 85ccba09-338a-45f6-b658-271621025bf7
+content-length: 231
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "neel.bava.u-v11y@example.com",
+  "phone": "+912531238737",
+  "firstName": "Neel",
+  "lastName": "Bava",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "33, Mahajan Zila",
+    "city": "Kota",
+    "state": "Mizoram",
+    "postalCode": "824620",
+    "country": "IN"
+  }
+}

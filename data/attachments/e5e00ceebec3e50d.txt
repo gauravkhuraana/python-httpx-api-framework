@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ab381c1c-5c56-44c5-813c-f8ff18670d4e
+content-length: 257
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "yachana.sarkar.u-0gyh@example.com",
+  "phone": "+912724729635",
+  "firstName": "Yachana",
+  "lastName": "Sarkar",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "08/64, Gopal Road",
+    "city": "Ozhukarai",
+    "state": "Arunachal Pradesh",
+    "postalCode": "217392",
+    "country": "IN"
+  }
+}

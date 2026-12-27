@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 10b89a74-3fb8-4575-a792-6cd22b223cdf
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "yoshita.rajagopal.u-ra2s@example.com",
+  "phone": "+919783479920",
+  "firstName": "Yoshita",
+  "lastName": "Rajagopal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "33\nGole Chowk",
+    "city": "Agartala",
+    "state": "Manipur",
+    "postalCode": "328578",
+    "country": "IN"
+  }
+}

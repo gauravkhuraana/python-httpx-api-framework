@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b62c4ffc-d9f3-46da-a062-965f4862fd0b
+content-length: 317
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-xbqflw",
+  "displayName": "Aggarwal, Devan and Bains",
+  "category": "gas",
+  "description": "Voluptatibus voluptates laudantium adipisci repellat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

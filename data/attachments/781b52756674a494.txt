@@ -1,0 +1,117 @@
+Status: 200  (984 ms)
+
+date: Sun, 27 Dec 2026 08:10:36 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1122&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 24
+x-ratelimit-reset: 1798359095
+x-request-id: 3a4be046-c6a8-4409-847f-d20dc2f98889
+x-response-time-ms: 944
+x-total-count: 5606
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=I5A4xZGWh5LMjA2ybbdpkIohe4p61%2FX%2FOOfg9X64WY6M1gPcNRiWC82gcTxKhTYrYj1gY0gXIlQU5xhNXe%2F3VHbS3i88xZGozvl5JakHAIgxZGfB1n4oyI1N%2BSWmjLXJq827b5Qwf4O2v6y7FE5FZWRQFj8XdHtSiPHJ%2FZOBzS6JOCGp5w%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a706d982ac455666-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-c49baefa",
+      "email": "yoshita.rajagopal.u-ra2s@example.com",
+      "phone": "+919783479920",
+      "firstName": "Yoshita",
+      "lastName": "Rajagopal",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "33\nGole Chowk",
+        "line2": null,
+        "city": "Agartala",
+        "state": "Manipur",
+        "postalCode": "328578",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-27T08:10:35.805Z",
+      "updatedAt": "2026-12-27T08:10:35.805Z"
+    },
+    {
+      "id": "user-39029b72",
+      "email": "bishakha.chopra.u-txzf@example.com",
+      "phone": "+919509191124",
+      "firstName": "Bishakha",
+      "lastName": "Chopra",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "00\nSubramaniam Ganj",
+        "line2": null,
+        "city": "Karimnagar",
+        "state": "Goa",
+        "postalCode": "770127",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-27T08:10:29.116Z",
+      "updatedAt": "2026-12-27T08:10:29.116Z"
+    },
+    {
+      "id": "user-dc475e9e",
+      "email": "barkha.wali.u-0lza@example.com",
+      "phone": "+910478109126",
+      "firstName": "Barkha",
+      "lastName": "Wali",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 649, Thaker Marg",
+        "line2": null,
+        "city": "Pali",
+        "state": "Rajasthan",
+        "postalCode": "681451",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-27T08:10:26.637Z",
+      "updatedAt": "2026-12-27T08:10:26.637Z"
+    },
+    {
+      "id": "user-6bc363a5",
+      "email": "850274e74ee34b345f29-530cd796a57b83f484d7-1798319993617@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-26T21:19:54.380Z",
+      "updatedAt": "2026-12-26T21:19:54.380Z"
+    },
+    {
+      "id": "user-0a17d0bb",
+      "email": "850274e74ee34b345f29-80a00bd8f7b6bef91109-1798319986827@workbench.test",
+      "phone": null,
+      "firstName": "Workbench",
+      "lastName": "Isolation",
+      "kycStatus": "pending",
+      "createdAt": "2026-12-26T21:19:47.611Z",
+      "updatedAt": "2026-12-26T21:19:47.611Z"
+    }
+  ],
+  "meta": {
+    "requestId": "3a4be046-c6a8-4409-847f-d20dc2f98889",
+    "timestamp": "2026-12-27T08:10:36.260Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5606,
+      "totalPages": 1122,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

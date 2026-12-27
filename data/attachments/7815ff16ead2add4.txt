@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-a084e127
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 44c6fac8-8ec2-4356-96e5-a8f749c63eb2
+content-length: 313
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-zpnt6z",
+  "displayName": "Updated Biller",
+  "category": "electricity",
+  "description": "Possimus omnis quidem minima soluta ipsum voluptate.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

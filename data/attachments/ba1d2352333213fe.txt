@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a74966d8-097b-47eb-8865-c83afb705c9c
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-35054d0c",
+  "billerId": "biller-d31b8b04",
+  "customerIdentifier": "5578503087",
+  "customerName": "Ekavir Rajagopal",
+  "nickname": "Dolore",
+  "amount": 3075.25,
+  "currency": "INR",
+  "dueDate": "2027-01-17",
+  "billPeriod": "April 2015",
+  "status": "pending"
+}
