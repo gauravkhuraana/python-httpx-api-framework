@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b2e3ba70-5756-4a3f-9baf-e0603d78ec76
+content-length: 288
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-cf9ppu",
+  "displayName": "Gill PLC",
+  "category": "telecom",
+  "description": "Eos distinctio ut earum ut esse quas.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

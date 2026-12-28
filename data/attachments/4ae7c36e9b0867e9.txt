@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3d5f0c82-0276-416e-9c00-a7c50c1c65a4
+content-length: 245
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "warhi.salvi.u-b3gk@example.com",
+  "phone": "+914467848668",
+  "firstName": "Warhi",
+  "lastName": "Salvi",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 734\nKaur Chowk",
+    "city": "Hosur",
+    "state": "Uttarakhand",
+    "postalCode": "386950",
+    "country": "IN"
+  }
+}

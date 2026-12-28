@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 63d0766e-7b77-4726-827d-9d5920f9a421
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-298b22e7",
+  "billerId": "biller-e78bb865",
+  "customerIdentifier": "6851020342",
+  "customerName": "Prisha Madan",
+  "nickname": "Ipsam",
+  "amount": 4898.7,
+  "currency": "INR",
+  "dueDate": "2027-01-17",
+  "billPeriod": "April 2017",
+  "status": "pending"
+}

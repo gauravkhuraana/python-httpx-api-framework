@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a5fb3725-82c5-4893-a3e2-60b8c3a1b3bc
+content-length: 274
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-m9y5t3",
+  "displayName": "Sampath-Patil",
+  "description": "Facilis possimus unde facere molestias.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

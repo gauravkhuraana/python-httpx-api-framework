@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 936fe074-15bd-48f2-b948-6c739521a6c8
+content-length: 265
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ranbir.kuruvilla.u-0jna@example.com",
+  "phone": "+919013533558",
+  "firstName": "Ranbir",
+  "lastName": "Kuruvilla",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "73/732, Jaggi Road",
+    "city": "Tiruchirappalli",
+    "state": "Madhya Pradesh",
+    "postalCode": "385760",
+    "country": "IN"
+  }
+}

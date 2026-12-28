@@ -1,0 +1,52 @@
+Status: 200  (604 ms)
+
+date: Mon, 28 Dec 2026 09:20:23 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 28 Dec 2026 09:20:22 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 13
+x-ratelimit-reset: 1798449682
+x-request-id: 667e3222-1e44-4914-9105-a74b92e1fada
+x-response-time-ms: 557
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IDd8vS4PnctGAULlwZ71%2F3Zox%2FAzH%2F3QeixpgZgNyVTN9k8cibZodfjdWCBTYiP%2BQ8TNfFbYEMLtcdsbjQh8CMiK4STMT0ZRLzdxrXBdhBOWQU0AoZTYOKmzq5jPrn0bYU4DlYLC6ZFIwiMoAsVh9Z%2FrLNIK3LE2MEb0ivYVQBj4q0voHw%3D%3D"}]}
+etag: W/"d8de090be57bf9d3b745d8dbc1a4d00a"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a70f7d1e4af976b0-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-badae58b",
+    "email": "atharv.behl.u-cquy@example.com",
+    "phone": "+915529416829",
+    "firstName": "Atharv",
+    "lastName": "Behl",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "67/85\nLoke Circle",
+      "line2": null,
+      "city": "Patna",
+      "state": "Gujarat",
+      "postalCode": "022688",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-28T09:20:22.382Z",
+    "updatedAt": "2026-12-28T09:20:22.382Z"
+  },
+  "meta": {
+    "requestId": "667e3222-1e44-4914-9105-a74b92e1fada",
+    "timestamp": "2026-12-28T09:20:23.355Z",
+    "version": "v1"
+  }
+}

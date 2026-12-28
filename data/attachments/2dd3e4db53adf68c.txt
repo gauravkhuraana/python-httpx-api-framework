@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6f2e0e3c-e8df-43c4-a5ed-36ad058827ff
+content-length: 290
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Boase-Tata",
+  "category": "electricity",
+  "description": "Labore quam magnam enim ipsum eligendi mollitia dolorum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

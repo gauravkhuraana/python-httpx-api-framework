@@ -1,0 +1,63 @@
+Status: 200  (534 ms)
+
+date: Mon, 28 Dec 2026 09:20:19 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 28 Dec 2026 09:20:17 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 33
+x-ratelimit-reset: 1798449678
+x-request-id: ec79ee6f-f61a-4c06-9e32-5a3a070ee4f8
+x-response-time-ms: 494
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Lnv%2BSuOKCuLto021O6ny7afzy9bb8rNNZO%2FhBNTtQJJ1c6LgCUterGh9Sba%2F%2BFBA8TM21NVak9sz2vO5hpSF5mOY0DBULqsBTr%2FGf5klOfeFc36Jb7%2FMR8ou9rAiWyp6EfgFPgCYflBIdqgsGJn5HVpDlWKx3awQCIduUm%2FUsNU66tqrFw%3D%3D"}]}
+etag: W/"dfb925469b68049181e75bde22ffed16"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a70f7d05fc9aa362-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-11bf8515",
+    "billId": "bill-6c4ab440",
+    "userId": "user-298b22e7",
+    "billerName": "Vig-Doshi",
+    "billNickname": "Ipsam",
+    "customerIdentifier": "6851020342",
+    "amount": {
+      "value": 4898.7,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 4898.7,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-81e3fe",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261228MHOB9F",
+    "referenceNumber": "REF067395757749",
+    "billerReference": "BLR2C86A022-6",
+    "processedAt": "2026-12-28T09:20:17.122Z",
+    "createdAt": "2026-12-28T09:20:17.122Z",
+    "updatedAt": "2026-12-28T09:20:17.122Z"
+  },
+  "meta": {
+    "requestId": "ec79ee6f-f61a-4c06-9e32-5a3a070ee4f8",
+    "timestamp": "2026-12-28T09:20:19.394Z",
+    "version": "v1"
+  }
+}

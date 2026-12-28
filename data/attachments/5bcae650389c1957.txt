@@ -1,0 +1,31 @@
+Status: 409  (695 ms)
+
+date: Mon, 28 Dec 2026 09:20:21 GMT
+content-type: application/json
+content-length: 210
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 22
+x-ratelimit-reset: 1798449680
+x-request-id: b769dc1a-5b47-488f-8a6b-bc2f1642d478
+x-response-time-ms: 676
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3DBSL6nEWUUTZ4KjxHV5SXCmcxAAS4ZlAcG1eGgvtLs%2BA8ojUb1ZxExiaHjtDm%2B9mdjUNPCeFWD%2F6m%2BGLg4G7doHjPBXFI9U0euEDb0Dquk8IwcTsFOapTt9eNaaZL6LGDQb9NA4DBA45cX5INY%2BL2SrWHmZZbUi1itPOi%2BX7ZDf6%2BecBA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a70f7d1298b2a362-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": false,
+  "error": {
+    "code": "CONFLICT",
+    "message": "Cannot delete biller. 1 bill(s) are associated with this biller.",
+    "traceId": "b769dc1a-5b47-488f-8a6b-bc2f1642d478",
+    "timestamp": "2026-12-28T09:20:21.574Z"
+  }
+}

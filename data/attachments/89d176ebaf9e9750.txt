@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 72262cb0-2dcb-4fe4-b86f-ed3935d03d4f
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-babf2317",
+  "billerId": "biller-ed7e53cb",
+  "customerIdentifier": "3744562266",
+  "customerName": "Pranit Basak",
+  "nickname": "Perferendis",
+  "amount": 2885.02,
+  "currency": "INR",
+  "dueDate": "2027-01-26",
+  "billPeriod": "October 1992",
+  "status": "pending"
+}

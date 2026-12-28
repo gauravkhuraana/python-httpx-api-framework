@@ -1,0 +1,55 @@
+Status: 200  (554 ms)
+
+date: Mon, 28 Dec 2026 09:20:09 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 28 Dec 2026 09:20:08 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1798449668
+x-request-id: 29695e2c-cd37-4481-a831-4f33e374d23c
+x-response-time-ms: 532
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7EUUCKZBCwom7dS3V8MlEmhp3sGeVYwKq6Yve50pRp8%2FTS3cKEfWSHJQn2PEz00OI3jXqp4V%2FAwSih15f%2BFEz39MBJnXUs8JNy0qDliRrUxBH29t7ebhZ4d84d%2BeA77Laq3U0XOuUyhrYM2cztOix9b6SA1TvrEqRqgedE7IWeWzuhV1PA%3D%3D"}]}
+etag: W/"7795751283e1b33757ff03e031b05885"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a70f7cc7ee37ec23-SEA
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-e8664b80",
+    "userId": "user-22706baa",
+    "billerId": "biller-151682bf",
+    "billerName": "Sachdev, Pillai and Bali",
+    "billerCategory": "telecom",
+    "customerIdentifier": "0169344400",
+    "customerName": "Jagrati Sagar",
+    "nickname": "Minima",
+    "amount": {
+      "value": 172.64,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-13",
+    "billDate": null,
+    "billPeriod": "November 2006",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-28T09:20:08.536Z",
+    "updatedAt": "2026-12-28T09:20:08.536Z"
+  },
+  "meta": {
+    "requestId": "29695e2c-cd37-4481-a831-4f33e374d23c",
+    "timestamp": "2026-12-28T09:20:09.482Z",
+    "version": "v1"
+  }
+}
