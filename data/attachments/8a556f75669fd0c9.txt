@@ -1,0 +1,52 @@
+Status: 200  (754 ms)
+
+date: Tue, 29 Dec 2026 09:05:40 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Tue, 29 Dec 2026 09:05:39 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 19
+x-ratelimit-reset: 1798535199
+x-request-id: 9439aa8e-3d93-4960-ac38-a07f6aa694bb
+x-response-time-ms: 721
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dVZhY7bBUzH4TrNc4yqVJCJ1V7nvNurO17fCQLmBIWMXWToeHBO0O%2FcFpyP2Tiuma7bmP1X27zbd2fhcOOea%2FZEKVQxVg%2FmQCyWBZk9T7zrSua7nbplRaMmZhnStw6XwaaTvaIMmInida6p1DnW1W80Wn8yTpLquKKFG5X%2FncxLv9VEFNQ%3D%3D"}]}
+etag: W/"23d53749b39826313037563949d5f27d"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a717a4ee5f3925bd-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-68426c95",
+    "email": "anvi.suri.u-pok8@example.com",
+    "phone": "+911324417997",
+    "firstName": "Anvi",
+    "lastName": "Suri",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "64\nKunda",
+      "line2": null,
+      "city": "Bijapur",
+      "state": "Kerala",
+      "postalCode": "290229",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-29T09:05:39.082Z",
+    "updatedAt": "2026-12-29T09:05:39.082Z"
+  },
+  "meta": {
+    "requestId": "9439aa8e-3d93-4960-ac38-a07f6aa694bb",
+    "timestamp": "2026-12-29T09:05:40.316Z",
+    "version": "v1"
+  }
+}

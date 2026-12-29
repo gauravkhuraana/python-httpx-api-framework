@@ -1,0 +1,42 @@
+Status: 201  (1248 ms)
+
+date: Tue, 29 Dec 2026 09:05:33 GMT
+content-type: application/json
+content-length: 358
+location: /v1/payment-methods/pm-upi-3e37d3
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 50
+x-ratelimit-reset: 1798535192
+x-request-id: fa5b1933-9c1e-4422-97a0-424ffba46be4
+x-response-time-ms: 1201
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ARSif8dDlhRkGumrM0KtWF%2FGmNOtdH5S6gFrgjOlCgUZATPQ1k4sw%2BI%2FH368K58aulu%2FSNejun%2F%2BGT6n0QAniOw%2FbVe%2Bks50kZEqjjOV%2FePBKtiQ3%2Bz0Nh20spsHoi2eEPjA%2FsI0iZ8eRcd6i8u9m7KWgTZH6S7n54uaHmRyrp367lIQzg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a717a4c05c6e884b-IAD
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-3e37d3",
+    "userId": "user-754adb97",
+    "type": "upi",
+    "displayName": "UPI Finn",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-29T09:05:32.972Z",
+    "updatedAt": "2026-12-29T09:05:32.972Z",
+    "upiId": "dev33@okaxis"
+  },
+  "meta": {
+    "requestId": "fa5b1933-9c1e-4422-97a0-424ffba46be4",
+    "timestamp": "2026-12-29T09:05:33.455Z",
+    "version": "v1"
+  }
+}

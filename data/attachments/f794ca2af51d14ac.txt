@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 955a81f5-82ec-4e3c-b90f-405227525dd7
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "keya.sami.u-ql1p@example.com",
+  "phone": "+910011380852",
+  "firstName": "Keya",
+  "lastName": "Sami",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "75/270, Mital Nagar",
+    "city": "Mangalore",
+    "state": "Tamil Nadu",
+    "postalCode": "941145",
+    "country": "IN"
+  }
+}

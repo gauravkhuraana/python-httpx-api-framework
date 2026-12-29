@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f86311cb-4e46-4f3b-b4d6-c32bef5420cf
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "odika.sankaran.u-mm14@example.com",
+  "phone": "+910553774513",
+  "firstName": "Odika",
+  "lastName": "Sankaran",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "64, Karan Street",
+    "city": "Ghaziabad",
+    "state": "Karnataka",
+    "postalCode": "906262",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 58cd28f2-3669-4467-aeb3-3669f7c8b6fb
+content-length: 226
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anvi.suri.u-pok8@example.com",
+  "phone": "+911324417997",
+  "firstName": "Anvi",
+  "lastName": "Suri",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "64\nKunda",
+    "city": "Bijapur",
+    "state": "Kerala",
+    "postalCode": "290229",
+    "country": "IN"
+  }
+}

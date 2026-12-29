@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: f973fddc-64ff-4146-af1d-2a29259876d8
+content-length: 274
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-bqe1yy",
+  "displayName": "Patla LLC",
+  "category": "gas",
+  "description": "Accusamus id quis quaerat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}
