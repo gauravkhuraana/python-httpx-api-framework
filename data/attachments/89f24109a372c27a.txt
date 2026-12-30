@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-5890653f
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 976c37a3-f15c-435b-b784-3b003c486378
+content-length: 306
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-fs1e72",
+  "displayName": "Updated Biller",
+  "category": "water",
+  "description": "Blanditiis excepturi magnam quidem et voluptatibus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

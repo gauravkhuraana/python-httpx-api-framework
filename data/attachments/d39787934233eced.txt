@@ -1,9 +1,0 @@
-GET https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-host: billpay-api.gauravkhurana-practice-api.workers.dev
-accept-encoding: gzip, deflate
-connection: keep-alive
-user-agent: python-httpx/0.29.0
-accept: application/json
-x-request-id: b41a1862-98ce-4ca3-ac1f-34053c8989dd
-

@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 30075540-9903-4a78-8966-3ac2003c2691
+content-length: 282
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Saha Inc",
+  "category": "broadband",
+  "description": "Eaque veniam occaecati possimus quisquam quod error.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 70f01e2a-2a5e-470e-9bfc-acb5a16778fc
+content-length: 280
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-31ghk6",
+  "displayName": "Khare, Ravel and Khatri",
+  "category": "telecom",
+  "description": "Iusto vel eum.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: fbdbca7b-3945-4f96-b83f-03c0d4533806
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ekbal.chokshi.u-9fy1@example.com",
+  "phone": "+910698871209",
+  "firstName": "Ekbal",
+  "lastName": "Chokshi",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "89, Dube Road",
+    "city": "Dehradun",
+    "state": "Meghalaya",
+    "postalCode": "146544",
+    "country": "IN"
+  }
+}

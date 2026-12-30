@@ -1,0 +1,51 @@
+Status: 201  (1316 ms)
+
+date: Wed, 30 Dec 2026 08:58:32 GMT
+content-type: application/json
+content-length: 575
+location: /v1/bills/bill-4b2e321e
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798621171
+x-request-id: bdd4b1c0-2750-4212-9c72-f5aff57e02ac
+x-response-time-ms: 1271
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OWv5cNlNXubJ61Lq4oVleCx3OFo%2FRWB1bce%2BFSOpoxZ9LLE%2F6uaiiclgmE4Hs69rphRmhcDCsEVNjJ5B7L4Rw1v6oDLgiDRF06ydacl%2BsMiiD1C3XLI7cu78anR%2FzVTRmqsbKAJokItgpdETnKhf0ECR1lvYLVi%2BmFYkoMhvSyw4SKGWdw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a71fd7d869fb1d1e-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-4b2e321e",
+    "userId": "user-97127699",
+    "billerId": "biller-ec126763",
+    "billerName": "Narayanan, Balakrishnan and Pant",
+    "customerIdentifier": "8224002928",
+    "customerName": "Rachit Krishnan",
+    "nickname": "Odit",
+    "amount": {
+      "value": 778.56,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-25",
+    "billDate": null,
+    "billPeriod": "September 1989",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-30T08:58:31.969Z",
+    "updatedAt": "2026-12-30T08:58:31.969Z"
+  },
+  "meta": {
+    "requestId": "bdd4b1c0-2750-4212-9c72-f5aff57e02ac",
+    "timestamp": "2026-12-30T08:58:32.390Z",
+    "version": "v1"
+  }
+}

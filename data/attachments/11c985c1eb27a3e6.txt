@@ -1,0 +1,31 @@
+Status: 404  (716 ms)
+
+date: Wed, 30 Dec 2026 08:58:37 GMT
+content-type: application/json
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 56
+x-ratelimit-reset: 1798621177
+x-request-id: 24f3802a-dd7f-4d61-a252-52964c426174
+x-response-time-ms: 634
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6Qn7bPGRVQdDHWqae60XJjg0SyShI8WY6Q%2F5k7ZKBXCGsHZSO1AX2tpDUrgooBCkUUNFCe6K%2BHPZYLVO%2FtSEGBijmtMhNTFjw7ADyEYBORAsVQHELR8tJ2%2FVPN8QlUpLblO38R4y5RyLi2KCiDHBLZRawf%2F4uHc%2BaSo5plvq0HkOhHzKRg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a71fd7fe3e3e74d7-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": false,
+  "error": {
+    "code": "NOT_FOUND",
+    "message": "Biller with ID 'biller-does-not-exist' not found",
+    "traceId": "24f3802a-dd7f-4d61-a252-52964c426174",
+    "timestamp": "2026-12-30T08:58:37.808Z"
+  }
+}

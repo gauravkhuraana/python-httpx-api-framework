@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6fec6890-e546-4f3d-90e8-7ab36f6166cb
+content-length: 244
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-5d4620f8",
+  "billerId": "biller-01a90b36",
+  "customerIdentifier": "6493251958",
+  "customerName": "Neelima Konda",
+  "nickname": "Rerum",
+  "amount": 4670.39,
+  "currency": "INR",
+  "dueDate": "2027-01-19",
+  "billPeriod": "December 1996",
+  "status": "pending"
+}

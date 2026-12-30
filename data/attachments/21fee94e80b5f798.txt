@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 07156a9b-9782-4171-8534-db1a4c60e6ea
+content-length: 232
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "mohini.mani.u-36qi@example.com",
+  "phone": "+916595682098",
+  "firstName": "Mohini",
+  "lastName": "Mani",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "756, Chauhan Ganj",
+    "city": "Gaya",
+    "state": "Goa",
+    "postalCode": "833019",
+    "country": "IN"
+  }
+}

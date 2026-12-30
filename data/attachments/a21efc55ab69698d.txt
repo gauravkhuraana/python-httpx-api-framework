@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2d75e53f-dd29-4246-aca5-8d5fa70cb18a
+content-length: 302
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-fs1e72",
+  "displayName": "Mammen Inc",
+  "category": "water",
+  "description": "Blanditiis excepturi magnam quidem et voluptatibus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

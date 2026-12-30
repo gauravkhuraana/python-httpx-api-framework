@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d5b49f8f-ad2f-4284-b08f-aae581029c91
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sanya.lal.u-ui0l@example.com",
+  "phone": "+917646282917",
+  "firstName": "Sanya",
+  "lastName": "Lal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 88, Arora Path",
+    "city": "Munger",
+    "state": "Haryana",
+    "postalCode": "066631",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7d96e03e-543e-40df-9bea-bb7b6668c570
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-a6eef2b1",
+  "billerId": "biller-eb5fb682",
+  "customerIdentifier": "8788866155",
+  "customerName": "Charita Pai",
+  "nickname": "Possimus",
+  "amount": 2221.87,
+  "currency": "INR",
+  "dueDate": "2027-01-04",
+  "billPeriod": "June 2025",
+  "status": "pending"
+}

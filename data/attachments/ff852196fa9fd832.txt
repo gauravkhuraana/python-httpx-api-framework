@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d90c7e57-8049-4b62-a9f9-bac600be4b81
+content-length: 252
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "theodore.maharaj.u-5y2y@example.com",
+  "phone": "+916127107444",
+  "firstName": "Theodore",
+  "lastName": "Maharaj",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "87/055\nDugar Circle",
+    "city": "Raiganj",
+    "state": "Mizoram",
+    "postalCode": "609339",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,133 @@
+Status: 200  (940 ms)
+
+date: Wed, 30 Dec 2026 08:58:46 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1122&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 19
+x-ratelimit-reset: 1798621185
+x-request-id: 7c999318-387a-474a-a787-d80779242eed
+x-response-time-ms: 851
+x-total-count: 5610
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=llILLmPsGUHAPBWh3FHbrBqonT4KdWqkD%2F4gLpyKRybbclkKVjbI2lYwLm94E64QK5w1Q8ll6S227KIcYxKdHYw6t%2FfoDv6Px%2BEmle0NMp93czhAiJSfQcjg9LkiHA%2BXS5imz7SnheD8BSroQIsuRBqiPQfRs5mrvw67qjGwNn885EORPg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a71fd8314d5db65c-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-c1d55736",
+      "email": "chandresh.barad.u-6rm9@example.com",
+      "phone": "+912848434386",
+      "firstName": "Chandresh",
+      "lastName": "Barad",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 438, Kannan Path",
+        "line2": null,
+        "city": "Davanagere",
+        "state": "Karnataka",
+        "postalCode": "024812",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-30T08:58:45.610Z",
+      "updatedAt": "2026-12-30T08:58:45.610Z"
+    },
+    {
+      "id": "user-6d1fcfcd",
+      "email": "sanya.lal.u-ui0l@example.com",
+      "phone": "+917646282917",
+      "firstName": "Sanya",
+      "lastName": "Lal",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 88, Arora Path",
+        "line2": null,
+        "city": "Munger",
+        "state": "Haryana",
+        "postalCode": "066631",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-30T08:58:45.450Z",
+      "updatedAt": "2026-12-30T08:58:45.450Z"
+    },
+    {
+      "id": "user-d4ae25d0",
+      "email": "anmol.hayer.u-yqr2@example.com",
+      "phone": "+911968189657",
+      "firstName": "Anmol",
+      "lastName": "Hayer",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "11/15\nBarman Chowk",
+        "line2": null,
+        "city": "Jorhat",
+        "state": "Nagaland",
+        "postalCode": "903814",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-30T08:58:36.081Z",
+      "updatedAt": "2026-12-30T08:58:36.081Z"
+    },
+    {
+      "id": "user-754adb97",
+      "email": "odika.sankaran.u-mm14@example.com",
+      "phone": "+910553774513",
+      "firstName": "Odika",
+      "lastName": "Sankaran",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "64, Karan Street",
+        "line2": null,
+        "city": "Ghaziabad",
+        "state": "Karnataka",
+        "postalCode": "906262",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-29T09:05:29.256Z",
+      "updatedAt": "2026-12-29T09:05:29.256Z"
+    },
+    {
+      "id": "user-298b22e7",
+      "email": "ikshita.chakraborty.u-vobx@example.com",
+      "phone": "+914579078642",
+      "firstName": "Ikshita",
+      "lastName": "Chakraborty",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "570\nMann Nagar",
+        "line2": null,
+        "city": "Katihar",
+        "state": "Kerala",
+        "postalCode": "665627",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-28T09:20:13.148Z",
+      "updatedAt": "2026-12-28T09:20:13.148Z"
+    }
+  ],
+  "meta": {
+    "requestId": "7c999318-387a-474a-a787-d80779242eed",
+    "timestamp": "2026-12-30T08:58:46.196Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5610,
+      "totalPages": 1122,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

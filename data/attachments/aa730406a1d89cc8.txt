@@ -1,0 +1,52 @@
+Status: 200  (701 ms)
+
+date: Wed, 30 Dec 2026 08:58:46 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Wed, 30 Dec 2026 08:58:45 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 18
+x-ratelimit-reset: 1798621186
+x-request-id: 48b50939-e782-4e6f-9bf8-11e6600d3b0c
+x-response-time-ms: 654
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DyUOE%2Fu5HhNAkrfH2i6ekAQfQNIM%2Bs%2B%2FnjXE6cr1xnsq1SDOlsv64WXWBD643q4BXRGE1W60rGVotAlgoDUqDMMJQ4TemJavd3yJdLrnOD%2BU5CIuzdivz7mBuKo3fJM8amLeGgt2l0CT2XLVUt2kXF99UptfZDF4Xu8BAkxSXH3liR4mmg%3D%3D"}]}
+etag: W/"423a8f9597abf63403fce952f0725c69"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a71fd835fe3efaf5-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-c1d55736",
+    "email": "chandresh.barad.u-6rm9@example.com",
+    "phone": "+912848434386",
+    "firstName": "Chandresh",
+    "lastName": "Barad",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 438, Kannan Path",
+      "line2": null,
+      "city": "Davanagere",
+      "state": "Karnataka",
+      "postalCode": "024812",
+      "country": "IN"
+    },
+    "createdAt": "2026-12-30T08:58:45.610Z",
+    "updatedAt": "2026-12-30T08:58:45.610Z"
+  },
+  "meta": {
+    "requestId": "48b50939-e782-4e6f-9bf8-11e6600d3b0c",
+    "timestamp": "2026-12-30T08:58:46.750Z",
+    "version": "v1"
+  }
+}

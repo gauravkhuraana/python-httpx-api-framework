@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: a8e6a67e-d5c2-4f26-8f1c-d9591449ffc4
+content-length: 241
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anmol.hayer.u-yqr2@example.com",
+  "phone": "+911968189657",
+  "firstName": "Anmol",
+  "lastName": "Hayer",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "11/15\nBarman Chowk",
+    "city": "Jorhat",
+    "state": "Nagaland",
+    "postalCode": "903814",
+    "country": "IN"
+  }
+}
