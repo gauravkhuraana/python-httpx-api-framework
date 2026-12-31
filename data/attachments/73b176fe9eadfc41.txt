@@ -1,0 +1,55 @@
+Status: 200  (675 ms)
+
+date: Thu, 31 Dec 2026 08:57:00 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Thu, 31 Dec 2026 08:56:59 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798707479
+x-request-id: cdd1e1e1-ed52-4bdc-a431-98ce6a62c735
+x-response-time-ms: 629
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PBsCadTzcjZDcx3A6zYbscU9qn6k8VCWztjbJoPPsbpuxyVC59I2RxQDL7EnW2KmTKnTwyn6EbOAFTXt1SljBjxsFkXvwlZZdMfHY25yLjdIPTaoR41Gj%2FGSfgFSi4OfyBV2W5gxOgnP1LVO4sqj2%2B86qQaLx1xC3SKiI5guWv%2BJ4qA%2FJA%3D%3D"}]}
+etag: W/"3d0e2882f347124febcc0c0f9a4e4901"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a72812fca9edf065-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-7fd1bda0",
+    "userId": "user-73e3fac4",
+    "billerId": "biller-3fdbb830",
+    "billerName": "Konda, Sood and Pai",
+    "billerCategory": "electricity",
+    "customerIdentifier": "1489291420",
+    "customerName": "Jhalak Upadhyay",
+    "nickname": "Reprehenderit",
+    "amount": {
+      "value": 4682.69,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-27",
+    "billDate": null,
+    "billPeriod": "August 2010",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2026-12-31T08:56:59.161Z",
+    "updatedAt": "2026-12-31T08:56:59.161Z"
+  },
+  "meta": {
+    "requestId": "cdd1e1e1-ed52-4bdc-a431-98ce6a62c735",
+    "timestamp": "2026-12-31T08:57:00.267Z",
+    "version": "v1"
+  }
+}

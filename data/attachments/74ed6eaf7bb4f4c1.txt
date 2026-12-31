@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 9cfaed6c-978c-4a6d-92fb-6f225ad221cf
+content-length: 298
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-r9709d",
+  "displayName": "Dutta Group",
+  "category": "broadband",
+  "description": "Officia perferendis mollitia eum quisquam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

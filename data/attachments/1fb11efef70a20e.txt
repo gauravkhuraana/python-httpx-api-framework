@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e619a12e-4bac-4ff8-a643-c9ff8f164562
+content-length: 254
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "vedhika.tara.u-sjof@example.com",
+  "phone": "+912418936217",
+  "firstName": "Vedhika",
+  "lastName": "Tara",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "00/798\nWable Nagar",
+    "city": "Vadodara",
+    "state": "Arunachal Pradesh",
+    "postalCode": "809244",
+    "country": "IN"
+  }
+}

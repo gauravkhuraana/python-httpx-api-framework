@@ -1,0 +1,61 @@
+Status: 201  (2725 ms)
+
+date: Thu, 31 Dec 2026 08:57:11 GMT
+content-type: application/json
+content-length: 736
+location: /v1/payments/pay-5569fa9b
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 46
+x-ratelimit-reset: 1798707488
+x-request-id: 2e2b7c99-4269-4aae-97ad-e91ad8b5a380
+x-response-time-ms: 2692
+x-webhook-deliveries: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Gkw5uWrY8U7wrbaCcptPluWCuIgz0nGQw%2BjUWrt%2F3mXUKFhZKhtdaHdNEmMJ%2BfERbablEgm5%2F08BecKDo7MQVYyf1N9NzBDC9wPNS%2BRtnKYjC21C6iv7Vsm9WZsCjTRevEv3L807gQa5fn5CdGQNJSfsFt%2BZuVqI3CXhuOg%2F5LAhzRjIPg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a72813331cc53cbb-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pay-5569fa9b",
+    "billId": "bill-eed83200",
+    "userId": "user-b39b43aa",
+    "billerName": "Chandra, Nadig and Sridhar",
+    "billNickname": "Adipisci",
+    "customerIdentifier": "8245549856",
+    "amount": {
+      "value": 3465.11,
+      "currency": "INR"
+    },
+    "convenienceFee": 0,
+    "totalAmount": {
+      "value": 3465.11,
+      "currency": "INR"
+    },
+    "paymentMethod": {
+      "id": "pm-upi-0dee38",
+      "type": "upi",
+      "details": null
+    },
+    "status": "completed",
+    "transactionId": "TXN20261231KP59UR",
+    "referenceNumber": "REF453478474870",
+    "billerReference": "BLRA6CE442E-A",
+    "processedAt": "2026-12-31T08:57:09.209Z",
+    "createdAt": "2026-12-31T08:57:09.209Z",
+    "updatedAt": "2026-12-31T08:57:09.209Z"
+  },
+  "meta": {
+    "requestId": "2e2b7c99-4269-4aae-97ad-e91ad8b5a380",
+    "timestamp": "2026-12-31T08:57:11.032Z",
+    "version": "v1"
+  }
+}

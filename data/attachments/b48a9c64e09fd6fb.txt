@@ -1,0 +1,61 @@
+Status: 200  (535 ms)
+
+date: Thu, 31 Dec 2026 08:57:13 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: no-store
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 24
+x-ratelimit-reset: 1798707493
+x-request-id: 10aa1a27-e44e-413d-a0c6-cd682e7e9188
+x-response-time-ms: 451
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3rfNCJ8EZEfPNNwoL1Z90UecodHx10Omd1K3ciR8QYpBmE%2B2LqgFFtGOxX7myezw4YRhQZ2tnWKTvQm6jF7adLcjB3OT05m6VhuNBpcmalaVemUeFDnfITir%2BT7u3cOQgv%2BtAUeKb8KijZWopiJTU%2FufSACmmgQIAcCxFNz%2BFqSyC9e6vg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a728135148b29b31-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "method": "POST",
+    "url": "https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/simulate/echo",
+    "path": "/v1/simulate/echo",
+    "query": {},
+    "headers": {
+      "accept": "application/json",
+      "accept-encoding": "gzip, br",
+      "cf-connecting-ip": "52.161.59.100",
+      "cf-ipcountry": "US",
+      "cf-ray": "a728135148b29b31",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "connection": "Keep-Alive",
+      "content-length": "17",
+      "content-type": "application/json",
+      "host": "billpay-api.gauravkhurana-practice-api.workers.dev",
+      "user-agent": "python-httpx/0.29.0",
+      "x-api-key": "***",
+      "x-forwarded-proto": "https",
+      "x-real-ip": "52.161.59.100",
+      "x-request-id": "10aa1a27-e44e-413d-a0c6-cd682e7e9188"
+    },
+    "cookies": {},
+    "json": {
+      "hello": "world"
+    },
+    "raw": null,
+    "contentType": "application/json",
+    "receivedAt": "2026-12-31T08:57:13.630Z"
+  },
+  "meta": {
+    "requestId": "10aa1a27-e44e-413d-a0c6-cd682e7e9188",
+    "timestamp": "2026-12-31T08:57:13.630Z",
+    "version": "v1"
+  }
+}

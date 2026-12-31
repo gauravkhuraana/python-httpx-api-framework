@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d1fef130-19a7-43c3-97e0-9d3fc96e5ae5
+content-length: 333
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-rlb60e",
+  "displayName": "Konda, Sood and Pai",
+  "category": "electricity",
+  "description": "Provident neque incidunt autem corporis officiis temporibus fugiat.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

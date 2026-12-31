@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: fb6d0813-df29-4839-b6fc-d67fb6259418
+content-length: 249
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "yashvi.mistry.u-r942@example.com",
+  "phone": "+912710716465",
+  "firstName": "Yashvi",
+  "lastName": "Mistry",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 719\nKalita Circle",
+    "city": "Panvel",
+    "state": "Gujarat",
+    "postalCode": "878799",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 32587003-3364-428d-ac0c-1d46d255b172
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-557ad746",
+  "billerId": "biller-b00e79f4",
+  "customerIdentifier": "9884469873",
+  "customerName": "Ikbal Khanna",
+  "nickname": "Minus",
+  "amount": 4304.12,
+  "currency": "INR",
+  "dueDate": "2027-01-16",
+  "billPeriod": "July 2004",
+  "status": "pending"
+}

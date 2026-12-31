@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 792d9275-9c27-4d24-beb6-6ecd0951bb16
+content-length: 297
+content-type: application/json
+x-api-key: ***
+
+{
+  "displayName": "Guha-Brahmbhatt",
+  "category": "water",
+  "description": "Temporibus incidunt amet voluptatibus beatae voluptatibus sequi.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

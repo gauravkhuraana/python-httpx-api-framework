@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 3f73093e-70fe-45c8-950a-f0d5617ed1c8
+content-length: 232
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "abeer.goel.u-b9a0@example.com",
+  "phone": "+910313541655",
+  "firstName": "Abeer",
+  "lastName": "Goel",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "75, Mohanty",
+    "city": "Kottayam",
+    "state": "Manipur",
+    "postalCode": "811893",
+    "country": "IN"
+  }
+}

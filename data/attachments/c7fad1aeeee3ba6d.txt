@@ -1,0 +1,42 @@
+Status: 201  (1113 ms)
+
+date: Thu, 31 Dec 2026 08:57:08 GMT
+content-type: application/json
+content-length: 359
+location: /v1/payment-methods/pm-upi-0dee38
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 52
+x-ratelimit-reset: 1798707487
+x-request-id: 78d18cfd-68bc-4353-8cf8-dccb5ec60ec0
+x-response-time-ms: 1077
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=bemwKjF88kAdRbz%2FdiEnY%2Fj%2BztsdjzgxmYyuJbJUz2mssnY8Na0%2FV0OGU1tzUSLJ%2FkIvAQU23SGHRplUU1qc5Bwpxq4yhH0h7K9MBLIkAuXPfZVSA%2Bs9bY7tDCLgM9LsoWO6OdXghjhzqBGb2w89nuq5iYjeS80nWUDWodtCimzQQdPkog%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a728132c2d983cbb-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "pm-upi-0dee38",
+    "userId": "user-b39b43aa",
+    "type": "upi",
+    "displayName": "UPI Adya",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2026-12-31T08:57:07.866Z",
+    "updatedAt": "2026-12-31T08:57:07.866Z",
+    "upiId": "lsidhu@okaxis"
+  },
+  "meta": {
+    "requestId": "78d18cfd-68bc-4353-8cf8-dccb5ec60ec0",
+    "timestamp": "2026-12-31T08:57:08.306Z",
+    "version": "v1"
+  }
+}

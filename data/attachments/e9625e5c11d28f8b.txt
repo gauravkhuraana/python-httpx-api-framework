@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 698c3ae7-3b37-4a4c-a555-a3c28a3f4858
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "hemal.mangal.u-ebt2@example.com",
+  "phone": "+912364017420",
+  "firstName": "Hemal",
+  "lastName": "Mangal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 82, Banik",
+    "city": "Jehanabad",
+    "state": "Karnataka",
+    "postalCode": "480130",
+    "country": "IN"
+  }
+}

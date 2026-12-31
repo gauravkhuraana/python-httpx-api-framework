@@ -1,0 +1,133 @@
+Status: 200  (932 ms)
+
+date: Thu, 31 Dec 2026 08:57:14 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1&limit=5>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=2&limit=5>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users?page=1122&limit=5>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 24
+x-ratelimit-reset: 1798707493
+x-request-id: da9055e5-0f12-424c-ba2a-e88f2bd1dcc8
+x-response-time-ms: 854
+x-total-count: 5609
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qHbV%2F2kcMPaO%2Fsx%2FNXFENKK7qhMlCX6k8mKOrmG8q8DNnloBIvXNjoMBun2pZ15J5xTQNiFCFzmbRieiZFwsQJkEwZfcRMBs%2FEbQZebPDXuiQPr2pH47FrxA7TZ9ZNKwmAhSzxgUijqu%2F4y5DMGol0Dhn5c9zS2ow7cJqviLk%2F9fmHNR6A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a72813522be648d6-DFW
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "user-b39b43aa",
+      "email": "vedhika.tara.u-sjof@example.com",
+      "phone": "+912418936217",
+      "firstName": "Vedhika",
+      "lastName": "Tara",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "00/798\nWable Nagar",
+        "line2": null,
+        "city": "Vadodara",
+        "state": "Arunachal Pradesh",
+        "postalCode": "809244",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-31T08:57:04.526Z",
+      "updatedAt": "2026-12-31T08:57:04.526Z"
+    },
+    {
+      "id": "user-d4ae25d0",
+      "email": "anmol.hayer.u-yqr2@example.com",
+      "phone": "+911968189657",
+      "firstName": "Anmol",
+      "lastName": "Hayer",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "11/15\nBarman Chowk",
+        "line2": null,
+        "city": "Jorhat",
+        "state": "Nagaland",
+        "postalCode": "903814",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-30T08:58:36.081Z",
+      "updatedAt": "2026-12-30T08:58:36.081Z"
+    },
+    {
+      "id": "user-754adb97",
+      "email": "odika.sankaran.u-mm14@example.com",
+      "phone": "+910553774513",
+      "firstName": "Odika",
+      "lastName": "Sankaran",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "64, Karan Street",
+        "line2": null,
+        "city": "Ghaziabad",
+        "state": "Karnataka",
+        "postalCode": "906262",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-29T09:05:29.256Z",
+      "updatedAt": "2026-12-29T09:05:29.256Z"
+    },
+    {
+      "id": "user-298b22e7",
+      "email": "ikshita.chakraborty.u-vobx@example.com",
+      "phone": "+914579078642",
+      "firstName": "Ikshita",
+      "lastName": "Chakraborty",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "570\nMann Nagar",
+        "line2": null,
+        "city": "Katihar",
+        "state": "Kerala",
+        "postalCode": "665627",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-28T09:20:13.148Z",
+      "updatedAt": "2026-12-28T09:20:13.148Z"
+    },
+    {
+      "id": "user-dc475e9e",
+      "email": "barkha.wali.u-0lza@example.com",
+      "phone": "+910478109126",
+      "firstName": "Barkha",
+      "lastName": "Wali",
+      "kycStatus": "pending",
+      "address": {
+        "line1": "H.No. 649, Thaker Marg",
+        "line2": null,
+        "city": "Pali",
+        "state": "Rajasthan",
+        "postalCode": "681451",
+        "country": "IN"
+      },
+      "createdAt": "2026-12-27T08:10:26.637Z",
+      "updatedAt": "2026-12-27T08:10:26.637Z"
+    }
+  ],
+  "meta": {
+    "requestId": "da9055e5-0f12-424c-ba2a-e88f2bd1dcc8",
+    "timestamp": "2026-12-31T08:57:14.162Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 5,
+      "total": 5609,
+      "totalPages": 1122,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

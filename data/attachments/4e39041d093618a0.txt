@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: cc01acd5-c8c7-47a9-b28f-116e822a49de
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-2543421d",
+  "billerId": "biller-cdb0f490",
+  "customerIdentifier": "0727485166",
+  "customerName": "Samuel Khosla",
+  "nickname": "Consequatur",
+  "amount": 1899.39,
+  "currency": "INR",
+  "dueDate": "2027-01-10",
+  "billPeriod": "June 1989",
+  "status": "pending"
+}
