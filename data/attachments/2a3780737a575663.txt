@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ac994d1a-af51-4840-b3ee-f06d8d12493c
+content-length: 273
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-c5qhkc",
+  "displayName": "Golla-Misra",
+  "category": "water",
+  "description": "Labore in laboriosam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

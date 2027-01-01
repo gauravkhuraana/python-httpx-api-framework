@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 55f38aab-d720-43f9-863e-a320483bf6c5
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-b47890b7",
+  "billerId": "biller-c1a26324",
+  "customerIdentifier": "3855343046",
+  "customerName": "Zinal Mandal",
+  "nickname": "Dolorum",
+  "amount": 645.05,
+  "currency": "INR",
+  "dueDate": "2027-01-13",
+  "billPeriod": "May 2007",
+  "status": "pending"
+}

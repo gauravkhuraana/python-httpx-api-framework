@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 55864c54-50a9-4049-b3db-4070b34898d5
+content-length: 242
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sanya.oza.u-j03q@example.com",
+  "phone": "+912209525157",
+  "firstName": "Sanya",
+  "lastName": "Oza",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 67, D’Alia Chowk",
+    "city": "Delhi",
+    "state": "Karnataka",
+    "postalCode": "366631",
+    "country": "IN"
+  }
+}

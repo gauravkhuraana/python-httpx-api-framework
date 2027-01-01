@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-54fca7c7
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: ec23bc09-a3ec-4389-8fd6-eb415a1190b3
+content-length: 276
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-c5qhkc",
+  "displayName": "Updated Biller",
+  "category": "water",
+  "description": "Labore in laboriosam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

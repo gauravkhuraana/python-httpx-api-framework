@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 95ed500a-34c8-449c-bf02-5a7d304d93b9
+content-length: 247
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "isaiah.bobal.u-udp7@example.com",
+  "phone": "+914991217603",
+  "firstName": "Isaiah",
+  "lastName": "Bobal",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 707, Das Zila",
+    "city": "Panchkula",
+    "state": "Telangana",
+    "postalCode": "114895",
+    "country": "IN"
+  }
+}

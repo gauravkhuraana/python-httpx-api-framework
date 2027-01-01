@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 4669ef88-3b3a-4550-8fe7-d30a6cd3bf40
+content-length: 240
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "priya.raj.u-7rry@example.com",
+  "phone": "+915879334451",
+  "firstName": "Priya",
+  "lastName": "Raj",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "447\nPandey Nagar",
+    "city": "Saharanpur",
+    "state": "Jharkhand",
+    "postalCode": "074598",
+    "country": "IN"
+  }
+}

@@ -1,0 +1,27 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 0a51ba59-40bd-4991-bf1a-e496e74f1c47
+content-length: 282
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-4blcah",
+  "displayName": "Agrawal and Sons",
+  "description": "Placeat aliquam aspernatur illo repellendus.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

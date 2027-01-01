@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 1b8e791f-5dcf-4fe0-9cc0-59b75019c65d
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "sathvik.krishna.u-f8kg@example.com",
+  "phone": "+912197700967",
+  "firstName": "Sathvik",
+  "lastName": "Krishna",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "31/622\nKeer Chowk",
+    "city": "Hajipur",
+    "state": "Bihar",
+    "postalCode": "875400",
+    "country": "IN"
+  }
+}

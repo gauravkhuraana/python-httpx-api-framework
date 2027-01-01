@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: de04a43d-2b47-43b6-9dcc-dda1afa07d09
+content-length: 239
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "saanvi.kapoor.u-kxzi@example.com",
+  "phone": "+912344209685",
+  "firstName": "Saanvi",
+  "lastName": "Kapoor",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "33\nBhat Path",
+    "city": "Thane",
+    "state": "Karnataka",
+    "postalCode": "702271",
+    "country": "IN"
+  }
+}
