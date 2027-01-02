@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d3e0c6c9-e987-43e3-b130-986c9f75f917
+content-length: 292
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-n9wmz0",
+  "displayName": "Mani-Chokshi",
+  "category": "broadband",
+  "description": "Explicabo facilis dicta asperiores.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

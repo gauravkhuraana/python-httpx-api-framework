@@ -1,0 +1,53 @@
+Status: 201  (974 ms)
+
+date: Sat, 02 Jan 2027 08:47:56 GMT
+content-type: application/json
+content-length: 601
+location: /v1/billers/biller-acb8be53
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 53
+x-ratelimit-reset: 1798879735
+x-request-id: 898fba3e-db40-4b32-8089-0396d81e8f86
+x-response-time-ms: 941
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OI2B%2FK1aFJrVu8reknxdoTdxVNA8Wcc%2BuhZCSuL8szTRWrHpQeP95bATSSHENm3HB8QvIoqRGL847AHl1cqz5P%2FfGUYOaVQWyOVt4SW1b0vUPU8Yt8GKVA2hIV%2Bl5aR%2BNftAHnD%2FpgSlmok6wJjEiS%2BrBc%2FS9%2F6yqq9YN5WzcT5w4oju4Q%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a73880756d2baccf-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-acb8be53",
+    "name": "biller-xhmnuw",
+    "displayName": "Oza Inc",
+    "category": "broadband",
+    "logoUrl": null,
+    "description": "Suscipit commodi accusantium officiis.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2027-01-02T08:47:56.229Z",
+    "updatedAt": "2027-01-02T08:47:56.229Z"
+  },
+  "meta": {
+    "requestId": "898fba3e-db40-4b32-8089-0396d81e8f86",
+    "timestamp": "2027-01-02T08:47:56.706Z",
+    "version": "v1"
+  }
+}

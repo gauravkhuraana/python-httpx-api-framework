@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 21245852-d5b5-4e1b-9041-38ce4ba1f4eb
+content-length: 246
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-95f5386b",
+  "billerId": "biller-f01f375f",
+  "customerIdentifier": "6991471173",
+  "customerName": "Warda Manda",
+  "nickname": "Sapiente",
+  "amount": 2980.72,
+  "currency": "INR",
+  "dueDate": "2027-01-23",
+  "billPeriod": "September 2014",
+  "status": "pending"
+}

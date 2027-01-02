@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7138c2e2-d0a2-4365-972d-a0ccb59e0e1d
+content-length: 237
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-fb2bd559",
+  "billerId": "biller-34fb8ac4",
+  "customerIdentifier": "6991673309",
+  "customerName": "Ekansh Bumb",
+  "nickname": "Dicta",
+  "amount": 4161.3,
+  "currency": "INR",
+  "dueDate": "2027-01-14",
+  "billPeriod": "June 1996",
+  "status": "pending"
+}

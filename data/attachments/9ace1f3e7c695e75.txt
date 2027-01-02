@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: d8a4b15e-f5c2-4c07-b544-564d5ac7ecd4
+content-length: 279
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-uefq7g",
+  "displayName": "Dugar, Kata and Bhatti",
+  "category": "water",
+  "description": "Officia ipsa in.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

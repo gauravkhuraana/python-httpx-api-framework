@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: dc13fb29-d016-4007-b435-ce8cce20ea59
+content-length: 235
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "ikbal.bora.u-yxlj@example.com",
+  "phone": "+918028785785",
+  "firstName": "Ikbal",
+  "lastName": "Bora",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "52\nJain Path",
+    "city": "Kolkata",
+    "state": "Jharkhand",
+    "postalCode": "942671",
+    "country": "IN"
+  }
+}

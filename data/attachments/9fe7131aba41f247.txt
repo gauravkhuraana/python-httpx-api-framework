@@ -1,0 +1,48 @@
+Status: 200  (1194 ms)
+
+date: Sat, 02 Jan 2027 08:48:05 GMT
+content-type: application/json
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 18
+x-ratelimit-reset: 1798879744
+x-request-id: 15a4410c-beba-4dac-8f03-22d6ef8b05b8
+x-response-time-ms: 1176
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RD%2FKMhDdsLZBlBZgSnDPzuX68JVCqq3Q1McAl7wkASwxYc4cU%2BBd1oH1C30ZLGoVRTSXVrA2P93CJP4EfeAbziIRLEmXVHOO37ZmtJGklV1XlmVfncrm3GGia2AI5pxNcLeDQUSVXAbnbOEFiTw5ZVWx%2FEjT81lcfsAkUk6K%2BYWYL8n0lg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a73880a9f9f41ee8-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-96d15d54",
+    "email": "neel.venkataraman.u-3k2q@example.com",
+    "phone": "+910304337446",
+    "firstName": "Updated",
+    "lastName": "Venkataraman",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "H.No. 39, Radhakrishnan Street",
+      "line2": null,
+      "city": "Gurgaon",
+      "state": "Tamil Nadu",
+      "postalCode": "343137",
+      "country": "IN"
+    },
+    "createdAt": "2027-01-02T08:48:03.675Z",
+    "updatedAt": "2027-01-02T08:48:04.861Z"
+  },
+  "meta": {
+    "requestId": "15a4410c-beba-4dac-8f03-22d6ef8b05b8",
+    "timestamp": "2027-01-02T08:48:05.338Z",
+    "version": "v1"
+  }
+}

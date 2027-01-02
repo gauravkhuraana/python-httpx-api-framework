@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e305c97d-fc8f-4a19-b423-e84e170aee01
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "rachana.choudhury.u-4eov@example.com",
+  "phone": "+912540409189",
+  "firstName": "Rachana",
+  "lastName": "Choudhury",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "17/912\nSoni Street",
+    "city": "Asansol",
+    "state": "Bihar",
+    "postalCode": "832676",
+    "country": "IN"
+  }
+}

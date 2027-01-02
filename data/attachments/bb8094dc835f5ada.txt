@@ -1,0 +1,28 @@
+PUT https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-875b5a77
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 7ffd4e21-95f1-41c7-b5b4-2b5e51ccb75f
+content-length: 295
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-wuwad9",
+  "displayName": "Updated Biller",
+  "category": "electricity",
+  "description": "Similique accusamus minima magnam.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

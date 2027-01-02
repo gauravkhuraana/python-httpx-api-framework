@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 293111f9-14ee-42a1-8fd7-0f7fd573f43c
+content-length: 269
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "upasna.padmanabhan.u-ra0v@example.com",
+  "phone": "+912482427783",
+  "firstName": "Upasna",
+  "lastName": "Padmanabhan",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "22/42, Subramaniam Marg",
+    "city": "Ahmednagar",
+    "state": "Andhra Pradesh",
+    "postalCode": "942977",
+    "country": "IN"
+  }
+}

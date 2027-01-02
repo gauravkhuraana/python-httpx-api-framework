@@ -1,0 +1,16 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/payments
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 000f59d1-fac6-416e-aed9-2b9428d2f169
+content-length: 38
+content-type: application/json
+x-api-key: ***
+
+{
+  "billId": "bill-612d833e",
+  "amount": -1
+}

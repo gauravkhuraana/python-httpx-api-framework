@@ -1,0 +1,28 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: dccf331a-2135-46b1-888d-1fac3e302ce5
+content-length: 282
+content-type: application/json
+x-api-key: ***
+
+{
+  "name": "biller-ulcyi8",
+  "displayName": "Merchant-Dayal",
+  "category": "electricity",
+  "description": "Pariatur a nam fugit.",
+  "minAmount": 10,
+  "maxAmount": 50000,
+  "fetchBillSupported": true,
+  "partialPaymentAllowed": false,
+  "supportedPaymentModes": [
+    "upi",
+    "credit_card",
+    "debit_card"
+  ],
+  "isActive": true
+}

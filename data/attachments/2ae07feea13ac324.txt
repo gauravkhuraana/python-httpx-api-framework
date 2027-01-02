@@ -1,0 +1,55 @@
+Status: 200  (724 ms)
+
+date: Sat, 02 Jan 2027 08:47:49 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 02 Jan 2027 08:47:48 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798879728
+x-request-id: e6673df3-1dd5-4567-9298-970f35ff321f
+x-response-time-ms: 702
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4J3NdCHtth0%2BhVtYFxML08qqn1c%2BvWN3WGnkDbk7d9B6ZcAmqCIzuPzqWnBw5uZUSLubWcVMdXYKU%2FC1l3YryukUp0kJi73iyjMAaHZcF1SylL1f9XKvluhx9sjevS%2FhFUy4FdOcveLXAfgPWMjafPhq5eughREm8Uv9%2Ff7aSAfP9xdi8Q%3D%3D"}]}
+etag: W/"9e9e6d61bcdb892bef45d18a721aa2dc"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a73880489f94a1be-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "bill-dfc4835a",
+    "userId": "user-95f5386b",
+    "billerId": "biller-f01f375f",
+    "billerName": "Merchant-Dayal",
+    "billerCategory": "electricity",
+    "customerIdentifier": "6991471173",
+    "customerName": "Warda Manda",
+    "nickname": "Sapiente",
+    "amount": {
+      "value": 2980.72,
+      "currency": "INR"
+    },
+    "dueDate": "2027-01-23",
+    "billDate": null,
+    "billPeriod": "September 2014",
+    "status": "pending",
+    "billDetails": null,
+    "createdAt": "2027-01-02T08:47:48.080Z",
+    "updatedAt": "2027-01-02T08:47:48.080Z"
+  },
+  "meta": {
+    "requestId": "e6673df3-1dd5-4567-9298-970f35ff321f",
+    "timestamp": "2027-01-02T08:47:49.279Z",
+    "version": "v1"
+  }
+}

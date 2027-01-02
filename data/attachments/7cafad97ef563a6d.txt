@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 9d72cc79-af17-4254-85ac-51d251455778
+content-length: 267
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "neel.venkataraman.u-3k2q@example.com",
+  "phone": "+910304337446",
+  "firstName": "Neel",
+  "lastName": "Venkataraman",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 39, Radhakrishnan Street",
+    "city": "Gurgaon",
+    "state": "Tamil Nadu",
+    "postalCode": "343137",
+    "country": "IN"
+  }
+}

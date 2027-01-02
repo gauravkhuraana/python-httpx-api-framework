@@ -1,0 +1,52 @@
+Status: 200  (743 ms)
+
+date: Sat, 02 Jan 2027 08:48:04 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 02 Jan 2027 08:48:03 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 18
+x-ratelimit-reset: 1798879744
+x-request-id: 8e676949-f502-4df6-be14-d7badf31f662
+x-response-time-ms: 704
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=UHylv3Y5txgbfGnFC0oIY%2BVmlAIvtq8C3YfWTiftawFWm7D7wsfrZoCHq4yVJUzJdRIhYPJFswkzIS5HhsuK8HiWOXN2JnCS5d7AFrfeZoi7d3b4tjPnDHZHbewZN0v0xhYjxpb%2BYCzqJB1VzqWPIdgZsBQEL14MuubRcrYabByUE%2FUgww%3D%3D"}]}
+etag: W/"cace2f2e0ad7e1f7ba0148e919b53d59"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a73880aa4eb194e6-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "user-d5674120",
+    "email": "rachana.choudhury.u-4eov@example.com",
+    "phone": "+912540409189",
+    "firstName": "Rachana",
+    "lastName": "Choudhury",
+    "kycStatus": "pending",
+    "address": {
+      "line1": "17/912\nSoni Street",
+      "line2": null,
+      "city": "Asansol",
+      "state": "Bihar",
+      "postalCode": "832676",
+      "country": "IN"
+    },
+    "createdAt": "2027-01-02T08:48:03.705Z",
+    "updatedAt": "2027-01-02T08:48:03.705Z"
+  },
+  "meta": {
+    "requestId": "8e676949-f502-4df6-be14-d7badf31f662",
+    "timestamp": "2027-01-02T08:48:04.936Z",
+    "version": "v1"
+  }
+}

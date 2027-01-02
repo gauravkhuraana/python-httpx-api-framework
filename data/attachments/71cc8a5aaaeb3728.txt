@@ -1,0 +1,65 @@
+Status: 200  (969 ms)
+
+date: Sat, 02 Jan 2027 08:47:52 GMT
+content-type: application/json
+access-control-allow-origin: *
+link: <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=1&limit=0>; rel="first", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=2&limit=0>; rel="next", <https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers?page=791&limit=0>; rel="last"
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 71
+x-ratelimit-reset: 1798879731
+x-request-id: d53d84e1-5199-4c8b-8813-c267e7f3aa6b
+x-response-time-ms: 933
+x-total-count: 791
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qZOsRn2LmbL40XJywrg3kgeI%2Fi4nlATpU9nFuwB%2F6xfWeEklIVVZLYpQblP3%2BhLAQs2hEAlK2U09OacHYPmQRtVW0NgtZ4%2F9XJDQIabqyieiJcJNocVuSe7jASYe4hfcnCsaCBJxvuzqB2uHz7Eaf4MQYUT%2FtX6g8PidIObD7xbQUxTUOQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a738805adcf2812b-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": [
+    {
+      "id": "biller-925c5603",
+      "name": "biller-9lcf72",
+      "displayName": "Anand Group",
+      "category": "broadband",
+      "logoUrl": null,
+      "description": "Exercitationem ea autem occaecati quo.",
+      "supportedPaymentModes": [
+        "upi",
+        "credit_card",
+        "debit_card"
+      ],
+      "fetchBillSupported": true,
+      "partialPaymentAllowed": false,
+      "minAmount": 10,
+      "maxAmount": 50000,
+      "customerIdLabel": "Customer ID",
+      "customerIdPattern": null,
+      "isActive": true,
+      "createdAt": "2026-12-30T08:58:36.996Z",
+      "updatedAt": "2026-12-30T08:58:36.996Z"
+    }
+  ],
+  "meta": {
+    "requestId": "d53d84e1-5199-4c8b-8813-c267e7f3aa6b",
+    "timestamp": "2027-01-02T08:47:52.433Z",
+    "version": "v1",
+    "pagination": {
+      "page": 1,
+      "limit": 1,
+      "total": 791,
+      "totalPages": 791,
+      "hasNext": true,
+      "hasPrev": false,
+      "offset": 0
+    }
+  }
+}

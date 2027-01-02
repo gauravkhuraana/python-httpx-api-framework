@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: b62731da-7701-4de6-b96d-b6efd40a0ca9
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-7ed27ed8",
+  "billerId": "biller-acb8be53",
+  "customerIdentifier": "1825745739",
+  "customerName": "Arin Khalsa",
+  "nickname": "Libero",
+  "amount": 1106.2,
+  "currency": "INR",
+  "dueDate": "2027-01-12",
+  "billPeriod": "July 1999",
+  "status": "pending"
+}

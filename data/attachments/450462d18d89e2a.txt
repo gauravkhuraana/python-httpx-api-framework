@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: e132c412-c2fa-48c6-87dc-bcf47929c44e
+content-length: 248
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "anirudh.kala.u-vpl3@example.com",
+  "phone": "+913004368141",
+  "firstName": "Anirudh",
+  "lastName": "Kala",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "H.No. 37, Chadha Marg",
+    "city": "Mirzapur",
+    "state": "Karnataka",
+    "postalCode": "652977",
+    "country": "IN"
+  }
+}

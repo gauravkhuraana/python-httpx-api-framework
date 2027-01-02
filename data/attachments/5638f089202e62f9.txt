@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 6244bca1-91a0-4334-bbc5-746236220b71
+content-length: 243
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "aahana.menon.u-shp7@example.com",
+  "phone": "+916589516820",
+  "firstName": "Aahana",
+  "lastName": "Menon",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "59/927\nGour Marg",
+    "city": "Jehanabad",
+    "state": "Haryana",
+    "postalCode": "904710",
+    "country": "IN"
+  }
+}

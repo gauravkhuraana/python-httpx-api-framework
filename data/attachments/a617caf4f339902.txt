@@ -1,0 +1,26 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 2ab5f677-646a-4f52-9aa8-c3068e109ea8
+content-length: 251
+content-type: application/json
+x-api-key: ***
+
+{
+  "email": "teerth.bala.u-u3lt@example.com",
+  "phone": "+911192884201",
+  "firstName": "Teerth",
+  "lastName": "Bala",
+  "kycStatus": "pending",
+  "address": {
+    "line1": "86/027, Rau Circle",
+    "city": "Hyderabad",
+    "state": "Himachal Pradesh",
+    "postalCode": "553494",
+    "country": "IN"
+  }
+}

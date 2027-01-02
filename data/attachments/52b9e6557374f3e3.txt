@@ -1,0 +1,56 @@
+Status: 200  (744 ms)
+
+date: Sat, 02 Jan 2027 08:47:49 GMT
+content-type: application/json
+access-control-allow-origin: *
+cache-control: private, max-age=0, must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Sat, 02 Jan 2027 08:47:48 GMT
+vary: Accept, Authorization, X-API-Key
+access-control-allow-credentials: true
+access-control-allow-headers: Content-Type, Authorization, X-API-Key, X-Request-Id, X-Client-Id, Accept, Accept-Language, Origin, If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since, Idempotency-Key, X-HTTP-Method-Override, Prefer
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, QUERY
+access-control-expose-headers: X-Request-Id, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After, Content-Length, ETag, Last-Modified, Cache-Control, Link, Location, Allow, Accept-Query, Accept-Patch, X-Total-Count, Idempotency-Key, Idempotency-Replayed, X-Query-Source, X-Job-Id, X-Job-Status, X-Delivery-Id, X-Bulk-Succeeded, X-Bulk-Failed, X-Response-Time-Ms
+access-control-max-age: 86400
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798879728
+x-request-id: 41c17daf-5569-43ea-b5d6-892fa15f0495
+x-response-time-ms: 701
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1xRIPWu1WZtG%2BsS9kguvZYO69%2BilByAwQL6kQHb9rK3HqUqJ4jLUBr%2BFRsnMvJGkn8TcomJazgf4qgsqDvmG76ibEAZCw%2BPrHcPa586e1ADGuOX4S5i9U1xe%2BWgTqfNoiiPSqrVepg4F%2FFMpBI%2B5O26v4nt00TxgfxRIgD4w9qm278ZHWQ%3D%3D"}]}
+etag: W/"3cfa42d20e081a6f866415976157b5b9"
+content-encoding: gzip
+server: cloudflare
+cf-ray: a7388048c92b4c96-MSP
+alt-svc: h3=":443"; ma=86400
+
+{
+  "success": true,
+  "data": {
+    "id": "biller-875b5a77",
+    "name": "biller-wuwad9",
+    "displayName": "Butala-Bhatt",
+    "category": "electricity",
+    "logoUrl": null,
+    "description": "Similique accusamus minima magnam.",
+    "supportedPaymentModes": [
+      "upi",
+      "credit_card",
+      "debit_card"
+    ],
+    "fetchBillSupported": true,
+    "partialPaymentAllowed": false,
+    "minAmount": 10,
+    "maxAmount": 50000,
+    "customerIdLabel": "Customer ID",
+    "customerIdPattern": null,
+    "isActive": true,
+    "createdAt": "2027-01-02T08:47:48.109Z",
+    "updatedAt": "2027-01-02T08:47:48.109Z"
+  },
+  "meta": {
+    "requestId": "41c17daf-5569-43ea-b5d6-892fa15f0495",
+    "timestamp": "2027-01-02T08:47:49.333Z",
+    "version": "v1"
+  }
+}

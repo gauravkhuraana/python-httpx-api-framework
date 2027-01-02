@@ -1,0 +1,24 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/bills
+
+host: billpay-api.gauravkhurana-practice-api.workers.dev
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+x-request-id: 42ee2828-3890-459d-ad9f-1b18b1119399
+content-length: 238
+content-type: application/json
+x-api-key: ***
+
+{
+  "userId": "user-ff640d53",
+  "billerId": "biller-e344f67a",
+  "customerIdentifier": "7434118927",
+  "customerName": "Kai Pathak",
+  "nickname": "Commodi",
+  "amount": 3277.52,
+  "currency": "INR",
+  "dueDate": "2027-01-04",
+  "billPeriod": "May 2024",
+  "status": "pending"
+}
